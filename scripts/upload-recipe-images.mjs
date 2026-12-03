@@ -7,7 +7,11 @@
  *   pnpm upload:images --all            re-upload every photo, overwriting
  *   pnpm upload:images --dry-run        show what would be uploaded
  *
- * BLOB_READ_WRITE_TOKEN is read from .env.local (`vercel env pull .env.local`).
+ * Auth: your Vercel CLI login, through OIDC. Needs `vercel login`, the repo
+ * linked (`vercel link`), BLOB_STORE_ID in .env.local and OIDC enabled for the
+ * Development environment on the Blob store. The short-lived OIDC token is
+ * refreshed automatically, so there is no token to copy or rotate.
+ * A BLOB_READ_WRITE_TOKEN in .env.local is used only when OIDC is not set up.
  * Photos are read from --dir, else RECIPE_IMAGES_DIR, else ../OpenStoveImages
  * next to the repo.
  */
@@ -38,9 +42,9 @@ const sourceDir = resolve(
 const prefix = values.prefix;
 const dryRun = values['dry-run'];
 
-if (!process.env.BLOB_READ_WRITE_TOKEN) {
+if (!process.env.BLOB_STORE_ID && !process.env.BLOB_READ_WRITE_TOKEN) {
   console.error(
-    'BLOB_READ_WRITE_TOKEN is not set. Run `vercel env pull .env.local` or add it to .env.local.'
+    'No Blob store configured. Add BLOB_STORE_ID to .env.local (Vercel → Storage → your Blob store).'
   );
   process.exit(1);
 }
