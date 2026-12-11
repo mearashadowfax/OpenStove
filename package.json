@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/react": "^7.1.9",
+    "@astrojs/react": "^7.1.10",
     "@astrojs/sitemap": "^3.7.7",
     "@astrojs/vercel": "12.0.0",
     "@keystatic/astro": "^6.0.0",
@@ -26,7 +26,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@toolwind/corner-shape": "0.0.8-3",
     "@vercel/blob": "^2.9.0",
-    "astro": "^7.4.14",
+    "astro": "^7.5.0",
     "astro-meta-tags": "^0.4.1",
     "clipboard": "^2.0.11",
     "preline": "^5.1.0",
