@@ -18,6 +18,15 @@ const recipes = defineCollection({
         )
     ),
     description: z.string(),
+    signOff: z.preprocess(
+      value => value || undefined,
+      z
+        .string()
+        .optional()
+        .describe(
+          'Optional closing line shown under the "Voilà!" sign-off after the last step'
+        )
+    ),
     recipeNotes: z.array(z.string()).optional(),
     pubDate: z.date(),
     cookingTime: z.number(),

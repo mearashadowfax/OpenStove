@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import SignOff from './SignOff.astro';
 
 const { recipe } = Astro.props;
 
@@ -65,6 +66,9 @@ interface Props {
             ))}
           </ul>
         </div>
+        {index === recipe.data.steps.length - 1 && (
+          <SignOff line={recipe.data.signOff} />
+        )}
       </div>
     ))}
 

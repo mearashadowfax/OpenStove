@@ -1,6 +1,7 @@
 ---
 import MainLayout from '@layouts/MainLayout.astro';
 import Stepper from '@components/Stepper.astro';
+import SignOff from '@components/SignOff.astro';
 import Tabs from '@components/Tabs.astro';
 import Tags from '@components/Tags.astro';
 import Ingredients from '@components/Ingredients.astro';
@@ -174,6 +175,7 @@ const publishedOn = entry.data.pubDate.toLocaleDateString(undefined, {
                   </li>
                 ))}
               </ol>
+              <SignOff line={entry.data.signOff} />
             </div>
           </div>
         </section>

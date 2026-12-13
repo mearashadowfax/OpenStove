@@ -26,6 +26,11 @@ export default config({
             'Optional shorter title for recipe cards; leave empty to use the full title.',
         }),
         description: fields.text({ label: 'Description', multiline: true }),
+        signOff: fields.text({
+          label: 'Sign-off',
+          description:
+            'Optional closing line shown under "Voilà!" after the last step (e.g. "Best eaten straight from the pan."). Leave empty for the flourish alone.',
+        }),
         author: fields.text({ label: 'Author', defaultValue: 'anonymous' }),
         pubDate: fields.date({ label: 'Publication date' }),
         image: fields.text({
