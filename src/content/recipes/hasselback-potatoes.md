@@ -8,6 +8,7 @@ image: 'hasselback-potatoes.avif'
 imageAlt: 'Plate of Hasselback potatoes'
 
 cookingTime: 60
+servings: 2
 
 steps:
   - title: 'Prep the Potatoes'

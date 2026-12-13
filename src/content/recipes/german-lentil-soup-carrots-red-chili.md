@@ -7,7 +7,7 @@ pubDate: 2024-02-01
 image: 'german-lentil-soup.avif'
 imageAlt: 'A bowl of German lentil soup with carrots and red chili pepper garnished with fresh parsley'
 
-cookingTime: 45
+cookingTime: 75
 
 steps:
   - title: 'Prepare the Lentils'

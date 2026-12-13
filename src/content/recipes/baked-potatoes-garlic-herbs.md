@@ -8,6 +8,7 @@ image: 'baked-potatoes-chanterelles.avif'
 imageAlt: 'Baked potatoes topped with fried chanterelle mushrooms, garlic, and herbs'
 
 cookingTime: 60
+servings: 2
 
 steps:
   - title: 'Prepare the Potatoes'

@@ -8,6 +8,7 @@ image: 'green-shakshuka.avif'
 imageAlt: 'A pan of homemade green shakshuka garnished with herbs'
 
 cookingTime: 30
+servings: 2
 
 steps:
   - title: 'Prepare the Ingredients'

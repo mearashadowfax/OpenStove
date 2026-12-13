@@ -8,7 +8,7 @@ pubDate: 2024-02-04
 image: 'homemade-plum-cake-pie.avif'
 imageAlt: 'A homemade plum pie topped with sliced plums and dusted with powdered sugar'
 
-cookingTime: 60
+cookingTime: 100
 servings: 8
 scalable: false
 

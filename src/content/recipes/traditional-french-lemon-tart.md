@@ -7,7 +7,7 @@ pubDate: 2024-01-22
 image: 'traditional-french-lemon-tart.avif'
 imageAlt: 'A classic French lemon tart garnished with lemon zest and mint'
 
-cookingTime: 90
+cookingTime: 120
 servings: 8
 scalable: false
 
@@ -56,8 +56,10 @@ ingredients:
       - quantity: '1'
         unit: 'cup'
         name: 'granulated sugar'
-      - quantity: '2'
+      - quantity: '3'
         name: 'large eggs'
+      - quantity: '2'
+        name: 'large egg yolks'
       - quantity: '2/3'
         unit: 'cup'
         name: 'fresh lemon juice (about 3-4 lemons)'

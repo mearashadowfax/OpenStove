@@ -55,7 +55,8 @@ ingredients:
         unit: 'tablespoon'
         name: 'breadcrumbs'
       - quantity: '1'
-        name: 'egg, beaten'
+        unit: 'tablespoon'
+        name: 'beaten egg'
       - quantity: '1/3'
         unit: 'tablespoon'
         name: 'oil (for cooking)'
@@ -86,8 +87,8 @@ ingredients:
       - quantity: '1/4'
         unit: 'tablespoon'
         name: 'sesame seeds, for garnish'
-      - quantity: '1/3'
-        name: 'green onions, sliced, for garnish'
+      - quantity: '1/2'
+        name: 'green onion, sliced, for garnish'
 
 recipeNotes:
   [

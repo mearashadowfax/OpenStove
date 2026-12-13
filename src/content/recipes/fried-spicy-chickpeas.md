@@ -13,7 +13,7 @@ cookingTime: 20
 steps:
   - title: 'Prepare the Chickpeas'
     actions:
-      - 'If using canned chickpeas, drain and rinse them. If using dry chickpeas, soak them in water overnight, then drain and rinse. Pat them dry with a paper towel to remove excess moisture.'
+      - 'If using canned chickpeas, drain and rinse them. If using dry chickpeas, soak them in water overnight, then boil until tender (45-60 minutes) and drain. Pat them dry with a paper towel to remove excess moisture.'
   - title: 'Heat the Oil'
     actions:
       - 'In a large skillet or frying pan, heat vegetable oil over medium-high heat until hot.'
@@ -34,7 +34,7 @@ ingredients:
     items:
       - quantity: '200'
         unit: 'gram'
-        name: 'chickpeas (canned or soaked dry)'
+        name: 'cooked chickpeas (canned, or dried chickpeas soaked and boiled)'
       - quantity: '60'
         unit: 'ml'
         name: 'vegetable oil (for frying)'

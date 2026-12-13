@@ -7,7 +7,8 @@ pubDate: 2024-01-08
 image: 'greek-grilled-chicken-with-green-beans.avif'
 imageAlt: 'Greek grilled chicken with green beans on a plate'
 
-cookingTime: 45
+cookingTime: 90
+servings: 4
 
 steps:
   - title: 'Marinate the Chicken'

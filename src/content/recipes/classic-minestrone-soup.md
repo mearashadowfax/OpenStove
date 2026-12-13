@@ -8,6 +8,7 @@ image: 'minestrone.avif'
 imageAlt: 'Bowl of classic minestrone soup'
 
 cookingTime: 60
+servings: 6
 
 steps:
   - title: 'Sauté the Vegetables'

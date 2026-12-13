@@ -9,6 +9,7 @@ image: 'vitamin-salad.avif'
 imageAlt: 'Vitamin salad with fresh tomatoes, arugula, feta cheese, and peppers'
 
 cookingTime: 15
+servings: 2
 
 steps:
   - title: 'Prepare the Dressing'

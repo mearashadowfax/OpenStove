@@ -1,6 +1,6 @@
 ---
 title: 'Uyghur guiru lagman noodles with ear mushrooms'
-description: 'A savory and comforting Uyghur dish featuring hand-pulled noodles, ear mushrooms, and aromatic spices.'
+description: 'A meat-free take on Uyghur guiru lagman: hand-pulled noodles stir-fried with ear mushrooms, vegetables, and a tangy chili-soy sauce.'
 
 pubDate: 2024-02-18
 
@@ -35,7 +35,7 @@ steps:
       - 'Garnish with sliced green onions and a sprinkle of sesame seeds, if desired.'
   - title: 'Enjoy!'
     actions:
-      - 'Delight in the flavors of this traditional Uyghur dish. Enjoy it while hot! Bon appétit!'
+      - 'Enjoy it while hot!'
 
 ingredients:
   - title: ''

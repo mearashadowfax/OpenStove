@@ -8,6 +8,7 @@ image: 'fresh-vegetable-salad.avif'
 imageAlt: 'Bowl of fresh vegetable salad'
 
 cookingTime: 15
+servings: 4
 
 steps:
   - title: 'Prepare the Vegetables'

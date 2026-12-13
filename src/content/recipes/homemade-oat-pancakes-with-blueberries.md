@@ -8,11 +8,12 @@ image: 'homemade-oat-pancakes-with-blueberries.avif'
 imageAlt: 'A stack of homemade oat pancakes topped with blueberries and syrup'
 
 cookingTime: 20
+servings: 2
 
 steps:
   - title: 'Combine Dry Ingredients'
     actions:
-      - 'In a large bowl, whisk together the oat flour, sugar (if using), baking powder, baking soda, and salt.'
+      - 'In a large bowl, whisk together the oat flour, sugar (if using), baking powder, and salt.'
   - title: 'Mix Wet Ingredients'
     actions:
       - 'In another bowl, beat the milk, egg, and melted butter until well combined.'
@@ -42,12 +43,9 @@ ingredients:
       - quantity: '1'
         unit: 'tablespoon'
         name: 'sugar (optional)'
-      - quantity: '1'
+      - quantity: '1 1/2'
         unit: 'teaspoon'
         name: 'baking powder'
-      - quantity: '1/2'
-        unit: 'teaspoon'
-        name: 'baking soda'
       - quantity: '1/4'
         unit: 'teaspoon'
         name: 'salt'

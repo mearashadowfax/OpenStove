@@ -9,6 +9,7 @@ image: 'bolognese-sauce.avif'
 imageAlt: 'Homemade Italian Bolognese sauce with fresh thyme'
 
 cookingTime: 60
+servings: 4
 
 steps:
   - title: 'Sauté Aromatics'

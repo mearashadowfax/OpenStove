@@ -8,6 +8,7 @@ image: 'pumpkin-cream-soup.avif'
 imageAlt: 'Bowl of homemade creamy pumpkin soup garnished with cream and herbs'
 
 cookingTime: 45
+servings: 4
 
 steps:
   - title: 'Sauté Vegetables'

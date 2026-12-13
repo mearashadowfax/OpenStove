@@ -8,6 +8,7 @@ image: 'chicken-tagine.avif'
 imageAlt: 'Colorful and fragrant Chicken Tagine with Kalamata olives, cracked green olives, and slices of preserved lemons'
 
 cookingTime: 60
+servings: 4
 
 steps:
   - title: 'Marinate the Chicken'

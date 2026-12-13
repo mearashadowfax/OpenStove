@@ -27,7 +27,7 @@ steps:
   - title: 'Simmer and Infuse'
     actions:
       - 'Pour a splash of chicken broth or white wine into the pan to deglaze and create a flavorful sauce.'
-      - 'Let the steak simmer gently in the sauce for an additional 5-7 minutes, or until cooked to your desired doneness, flipping once halfway through.'
+      - 'Let the steak simmer gently in the sauce for an additional 5-7 minutes, or until it reaches 145°F (63°C) in the thickest part, flipping once halfway through.'
       - 'Baste the steak with the pan juices occasionally to ensure maximum flavor and juiciness.'
   - title: 'Rest and Serve'
     actions:
@@ -67,7 +67,7 @@ recipeNotes:
   [
     'Choose a pork steak with a good amount of marbling for optimal juiciness and flavor.',
     'Ensure the pan is hot before adding the steak to achieve a perfect sear.',
-    'Adjust cooking time based on the thickness of the steak and desired level of doneness.',
+    'Adjust cooking time based on the thickness of the steak; pork is safe at 145°F (63°C) after a 3-minute rest.',
     'Feel free to add other herbs or spices to customize the flavor profile of the dish.',
     'For a complete meal, serve the pork steak with a side of mashed potatoes or a crisp salad.',
     'Leftovers can be refrigerated and enjoyed the next day, either cold or reheated gently in the microwave or oven.',

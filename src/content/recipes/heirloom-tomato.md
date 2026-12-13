@@ -8,6 +8,7 @@ image: 'heirloom-tomato-and-green-leaf-panzanella-salad.avif'
 imageAlt: 'Heirloom tomato and green leaf panzanella salad'
 
 cookingTime: 30
+servings: 4
 
 steps:
   - title: 'Prepare the Bread and Tomatoes'

@@ -9,6 +9,7 @@ image: 'pan-seared-picanha-beef-steaks.avif'
 imageAlt: 'Pan-seared Picanha beef steaks sizzling in a skillet'
 
 cookingTime: 20
+servings: 2
 
 steps:
   - title: 'Preheat the Pan'
@@ -41,7 +42,7 @@ ingredients:
   - title: ''
     items:
       - quantity: '1'
-        name: 'Picanha beef steaks, about 1 pound each'
+        name: 'Picanha beef steak, about 1 pound'
       - quantity: ''
         unit: 'Pinch'
         name: 'of salt and pepper, to taste'

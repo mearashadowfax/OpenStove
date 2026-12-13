@@ -52,7 +52,7 @@ ingredients:
         name: 'olive oil, plus more for dressing'
       - quantity: '1/2'
         unit: 'cup'
-        name: 'fresh corn kernels (from about 2 ears of corn)'
+        name: 'fresh corn kernels (from about 1 ear of corn)'
       - quantity: '1'
         name: 'red bell pepper, finely chopped'
       - quantity: '2'

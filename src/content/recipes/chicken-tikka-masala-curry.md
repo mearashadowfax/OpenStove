@@ -9,6 +9,7 @@ image: 'chicken-tikka-masala.avif'
 imageAlt: 'A bowl of chicken tikka masala curry garnished with fresh cilantro'
 
 cookingTime: 60
+servings: 4
 
 steps:
   - title: 'Marinate the Chicken'

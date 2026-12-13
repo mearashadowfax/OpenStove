@@ -9,6 +9,7 @@ image: 'beef-stir-fry-sweet-peppers.avif'
 imageAlt: 'Beef stir-fry with sweet peppers and green beans'
 
 cookingTime: 40
+servings: 2
 
 steps:
   - title: 'Marinate the Beef'

@@ -8,13 +8,14 @@ image: 'khao-soi-kai-thai-noodle-soup.avif'
 imageAlt: 'Bowl of Khao Soi Kai Thai noodle soup with chicken'
 
 cookingTime: 60
+servings: 2
 
 steps:
   - title: 'Prepare the Chicken'
     actions:
-      - 'In a pot, bring water to a boil and add one chicken thigh or breast.'
+      - 'In a pot, bring water to a boil and add the chicken.'
       - 'Boil for 5 minutes, then discard the water.'
-      - 'Refill the pot with fresh water and bring it to a boil again.'
+      - 'Refill the pot with about 3 cups of fresh water and bring it to a boil again.'
       - 'Simmer the chicken for 20-25 minutes until it is cooked through.'
       - 'Remove the chicken from the pot, shred the meat, and set it aside. Reserve the broth for later use.'
   - title: 'Prepare the Khao Soi Paste'
@@ -27,7 +28,7 @@ steps:
       - 'Add the Khao Soi paste and cook, stirring constantly, for 2-3 minutes until fragrant.'
   - title: 'Add Coconut Milk and Broth'
     actions:
-      - 'Pour in coconut milk and reserved chicken broth.'
+      - 'Pour in the coconut milk and 2 cups of the reserved chicken broth.'
       - 'Stir well to combine and bring to a simmer.'
   - title: 'Simmer the Soup'
     actions:
@@ -39,8 +40,8 @@ steps:
       - 'Drain and set aside.'
   - title: 'Fry Noodles for Garnish'
     actions:
-      - 'In a separate pan, heat oil over medium-high heat.'
-      - 'Add a handful of egg noodles and fry until golden and crispy, about 1-2 minutes.'
+      - 'In a separate pan, heat about 1 cm of oil over medium-high heat.'
+      - 'Add a handful of the cooked egg noodles, patted dry, and fry until golden and crispy, about 1-2 minutes.'
       - 'Remove from oil and drain on paper towels.'
   - title: 'Serve Khao Soi Kai'
     actions:
@@ -53,8 +54,8 @@ steps:
 ingredients:
   - title: ''
     items:
-      - quantity: '1'
-        name: 'chicken thigh or breast'
+      - quantity: '2'
+        name: 'chicken thighs (or 1 large breast)'
       - quantity: '1'
         name: 'shallot, chopped'
       - quantity: '2'
@@ -84,15 +85,12 @@ ingredients:
       - quantity: '1'
         unit: 'can'
         name: '(400ml) coconut milk'
-      - quantity: '2'
-        unit: 'cup'
-        name: 'chicken broth'
-      - quantity: '100'
+      - quantity: '200'
         unit: 'gram'
         name: 'egg noodles'
       - quantity: '2'
         unit: 'tablespoon'
-        name: 'vegetable oil'
+        name: 'vegetable oil, plus more for frying the noodles'
       - quantity: ''
         unit: 'Pinch'
         name: 'of salt to taste'

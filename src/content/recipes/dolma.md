@@ -9,6 +9,7 @@ image: 'dolma-stuffed-grape-leaves.avif'
 imageAlt: 'Stuffed grape leaves with ground meat'
 
 cookingTime: 90
+servings: 4
 
 steps:
   - title: 'Prepare the Grape Leaves'
@@ -41,8 +42,8 @@ steps:
 ingredients:
   - title: ''
     items:
-      - quantity: '10'
-        name: 'grape leaves, or fresh grape leaves'
+      - quantity: '30'
+        name: 'jarred grape leaves in brine (or fresh grape leaves), plus a few extra for lining the pot'
       - quantity: '250'
         unit: 'gram'
         name: 'ground meat (lamb, beef, or a combination)'

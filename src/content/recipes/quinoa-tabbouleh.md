@@ -9,6 +9,7 @@ image: 'quinoa-tabbouleh.avif'
 imageAlt: 'A bowl of fresh quinoa tabbouleh'
 
 cookingTime: 30
+servings: 2
 
 steps:
   - title: 'Prepare the Quinoa'

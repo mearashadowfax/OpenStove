@@ -8,6 +8,7 @@ image: 'lamb-meatballs-with-cranberries-yogurt-and-mint.avif'
 imageAlt: 'Plate of lamb meatballs with potatoes, cranberries, yogurt, and mint'
 
 cookingTime: 60
+servings: 4
 
 steps:
   - title: 'Prepare the Lamb Meatballs'

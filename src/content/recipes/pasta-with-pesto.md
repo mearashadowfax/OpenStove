@@ -9,6 +9,7 @@ image: 'pasta-with-pesto-and-sun-dried-tomato-sauce.avif'
 imageAlt: 'Plate of penne pasta with pesto and sun-dried tomato sauce, cauliflower, and carrots'
 
 cookingTime: 40
+servings: 2
 
 steps:
   - title: 'Prepare the Sauce'
@@ -16,7 +17,7 @@ steps:
       - 'In a blender, combine the pesto, sun-dried tomatoes and olive oil. Blend until smooth.'
   - title: 'Cook the Pasta'
     actions:
-      - 'Cook the penne pasta according to the package instructions until it is al dente.'
+      - 'Cook the pasta according to the package instructions until it is al dente.'
   - title: 'Roast the Vegetables'
     actions:
       - 'Preheat your oven to 400°F (200°C).'

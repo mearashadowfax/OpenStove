@@ -18,7 +18,7 @@ steps:
       - 'Preheat your oven to 325°F (165°C). Grease and flour a loaf pan (8x4 inches) or a bundt pan.'
       - 'In a large mixing bowl, cream together softened butter and granulated sugar until light and fluffy, about 3-5 minutes. Beat in eggs, one at a time, until fully incorporated after each addition. Scrape down the sides of the bowl as needed.'
       - 'In a separate bowl, whisk together all-purpose flour, baking powder, and a pinch of salt.'
-      - 'Alternately add the dry ingredients and almond extract to the wet ingredients in three batches, mixing on low speed until just combined. Do not overmix. Fold in sliced almonds.'
+      - 'Stir the almond extract into the milk. Add the dry ingredients to the butter mixture in three batches, alternating with the milk and mixing on low speed until just combined. Do not overmix. Fold in sliced almonds.'
 
   - title: 'Bake the Cake'
     actions:
@@ -42,6 +42,9 @@ ingredients:
         name: 'granulated sugar'
       - quantity: '2'
         name: 'large eggs'
+      - quantity: '1/2'
+        unit: 'cup'
+        name: 'milk, at room temperature'
       - quantity: '1.5'
         unit: 'cup'
         name: 'all-purpose flour'

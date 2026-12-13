@@ -35,7 +35,7 @@ ingredients:
   - title: 'For the Tomato Mozzarella Caprese Salad:'
     items:
       - quantity: '1'
-        name: 'ripe tomatoes'
+        name: 'ripe tomato'
       - quantity: '115'
         unit: 'gram'
         name: 'fresh mozzarella'

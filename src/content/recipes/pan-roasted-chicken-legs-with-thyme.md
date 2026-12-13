@@ -8,11 +8,12 @@ pubDate: 2024-02-08
 image: 'pan-roasted-chicken-legs.avif'
 imageAlt: 'Pan-roasted chicken legs with fresh thyme'
 
-cookingTime: 35
+cookingTime: 45
 
 steps:
   - title: 'Prepare the Chicken Legs'
     actions:
+      - 'Preheat the oven to 400°F (200°C).'
       - 'Pat dry the chicken legs with paper towels to remove excess moisture.'
       - 'Season the chicken legs generously with salt and pepper on both sides.'
       - 'Rub the chicken legs with a bit of olive oil for browning and flavor.'

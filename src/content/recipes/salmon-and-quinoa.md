@@ -8,6 +8,7 @@ image: 'salmon-and-quinoa.avif'
 imageAlt: 'Plate of salmon and quinoa with cherry tomatoes and green lentils'
 
 cookingTime: 50
+servings: 2
 
 steps:
   - title: 'Cook the Lentils and Quinoa'
@@ -29,10 +30,10 @@ steps:
 ingredients:
   - title: ''
     items:
-      - quantity: '1'
+      - quantity: '1/2'
         unit: 'cup'
         name: 'green lentils'
-      - quantity: '1'
+      - quantity: '1/2'
         unit: 'cup'
         name: 'quinoa'
       - quantity: '1'

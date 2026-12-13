@@ -8,6 +8,7 @@ image: 'aioli-and-black-bean-tostada.avif'
 imageAlt: 'Plate of aioli and black bean tostada with bell pepper and cabbage'
 
 cookingTime: 30
+servings: 4
 
 steps:
   - title: 'Prepare the Aioli'

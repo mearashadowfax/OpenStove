@@ -28,7 +28,7 @@ ingredients:
   - title: ''
     items:
       - quantity: '1'
-        name: 'salmon fillets'
+        name: 'salmon fillet'
       - quantity: ''
         unit: 'Pinch'
         name: 'of salt and pepper to taste'

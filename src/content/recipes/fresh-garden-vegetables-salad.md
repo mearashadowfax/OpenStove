@@ -8,6 +8,7 @@ image: 'fresh-garden-vegetables-salad.avif'
 imageAlt: 'A colorful bowl of fresh garden vegetables salad mix topped with dill'
 
 cookingTime: 15
+servings: 2
 
 steps:
   - title: 'Prepare the Vegetables'

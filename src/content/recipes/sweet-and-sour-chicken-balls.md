@@ -8,6 +8,7 @@ image: 'sweet-and-sour-chicken-balls.avif'
 imageAlt: 'Plate of sweet and sour chicken balls'
 
 cookingTime: 60
+servings: 4
 
 steps:
   - title: 'Prepare the Chicken'

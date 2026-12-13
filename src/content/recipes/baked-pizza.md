@@ -7,7 +7,7 @@ pubDate: 2024-01-05
 image: 'baked-pizza.avif'
 imageAlt: 'Baked pizza with tomatoes, cheese, olives, salami, and a fried egg'
 
-cookingTime: 60
+cookingTime: 120
 servings: 4
 scalable: false
 
@@ -15,7 +15,7 @@ steps:
   - title: 'Prepare the Pizza Dough'
     actions:
       - 'Mix the yeast, sugar, and warm water in a bowl. Let sit for 5 minutes until the mixture bubbles.'
-      - 'In a large bowl, combine the flour and salt. Pour in the yeast mixture and olive oil. Stir until a dough forms. Knead the dough on a flour-dusted surface for about 5 minutes. Let it rest in a greased bowl covered with a cloth until it doubles in size.'
+      - 'In a large bowl, combine the flour and salt. Pour in the yeast mixture and olive oil. Stir until a dough forms. Knead the dough on a flour-dusted surface for about 5 minutes. Let it rest in a greased bowl covered with a cloth until it doubles in size, about 1 hour.'
   - title: 'Prepare the Toppings'
     actions:
       - 'While waiting for the dough, slice the tomatoes, grate the cheese, slice the olives, and cut the salami into pieces.'

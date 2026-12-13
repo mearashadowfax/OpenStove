@@ -9,11 +9,12 @@ image: 'raw-avocado-chocolate-mousse-with-hazelnuts.avif'
 imageAlt: 'A glass of creamy avocado chocolate mousse topped with crushed hazelnuts'
 
 cookingTime: 15
+servings: 4
 
 steps:
   - title: 'Blend the Mousse Ingredients'
     actions:
-      - 'In a food processor, combine avocados, cacao powder, coconut milk, honey (or maple syrup), vanilla extract, and a pinch of salt.'
+      - 'In a food processor, combine avocados, cacao powder, coconut milk, maple syrup, vanilla extract, and a pinch of salt.'
       - 'Blend until the mixture is smooth and creamy. You may need to scrape down the sides of the food processor a few times.'
   - title: 'Adjust Flavor and Chill'
     actions:
@@ -39,7 +40,7 @@ ingredients:
         name: 'coconut milk or almond milk'
       - quantity: '2'
         unit: 'tablespoon'
-        name: 'honey or maple syrup (use maple syrup for a vegan option)'
+        name: 'maple syrup or agave syrup'
       - quantity: '1'
         unit: 'teaspoon'
         name: 'pure vanilla extract'

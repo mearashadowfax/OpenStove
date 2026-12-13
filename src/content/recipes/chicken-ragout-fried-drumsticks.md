@@ -8,6 +8,7 @@ image: 'chicken-ragout-fried-drumsticks.avif'
 imageAlt: 'Chicken ragout with fried chicken drumsticks, onions, bell peppers, and greens'
 
 cookingTime: 60
+servings: 2
 
 steps:
   - title: 'Prepare the Fried Chicken Drumsticks'

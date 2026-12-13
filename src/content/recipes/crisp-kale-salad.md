@@ -8,6 +8,7 @@ image: 'kale-salad.avif'
 imageAlt: 'Bowl of crisp kale salad'
 
 cookingTime: 15
+servings: 2
 
 steps:
   - title: 'Prepare the Kale'

@@ -10,6 +10,7 @@ image: 'rotisserie-chicken.avif'
 imageAlt: 'A whole roasted chicken with golden brown skin on a platter garnished with thyme sprigs'
 
 cookingTime: 100
+servings: 4
 
 steps:
   - title: 'Prepare the Chicken'
@@ -26,7 +27,7 @@ steps:
   - title: 'Roast the Chicken'
     actions:
       - 'Place the chicken breast-side up in a roasting pan. You can add chopped vegetables (potatoes, carrots, onions) around the chicken for a complete roasted meal (optional).'
-      - 'Roast the chicken for about 1.5 hours, or until the internal temperature reaches 165°F (74°C) in the thickest part of the thigh.'
+      - 'Roast the chicken for 60-75 minutes, or until the internal temperature reaches 165°F (74°C) in the thickest part of the thigh.'
       - 'For extra crispy skin, baste the chicken with pan drippings every 20-30 minutes during the last half of roasting.'
   - title: 'Rest and Enjoy!'
     actions:
@@ -37,7 +38,7 @@ ingredients:
   - title: ''
     items:
       - quantity: '1'
-        name: 'whole chicken'
+        name: 'whole chicken (about 1.5 kg / 3.5 lb)'
       - quantity: '2'
         unit: 'tablespoon'
         name: 'olive oil'

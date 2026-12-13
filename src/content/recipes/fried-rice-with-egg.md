@@ -8,6 +8,7 @@ image: 'fried-rice-with-egg.avif'
 imageAlt: 'A plate of savory fried rice with egg, peas, carrots, and green onions'
 
 cookingTime: 20
+servings: 2
 
 steps:
   - title: 'Scramble the Eggs'

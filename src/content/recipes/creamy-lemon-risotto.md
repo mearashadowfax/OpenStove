@@ -8,6 +8,7 @@ image: 'creamy-lemon-risotto.avif'
 imageAlt: 'Bowl of creamy lemon risotto with barley, spinach, and broccoli'
 
 cookingTime: 60
+servings: 4
 
 steps:
   - title: 'Cook the Barley'

@@ -39,11 +39,11 @@ steps:
 ingredients:
   - title: ''
     items:
-      - quantity: '1'
-        name: 'large egg'
+      - quantity: '2'
+        name: 'large eggs'
       - quantity: '1'
         name: 'English muffin, split and toasted'
-      - quantity: '1'
+      - quantity: '2'
         unit: 'slice'
         name: 'smoked salmon'
       - quantity: '1'

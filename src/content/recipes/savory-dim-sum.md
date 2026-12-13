@@ -8,6 +8,7 @@ image: 'dimsum.avif'
 imageAlt: 'Plate of savory dim sum'
 
 cookingTime: 60
+servings: 4
 
 steps:
   - title: 'Prepare the Filling'

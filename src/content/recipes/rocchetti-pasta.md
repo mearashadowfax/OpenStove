@@ -44,7 +44,7 @@ ingredients:
       - quantity: '1/4'
         name: 'large eggplant'
       - quantity: '1/2'
-        name: 'medium tomatoes'
+        name: 'medium tomato'
       - quantity: '1'
         unit: 'tablespoon'
         name: 'olive oil'

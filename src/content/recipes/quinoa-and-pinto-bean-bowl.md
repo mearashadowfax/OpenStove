@@ -8,6 +8,7 @@ image: 'quinoa-salad-pinto-beans-asparagus.avif'
 imageAlt: 'Bowl of quinoa and pinto beans with fresh asparagus'
 
 cookingTime: 40
+servings: 4
 
 steps:
   - title: 'Cook the Quinoa'

@@ -9,6 +9,7 @@ image: 'tomato-soup.avif'
 imageAlt: 'A bowl of creamy tomato soup with a swirl of cream and basil'
 
 cookingTime: 40
+servings: 4
 
 steps:
   - title: 'Sauté the Base Vegetables'

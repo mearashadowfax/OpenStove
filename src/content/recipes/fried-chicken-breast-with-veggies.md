@@ -16,7 +16,7 @@ steps:
       - 'Marinate the chicken breast with soy sauce, garlic powder, salt, and pepper. Set aside for at least 15 minutes.'
   - title: 'Fry the Chicken'
     actions:
-      - 'Heat oil in a pan over medium heat. Add the chicken breast and cook until golden brown on both sides.'
+      - 'Heat oil in a pan over medium heat. Add the chicken breast and cook for 6-7 minutes per side, until golden brown and cooked through (165°F/74°C in the thickest part).'
       - 'Remove the chicken from the pan and set aside.'
   - title: 'Cook the Veggies'
     actions:

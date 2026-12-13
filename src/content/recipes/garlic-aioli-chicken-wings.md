@@ -8,6 +8,7 @@ image: 'garlic-aioli-chicken-wings.avif'
 imageAlt: 'Plate of garlic aioli chicken wings with glazed yams'
 
 cookingTime: 60
+servings: 2
 
 steps:
   - title: 'Prepare the Garlic Aioli'
