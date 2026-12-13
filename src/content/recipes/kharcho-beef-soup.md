@@ -1,6 +1,6 @@
 ---
 title: 'Kharcho: spicy beef and rice soup'
-description: 'A hearty and flavorful Georgian soup featuring tender beef, fluffy rice, and a rich broth spiced with aromatic herbs.'
+description: 'Georgian beef and rice soup with tomatoes and khmeli suneli.'
 
 author: 'mearashadowfax'
 pubDate: 2024-04-21
@@ -113,8 +113,8 @@ recipeNotes:
   [
     'Khmeli suneli is a Georgian spice blend that typically includes coriander, fenugreek, marigold petals, blue fenugreek, cloves, cinnamon, and sometimes chilies. If unavailable, you can substitute with a mixture of ground coriander, turmeric, and paprika.',
     'For a richer flavored soup, use bone-in beef chuck roast instead of stew meat. However, increase the cooking time until the beef is very tender, falling off the bone.',
-    'Adjust the amount of red pepper flakes to your desired spice level. You can also add a chopped fresh chili pepper for an extra kick.',
-    'Chopped fresh tarragon can be used in place of, or in addition to, cilantro and parsley for a different flavor profile.',
+    'Adjust the amount of red pepper flakes to your desired spice level. You can also add a chopped fresh chili pepper for more heat.',
+    'Chopped fresh tarragon can be used in place of, or in addition to, cilantro and parsley.',
   ]
 
 tags: ['soup', 'beef', 'georgian']

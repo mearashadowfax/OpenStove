@@ -1,6 +1,6 @@
 ---
 title: 'Swedish meatballs with cream sauce'
-description: 'Delicious Swedish meatballs smothered in a creamy sauce, perfect for a cozy night in. Experience the flavors of Sweden with this comforting dish!'
+description: 'Small beef meatballs in a cream sauce seasoned with nutmeg.'
 
 pubDate: 2024-01-30
 
@@ -30,9 +30,6 @@ steps:
       - 'Let the meatballs simmer in the sauce for a few minutes to absorb the flavors.'
       - 'Transfer the meatballs and sauce to a serving plate.'
       - 'Garnish with freshly chopped parsley.'
-  - title: 'Voilà!'
-    actions:
-      - 'Indulge in your creation and savor the moment. Bon appétit!'
 
 ingredients:
   - title: 'For the Meatballs:'
@@ -87,7 +84,7 @@ recipeNotes:
     'For extra flavor, you can add a splash of Worcestershire sauce or Dijon mustard to the cream sauce.',
     'If the sauce is too thick, you can thin it out with a bit more beef broth or heavy cream.',
     'Serve the meatballs with lingonberry jam for a classic Swedish accompaniment.',
-    'Feel free to adjust the seasoning and spices according to your taste preferences.',
+    'You can adjust the seasoning and spices according to your taste preferences.',
   ]
 
 tags: ['swedish', 'meatballs', 'cream-sauce']

@@ -1,6 +1,6 @@
 ---
 title: 'Australian lamingtons'
-description: 'Classic Australian sponge cake squares coated in chocolate icing and rolled in desiccated coconut. A beloved treat perfect for afternoon tea.'
+description: 'Australian sponge cake squares dipped in chocolate icing and rolled in desiccated coconut.'
 
 pubDate: 2025-05-24
 
@@ -29,7 +29,7 @@ steps:
       - 'Using two forks, dip each square into chocolate icing, allowing excess to drain.'
       - 'Roll immediately in desiccated coconut, ensuring all sides are covered.'
       - 'Place on a wire rack to set for at least 30 minutes.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Serve with a cup of tea or coffee. Store in an airtight container for up to 3 days.'
 
@@ -75,7 +75,7 @@ ingredients:
 recipeNotes:
   [
     'The cake is easier to handle if made a day ahead and chilled overnight.',
-    'Some recipes include a layer of jam or cream between cake layers - feel free to experiment.',
+    'Some recipes include a layer of jam or cream between cake layers; either works.',
     'Use a fork or skewer to hold the cake while dipping to avoid messy fingers.',
     'If the icing becomes too thick, add a little more hot water gradually.',
     'Fresh lamingtons are best, but they can be frozen for up to 3 months.',

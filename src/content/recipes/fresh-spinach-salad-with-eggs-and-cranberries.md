@@ -1,6 +1,6 @@
 ---
 title: 'Fresh spinach salad with eggs, chili pepper, and sweet cranberries'
-description: 'Dive into this vibrant spinach salad featuring boiled eggs, spicy chili pepper, and juicy sweet cranberries, perfectly balanced for a nutritious and delicious meal.'
+description: 'Spinach salad with boiled egg, fresh chili, and dried cranberries.'
 
 pubDate: 2024-01-12
 
@@ -24,7 +24,7 @@ steps:
     actions:
       - 'Add the sliced boiled eggs to the salad.'
       - 'Drizzle with a dressing of your choice (a balsamic vinaigrette works well) and toss gently to combine.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Serve the salad immediately, optionally topped with crumbled feta cheese or toasted nuts for extra flavor and texture.'
 

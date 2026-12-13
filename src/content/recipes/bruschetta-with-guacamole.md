@@ -1,7 +1,7 @@
 ---
 title: 'Bruschetta with guacamole, radish, white cheese, chickpeas, and sage'
 cardTitle: 'Bruschetta with guacamole & radish'
-description: 'Enjoy a delightful twist on the classic bruschetta with this vegetarian combination of creamy guacamole, crisp radishes, tangy white cheese, hearty chickpeas, and fragrant sage.'
+description: 'Toasted rustic bread topped with guacamole, sliced radish, crumbled white cheese, chickpeas, and sage.'
 
 pubDate: 2024-08-07
 
@@ -24,9 +24,9 @@ steps:
       - 'Spread a generous layer of guacamole on each toasted bread slice.'
       - 'Top with thinly sliced radishes, crumbled white cheese, and cooked chickpeas.'
       - 'Garnish with fresh sage leaves and a drizzle of olive oil.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
-      - 'Serve immediately as a delicious vegetarian appetizer or light meal.'
+      - 'Serve immediately as an appetizer or light meal.'
 
 ingredients:
   - title: ''
@@ -66,10 +66,9 @@ ingredients:
 recipeNotes:
   [
     'For extra flavor, you can rub a cut garlic clove on the toasted bread slices before adding the toppings.',
-    'Feel free to substitute the white cheese with your favorite cheese or a vegan alternative.',
+    'You can substitute the white cheese with your favorite cheese or a vegan alternative.',
     'For a gluten-free option, use gluten-free bread or crackers.',
-    'Add a pinch of chili flakes to the guacamole for a spicy kick.',
-    'This bruschetta can be enjoyed as an appetizer, snack, or light meal.',
+    'Add a pinch of chili flakes to the guacamole for heat.',
   ]
 
 tags: ['bruschetta', 'italian', 'vegetarian']

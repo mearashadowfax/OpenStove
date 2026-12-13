@@ -1,6 +1,6 @@
 ---
 title: 'Coconut sweet laddoo (Nariyal laddu)'
-description: 'Traditional Indian coconut balls sweetened with condensed milk and cardamom – a delightful treat for festivals and special occasions.'
+description: 'Indian coconut sweets made from toasted coconut, condensed milk, and cardamom, rolled into balls.'
 
 pubDate: 2024-02-05
 
@@ -25,10 +25,7 @@ steps:
   - title: 'Chill and Serve'
     actions:
       - 'Place the laddoos on a plate or tray lined with parchment paper and refrigerate for about 15-20 minutes to firm up.'
-      - 'Once chilled, the laddoos are ready to be served. Enjoy the homemade goodness!'
-  - title: 'Voilà!'
-    actions:
-      - 'Indulge in your creation and savor the moment. Bon appétit!'
+      - 'Once chilled, the laddoos are ready to be served.'
 
 ingredients:
   - title: ''
@@ -54,7 +51,6 @@ recipeNotes:
     'Adjust the amount of sugar according to your taste preferences. You can also use powdered sugar for a smoother texture in the laddoos.',
     'To make the laddoos more festive, add a few saffron strands to the coconut mixture.',
     'Store the laddoos in an airtight container in the refrigerator for up to one week. Bring them to room temperature before serving for the best taste and texture.',
-    'These laddoos make for a delightful gift during festivals or special occasions. Simply pack them in decorative boxes or jars.',
   ]
 
 tags: ['dessert', 'laddoo', 'indian']

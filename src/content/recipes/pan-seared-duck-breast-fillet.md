@@ -1,6 +1,6 @@
 ---
 title: 'Pan-seared duck breast fillet'
-description: "Indulge in the rich flavor of duck with this pan-seared duck breast fillet recipe. Crispy on the outside and tender on the inside, it's a luxurious dish perfect for special occasions."
+description: 'Duck breast seared skin-side down until crisp, cooked to medium-rare, and rested before slicing.'
 
 pubDate: 2024-02-29
 
@@ -29,9 +29,6 @@ steps:
       - 'Remove the duck breast from the pan and let it rest on a cutting board for 5 minutes to allow the juices to redistribute.'
       - 'Slice the duck breast diagonally into thin slices.'
       - 'Serve immediately, garnished with fresh herbs if desired.'
-  - title: 'Enjoy!'
-    actions:
-      - 'Relish the succulent and flavorful pan-seared duck breast fillet. Bon appétit!'
 
 ingredients:
   - title: ''
@@ -47,7 +44,7 @@ recipeNotes:
     'Score the duck breast skin to help render the fat and achieve a crispy skin.',
     'Letting the duck breast rest after cooking allows the juices to redistribute, ensuring a moist and tender result.',
     'For extra flavor, you can season the duck breast with herbs like thyme, rosemary, or garlic before cooking.',
-    'Serve the duck breast with sides like mashed potatoes, roasted vegetables, or a fruity sauce for a complete meal.',
+    'Serve the duck breast with sides like mashed potatoes, roasted vegetables, or a fruity sauce.',
   ]
 
 tags: ['duck', 'fillet', 'pan-sear']

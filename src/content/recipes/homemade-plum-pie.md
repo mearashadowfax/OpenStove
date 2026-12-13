@@ -1,6 +1,6 @@
 ---
 title: 'Homemade plum pie'
-description: 'Indulge in the comforting flavors of this homemade plum pie, bursting with the sweetness of ripe plums and warm spices.'
+description: 'Open plum pie with a butter crust and a cinnamon-sugar plum filling.'
 
 author: 'mearashadowfax'
 pubDate: 2024-02-04
@@ -34,9 +34,6 @@ steps:
     actions:
       - 'Once baked, remove the pie from the oven and let it cool in the pie dish for at least 15-20 minutes.'
       - 'Serve the plum pie warm or at room temperature, optionally dusted with powdered sugar or served with a scoop of vanilla ice cream.'
-  - title: 'Enjoy!'
-    actions:
-      - 'Slice and enjoy this delicious homemade plum pie with your favorite hot beverage or as a delightful dessert after a comforting meal!'
 
 ingredients:
   - title: 'For the Crust:'
@@ -77,9 +74,9 @@ ingredients:
 recipeNotes:
   [
     'If plums are not in season, you can use frozen plums or substitute with other stone fruits like peaches or cherries.',
-    'Feel free to adjust the amount of sugar in the filling according to the sweetness of the plums and your personal preference.',
+    'You can adjust the amount of sugar in the filling according to the sweetness of the plums and your personal preference.',
     'For added flavor, you can sprinkle chopped almonds or almond meal over the plum filling before baking.',
-    'Serve the pie warm for a comforting treat, or chill it in the refrigerator and serve cold on hot summer days.',
+    'Serve the pie warm, or chill it and serve cold on hot days.',
     'Store any leftovers in an airtight container in the refrigerator for up to 3-4 days. Reheat before serving if desired.',
   ]
 

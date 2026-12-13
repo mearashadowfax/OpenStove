@@ -1,6 +1,6 @@
 ---
 title: 'Arugula orange mozzarella salad'
-description: 'A refreshing salad combining peppery arugula, sweet orange segments, and creamy mozzarella with a light citrus dressing.'
+description: 'Peppery arugula with orange slices and fresh mozzarella, finished with balsamic glaze.'
 
 author: 'mearashadowfax'
 pubDate: 2024-03-05
@@ -26,7 +26,7 @@ steps:
   - title: 'Garnish and Serve'
     actions:
       - 'Sprinkle with freshly ground black pepper for extra flavor.'
-      - 'Serve immediately and enjoy the fresh and zesty flavors!'
+      - 'Serve immediately.'
 
 ingredients:
   - title: 'Ingredients:'
@@ -49,9 +49,9 @@ recipeNotes:
   [
     'Add toasted walnuts or pine nuts for extra crunch.',
     'Swap oranges for grapefruits or blood oranges for a different citrus flavor.',
-    'Try substituting mozzarella with fresh goat cheese or feta for a tangy twist.',
-    'Dressing Options: Experiment with different dressings like lemon vinaigrette or honey mustard for added variety.',
-    'Make-Ahead Tip: Prepare the ingredients ahead of time and assemble the salad just before serving to keep it fresh.',
+    'Try substituting mozzarella with fresh goat cheese or feta.',
+    'Experiment with different dressings like lemon vinaigrette or honey mustard for added variety.',
+    'Prepare the ingredients ahead of time and assemble the salad just before serving to keep it fresh.',
     'This salad pairs well with grilled chicken or fish for a light and satisfying meal.',
   ]
 

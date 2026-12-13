@@ -1,6 +1,6 @@
 ---
 title: 'Green shakshuka'
-description: 'Bring some green to your breakfast table with this fulfilling Green Shakshuka – a healthy twist on a North African classic.'
+description: 'Eggs cooked in a skillet of kale, bell pepper, onion, and jalapeño: a green take on shakshuka.'
 
 pubDate: 2024-01-11
 
@@ -26,7 +26,7 @@ steps:
     actions:
       - 'Make little wells in the mixture and carefully crack the eggs into them.'
       - "Cover the pan and let the eggs cook until they're done to your liking."
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Serve the shakshuka warm, garnished with fresh herbs and crusty bread on the side.'
 
@@ -68,10 +68,10 @@ ingredients:
 
 recipeNotes:
   [
-    'Variations: You can swap out the kale for spinach or Swiss chard.',
-    'Adding Cheese: Feel free to sprinkle some feta or goat cheese on top before serving.',
-    'Heat Level: Adjust the amount of jalapenos to control the spiciness of the dish.',
-    'Storing: Store any leftover shakshuka in the refrigerator for up to 2 days. Reheat in the microwave or on the stove over low heat before serving.',
+    'You can swap out the kale for spinach or Swiss chard.',
+    'You can sprinkle some feta or goat cheese on top before serving.',
+    'Adjust the amount of jalapenos to control the spiciness of the dish.',
+    'Store any leftover shakshuka in the refrigerator for up to 2 days. Reheat in the microwave or on the stove over low heat before serving.',
   ]
 
 tags: ['shakshuka', 'eggs', 'breakfast']

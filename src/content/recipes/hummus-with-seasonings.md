@@ -1,6 +1,6 @@
 ---
 title: 'Hummus with seasonings'
-description: 'A creamy hummus infused with aromatic spices like chili flakes and nutmeg powder. Perfect for dipping or spreading on sandwiches and wraps.'
+description: 'Hummus seasoned with cumin, chili flakes, and a pinch of nutmeg.'
 
 pubDate: 2024-02-07
 
@@ -27,9 +27,6 @@ steps:
       - 'Transfer the hummus to a serving bowl.'
       - 'Drizzle with a little extra olive oil and sprinkle with additional chili flakes and nutmeg powder for garnish.'
       - 'Serve with pita bread, crackers, fresh vegetables, or use as a spread for sandwiches and wraps.'
-  - title: 'Voilà!'
-    actions:
-      - 'Indulge in your creation and savor the moment. Bon appétit!'
 
 ingredients:
   - title: ''
@@ -65,12 +62,12 @@ ingredients:
 
 recipeNotes:
   [
-    'Chickpeas: You can use canned chickpeas for convenience or cook dried chickpeas until tender. Removing the skins results in a smoother hummus.',
-    'Tahini: Make sure to stir the tahini well before measuring, as it tends to separate. Adjust the amount according to your preference.',
-    'Consistency: Add water a little at a time to achieve your desired consistency. The hummus should be creamy and smooth.',
+    'You can use canned chickpeas for convenience or cook dried chickpeas until tender. Removing the skins results in a smoother hummus.',
+    'Make sure to stir the tahini well before measuring, as it tends to separate. Adjust the amount according to your preference.',
+    'Add water a little at a time to achieve your desired consistency. The hummus should be creamy and smooth.',
     'Adjust the amount of chili flakes according to your preference for heat. You can also add a pinch of cayenne pepper for extra spice.',
-    'Storage: Store leftover hummus in an airtight container in the refrigerator for up to one week. Drizzle a thin layer of olive oil on top to help preserve freshness.',
-    'Feel free to customize your hummus with additional spices like smoked paprika, sumac, or ground coriander for different flavor profiles.',
+    'Store leftover hummus in an airtight container in the refrigerator for up to one week. Drizzle a thin layer of olive oil on top to help preserve freshness.',
+    'You can customize your hummus with additional spices like smoked paprika, sumac, or ground coriander.',
   ]
 
 tags: ['hummus', 'dip', 'snack']

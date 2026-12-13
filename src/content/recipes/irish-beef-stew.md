@@ -1,6 +1,6 @@
 ---
 title: 'Irish beef stew'
-description: 'A traditional Irish stew made with tender beef, potatoes, carrots, and onions simmered in a rich, flavorful broth.'
+description: 'Beef stew with potatoes, carrots, and onions, simmered slowly in beef broth.'
 
 pubDate: 2024-06-30
 

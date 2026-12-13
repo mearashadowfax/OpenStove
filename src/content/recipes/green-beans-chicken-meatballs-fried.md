@@ -1,6 +1,6 @@
 ---
 title: 'Asian-style green beans fried with chicken meatballs and garlic'
-description: 'A delicious and flavorful dish combining tender chicken meatballs, crisp green beans, and aromatic garlic, all stir-fried in a delightful Asian-inspired sauce.'
+description: 'Chicken meatballs and blanched green beans stir-fried with garlic, ginger, soy sauce, and oyster sauce.'
 
 author: 'mearashadowfax'
 pubDate: 2024-04-03
@@ -95,7 +95,7 @@ recipeNotes:
     'For extra flavor, add a sprinkle of red pepper flakes or chopped chili peppers for heat.',
     'You can customize the sauce by adjusting the ratio of soy sauce to oyster sauce according to your taste preference.',
     'To make this dish vegetarian, substitute ground chicken with firm tofu or cooked chickpeas for the meatballs.',
-    'Feel free to add other vegetables like bell peppers, carrots, or mushrooms for variation and extra nutrients.',
+    'You can add other vegetables like bell peppers, carrots, or mushrooms for variation and extra nutrients.',
   ]
 
 tags: ['stir-fry', 'green beans', 'asian']

@@ -1,6 +1,6 @@
 ---
 title: 'Khao soi kai'
-description: 'Khao Soi Kai is a traditional Northern Thai dish featuring tender chicken in a fragrant curry broth, served over egg noodles and topped with crispy fried noodles.'
+description: 'Northern Thai curry noodle soup with chicken and coconut milk, topped with crispy fried noodles.'
 
 pubDate: 2024-03-30
 
@@ -33,7 +33,7 @@ steps:
   - title: 'Simmer the Soup'
     actions:
       - 'Once simmering, add the shredded chicken back into the pot.'
-      - 'Let the soup simmer gently for 15-20 minutes to allow the flavors to meld.'
+      - 'Let the soup simmer gently for 15-20 minutes.'
   - title: 'Prepare the Noodles'
     actions:
       - 'While the soup is simmering, cook egg noodles according to package instructions until al dente.'
@@ -49,7 +49,7 @@ steps:
       - 'Ladle the fragrant Khao Soi soup over the noodles.'
       - 'Top with crispy fried noodles for crunch.'
       - 'Garnish with chopped green onions, cilantro, and a wedge of lime.'
-      - 'Serve hot and enjoy the rich flavors of this Northern Thai classic!'
+      - 'Serve hot.'
 
 ingredients:
   - title: ''

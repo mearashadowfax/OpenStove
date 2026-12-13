@@ -1,6 +1,6 @@
 ---
 title: 'Chicken ragout with fried chicken drumsticks and vegetables'
-description: 'A hearty and flavorful chicken ragout served with crispy fried chicken drumsticks, sautéed onions, bell peppers, and greens.'
+description: 'Tomato-based chicken ragout with onion and bell pepper, served with pan-fried drumsticks and sautéed greens.'
 
 pubDate: 2024-02-18
 
@@ -24,7 +24,7 @@ steps:
       - 'Add diced chicken breast to the skillet and cook until browned on all sides.'
       - 'Pour in chicken broth and diced tomatoes, and bring to a simmer.'
       - 'Season with salt, pepper, and your choice of herbs or spices (such as thyme, rosemary, or paprika).'
-      - 'Cover and let the ragout simmer for 20-25 minutes, allowing the flavors to meld together and the sauce to thicken.'
+      - 'Cover and let the ragout simmer for 20-25 minutes, until the sauce thickens.'
   - title: 'Sauté the Greens'
     actions:
       - 'In a separate skillet, heat oil over medium heat.'
@@ -35,7 +35,7 @@ steps:
       - 'Arrange the fried chicken drumsticks on a serving platter.'
       - 'Spoon the chicken ragout over the drumsticks.'
       - 'Serve alongside the sautéed greens.'
-      - 'Garnish with fresh herbs, if desired, and enjoy your hearty meal!'
+      - 'Garnish with fresh herbs, if desired.'
 
 ingredients:
   - title: 'For the Fried Chicken Drumsticks:'
@@ -88,7 +88,7 @@ ingredients:
 
 recipeNotes:
   [
-    'Feel free to customize the spices and herbs used in both the fried chicken and the ragout according to your taste preferences.',
+    'You can customize the spices and herbs used in both the fried chicken and the ragout according to your taste preferences.',
     'You can add other vegetables to the ragout, such as carrots, mushrooms, or zucchini, for extra flavor and nutrition.',
     'If you prefer boneless chicken thighs, they can be used instead of chicken drumsticks for frying.',
     'For a thicker sauce in the ragout, you can mix a tablespoon of cornstarch with a bit of water and add it to the simmering sauce to thicken.',

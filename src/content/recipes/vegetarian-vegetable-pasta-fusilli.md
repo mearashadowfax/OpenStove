@@ -1,6 +1,6 @@
 ---
 title: 'Vegetarian vegetable pasta fusilli'
-description: 'Enjoy a flavorful vegetarian delight with this vegetable pasta fusilli, featuring zucchini, mushrooms, capers, and fresh greens.'
+description: 'Fusilli with sautéed zucchini, mushrooms, and capers, finished with fresh coriander.'
 
 author: 'mearashadowfax'
 pubDate: 2024-02-22
@@ -34,10 +34,7 @@ steps:
     actions:
       - 'Transfer the vegetable pasta fusilli to serving plates.'
       - 'Garnish with additional coriander leaves, if desired.'
-      - 'Serve hot and enjoy your delicious vegetarian creation!'
-  - title: 'Bon Appétit!'
-    actions:
-      - 'Savor the flavors of your homemade vegetarian vegetable pasta fusilli. Enjoy!'
+      - 'Serve hot.'
 
 ingredients:
   - title: ''
@@ -64,10 +61,10 @@ ingredients:
 
 recipeNotes:
   [
-    'For a burst of freshness, squeeze some lemon juice over the pasta before serving.',
-    'Feel free to add other vegetables like bell peppers or cherry tomatoes for extra color and flavor.',
-    'For a cheesy twist, sprinkle grated Parmesan or crumbled feta cheese over the pasta before serving.',
-    'Adjust the seasoning according to your taste preferences, and add chili flakes for a spicy kick if desired.',
+    'Squeeze some lemon juice over the pasta before serving.',
+    'You can add other vegetables like bell peppers or cherry tomatoes for extra color and flavor.',
+    'Sprinkle grated Parmesan or crumbled feta cheese over the pasta before serving.',
+    'Adjust the seasoning according to your taste preferences, and add chili flakes for heat if desired.',
     'Leftovers can be stored in an airtight container in the refrigerator for up to 3 days. Reheat gently on the stovetop or in the microwave before serving.',
   ]
 

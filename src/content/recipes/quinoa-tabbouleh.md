@@ -1,6 +1,6 @@
 ---
 title: 'Quinoa tabbouleh'
-description: 'A refreshing and nutritious twist on traditional tabbouleh, using quinoa for added protein and gluten-free goodness.'
+description: 'Tabbouleh made with quinoa instead of bulgur, with plenty of parsley, mint, and lemon.'
 
 author: 'mearashadowfax'
 pubDate: 2024-01-21
@@ -31,9 +31,6 @@ steps:
     actions:
       - 'Adjust the seasonings to your taste, adding more lemon juice, salt, or pepper if needed.'
       - 'Serve the tabbouleh at room temperature or chilled.'
-  - title: 'Voilà!'
-    actions:
-      - 'Indulge in your creation and savor the moment. Bon appétit!'
 
 ingredients:
   - title: ''
@@ -68,10 +65,10 @@ ingredients:
 
 recipeNotes:
   [
-    'Quinoa Preparation: Rinse quinoa under cold water to remove its natural coating, saponin, which can make it taste bitter or soapy.',
-    'Herbs: The herbs in this dish are key, so use the freshest parsley and mint you can find. Feel free to adjust the ratio of parsley to mint to your liking. Traditional tabbouleh has a higher ratio of parsley.',
+    'Rinse quinoa under cold water to remove its natural coating, saponin, which can make it taste bitter or soapy.',
+    'The herbs in this dish are key, so use the freshest parsley and mint you can find. You can adjust the ratio of parsley to mint to your liking. Traditional tabbouleh has a higher ratio of parsley.',
     'Lemon juice adds a bright, citrusy flavor to the salad but adjust according to your preference.',
-    'Olive Oil: Use extra-virgin olive oil for the best flavor.',
+    'Use extra-virgin olive oil for the best flavor.',
     'To make this dish even more substantial, you can add chickpeas or feta cheese for added protein and flavor.',
     'This quinoa tabbouleh can be stored in the refrigerator for up to two days, making it a great make-ahead dish.',
   ]

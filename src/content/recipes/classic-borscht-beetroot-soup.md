@@ -1,6 +1,6 @@
 ---
 title: 'Hearty beef and beetroot borscht'
-description: 'Savor the deep flavors and hearty warmth of a classic Ukrainian soup with a twist. This beef and beetroot borscht combines tender beef pieces with the traditional vibrancy of beetroots and vegetables.'
+description: 'Beef and beetroot borscht with cabbage, potato, and carrot, served with sour cream and dill.'
 
 pubDate: 2024-01-13
 
@@ -32,7 +32,7 @@ steps:
     actions:
       - 'Stir in the vinegar, adjust the seasoning if necessary.'
       - 'Add the minced garlic and cook for an additional 5 minutes to integrate the flavors.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Serve hot, with a dollop of sour cream and a sprinkle of fresh dill on top.'
 
@@ -83,7 +83,7 @@ recipeNotes:
   [
     'Cooking beef takes longer than vegetables, so brown it first and then simmer it with stock before adding other ingredients.',
     'Adjust the thickness of the soup with additional stock or water to your preference.',
-    'Traditionally served warm, this borscht is also delicious when served cold on a hot day.',
+    'Traditionally served warm, this borscht is also good served cold on a hot day.',
     'Experiment with other vegetables or add beans for a different spin on the traditional recipe.',
   ]
 

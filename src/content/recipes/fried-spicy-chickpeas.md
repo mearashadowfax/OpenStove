@@ -1,6 +1,6 @@
 ---
 title: 'Fried spicy chickpeas'
-description: 'Crispy fried chickpeas tossed in spicy seasonings for a flavorful and indulgent snack.'
+description: 'Chickpeas fried until crisp and tossed with smoked paprika, cumin, and cayenne.'
 
 author: 'mearashadowfax'
 pubDate: 2024-03-16
@@ -56,7 +56,7 @@ recipeNotes:
     'Be cautious when frying the chickpeas as they may splatter when added to the hot oil.',
     'Adjust the level of spiciness according to your preference by increasing or decreasing the amount of cayenne pepper.',
     'For extra flavor, you can sprinkle the fried chickpeas with a squeeze of fresh lemon juice before serving.',
-    'These fried spicy chickpeas are best enjoyed immediately while still crispy, but they can be stored in an airtight container at room temperature for up to 2 days.',
+    'These fried spicy chickpeas are best eaten immediately while still crispy, but they can be stored in an airtight container at room temperature for up to 2 days.',
   ]
 
 tags: ['chickpeas', 'spicy', 'fried']

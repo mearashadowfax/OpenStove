@@ -33,9 +33,6 @@ steps:
     actions:
       - 'Transfer the Uyghur Guiru Lagman Noodles to a serving bowl.'
       - 'Garnish with sliced green onions and a sprinkle of sesame seeds, if desired.'
-  - title: 'Enjoy!'
-    actions:
-      - 'Enjoy it while hot!'
 
 ingredients:
   - title: ''
@@ -75,10 +72,9 @@ ingredients:
 recipeNotes:
   [
     'You can adjust the spiciness of the dish by adding more or less chili paste according to your preference.',
-    'Feel free to customize the vegetables based on what you have on hand or your personal taste.',
+    'You can customize the vegetables based on what you have on hand or your personal taste.',
     'For a heartier version, you can add cooked chicken, beef, or tofu to the dish.',
     'This dish pairs well with a side of pickled vegetables or a cucumber salad.',
-    'To make it a complete meal, serve with a cup of hot green tea or a refreshing glass of iced tea.',
   ]
 
 tags: ['uyghur', 'noodles', 'vegetarian']

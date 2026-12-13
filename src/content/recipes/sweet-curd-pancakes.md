@@ -1,6 +1,6 @@
 ---
 title: 'Sweet curd pancakes with cottage cheese'
-description: 'Delicious and fluffy sweet curd pancakes, known as Syrniki, served with a creamy cottage cheese topping.'
+description: 'Syrniki: small cottage cheese pancakes, pan-fried and served with honey-sweetened cottage cheese.'
 
 pubDate: 2024-06-16
 
@@ -33,7 +33,7 @@ steps:
       - 'Arrange the warm Syrniki on a serving plate.'
       - 'Top with a generous dollop of cottage cheese.'
       - 'Garnish with a drizzle of honey, if desired.'
-      - 'Serve immediately as a delightful breakfast or dessert.'
+      - 'Serve immediately for breakfast or dessert.'
 
 ingredients:
   - title: 'For the Syrniki Batter:'
@@ -70,10 +70,10 @@ ingredients:
 
 recipeNotes:
   [
-    'Texture: For a smoother texture, blend the cottage cheese before mixing it into the batter.',
-    'Sweetness: Adjust the amount of sugar in the batter to taste. You can also use honey or maple syrup as a natural sweetener.',
-    'Flavor Variations: Add a splash of lemon zest or a pinch of cinnamon to the batter for a different flavor twist.',
-    'Serving Suggestions: Syrniki pairs well with fresh berries, a dollop of sour cream, or a sprinkle of powdered sugar.',
+    'For a smoother texture, blend the cottage cheese before mixing it into the batter.',
+    'Adjust the amount of sugar in the batter to taste. You can also use honey or maple syrup as a natural sweetener.',
+    'Add a little lemon zest or a pinch of cinnamon to the batter.',
+    'Syrniki pairs well with fresh berries, a dollop of sour cream, or a sprinkle of powdered sugar.',
   ]
 
 tags: ['pancakes', 'breakfast', 'dessert']

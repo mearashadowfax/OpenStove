@@ -1,6 +1,6 @@
 ---
 title: 'Peanut butter banana sandwich with chia seeds'
-description: 'Enjoy a classic combination of creamy peanut butter and ripe banana slices in this satisfying sandwich topped with nutritious chia seeds.'
+description: 'Two slices of bread with peanut butter, sliced banana, and chia seeds. Ready in five minutes.'
 
 pubDate: 2024-02-17
 
@@ -24,7 +24,7 @@ steps:
   - title: 'Slice and Serve'
     actions:
       - 'Using a sharp knife, carefully slice the sandwich diagonally to create two triangular halves.'
-      - 'Serve immediately and enjoy this delicious and nutritious peanut butter banana sandwich!'
+      - 'Serve immediately.'
 
 ingredients:
   - title: ''
@@ -45,9 +45,8 @@ recipeNotes:
   [
     'Choose whole grain or whole wheat bread for added fiber and nutrients.',
     'For extra sweetness, you can drizzle honey or sprinkle a bit of cinnamon over the banana slices before adding chia seeds.',
-    'Feel free to customize your sandwich by adding other toppings such as honey, sliced strawberries, or a dash of cinnamon.',
+    'You can customize your sandwich by adding other toppings such as honey, sliced strawberries, or a dash of cinnamon.',
     'To make it a more substantial meal, pair the sandwich with a glass of milk or a serving of Greek yogurt.',
-    'This sandwich is a great source of protein, healthy fats, and carbohydrates, making it a perfect choice for a quick and satisfying snack.',
   ]
 
 tags: ['sandwich', 'peanut butter', 'snack']

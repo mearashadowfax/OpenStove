@@ -1,6 +1,6 @@
 ---
 title: 'Homemade pound cake with almonds'
-description: 'A dense and buttery pound cake bursting with almond flavor. Perfect for tea time or a delightful afternoon snack.'
+description: 'Dense, buttery loaf cake flavored with almond extract and sliced almonds.'
 
 author: 'mearashadowfax'
 pubDate: 2024-04-24
@@ -29,7 +29,7 @@ steps:
     actions:
       - 'Let the cake cool in the pan for 10 minutes before transferring it to a wire rack to cool completely.'
       - 'Dust with powdered sugar for an optional finishing touch.'
-      - 'Slice and serve your homemade pound cake with almonds, enjoying its rich flavor and delightful texture.'
+      - 'Slice and serve.'
 
 ingredients:
   - title: ''

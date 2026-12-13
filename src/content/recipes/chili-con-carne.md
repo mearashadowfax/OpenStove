@@ -1,6 +1,6 @@
 ---
 title: 'Chili con carne'
-description: 'A robust and flavorful stew featuring ground beef, a medley of beans, and a rich tomato base with a perfect blend of spices.'
+description: 'Ground beef chili with kidney beans, black beans, tomatoes, and bell pepper.'
 
 pubDate: 2024-06-30
 
@@ -32,7 +32,7 @@ steps:
   - title: 'Add Beans and Simmer'
     actions:
       - 'Add the drained and rinsed beans to the pot.'
-      - 'Simmer for another 15 minutes, allowing the flavors to meld together.'
+      - 'Simmer for another 15 minutes.'
   - title: 'Finish and Serve'
     actions:
       - 'Season with salt and pepper to taste.'
@@ -97,7 +97,7 @@ ingredients:
 recipeNotes:
   [
     'For a deeper flavor, let the chili simmer on low heat for up to an hour, stirring occasionally.',
-    'Feel free to adjust the spice level by adding more chili powder or including fresh chopped chili peppers.',
+    'You can adjust the spice level by adding more chili powder or including fresh chopped chili peppers.',
     'This chili can be made ahead and tastes even better the next day as the flavors have time to develop. Store in an airtight container in the refrigerator.',
   ]
 

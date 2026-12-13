@@ -1,6 +1,6 @@
 ---
 title: 'Classic minestrone soup'
-description: 'A comforting and hearty soup full of beans, pasta, and vegetables. Perfect to warm you up on a cold day.'
+description: 'Italian vegetable soup with beans, small pasta, and spinach in a tomato broth.'
 
 pubDate: 2024-01-10
 
@@ -21,7 +21,7 @@ steps:
   - title: 'Add the Pasta'
     actions:
       - 'Add the pasta to the pot and continue cooking until the pasta is al dente. Then stir in the chopped spinach.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Serve the soup hot, topped with a sprinkle of Parmesan cheese and a side of crusty bread.'
 
@@ -69,10 +69,10 @@ ingredients:
         name: 'Crusty bread, for serving'
 
 recipeNotes:
-  - 'Feel free to add other vegetables such as zucchini, green beans, or kale to the soup.'
+  - 'You can add other vegetables such as zucchini, green beans, or kale to the soup.'
   - "This soup can be made ahead of time and reheated just before serving. It's a great option for meal prep."
-  - 'Storage: Leftover soup can be stored in the refrigerator for up to 3 days, or frozen in an airtight container for up to 3 months.'
-  - 'Gluten-Free: To make this soup gluten-free, use gluten-free pasta.'
+  - 'Leftover soup can be stored in the refrigerator for up to 3 days, or frozen in an airtight container for up to 3 months.'
+  - 'To make this soup gluten-free, use gluten-free pasta.'
 
 tags: ['soup', 'minestrone', 'italian']
 ---

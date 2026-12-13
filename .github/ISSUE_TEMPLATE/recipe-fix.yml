@@ -1,0 +1,25 @@
+name: Report a recipe mistake
+description: A wrong quantity, a missing ingredient, an unclear step or a typo in a recipe.
+title: 'Fix: '
+labels: ['recipe-fix']
+body:
+  - type: input
+    id: recipe
+    attributes:
+      label: Recipe
+      description: The recipe file or its page address. Filled in for you when you come from a recipe page.
+      placeholder: src/content/recipes/tomato-soup.md
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Quote the line if you can, and say what happened when you cooked it.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix
+      description: Optional. What it should say instead.

@@ -1,6 +1,6 @@
 ---
 title: 'Baked pizza with tomatoes, cheese, olives, salami, and a fried egg'
-description: 'A delicious homemade pizza loaded with juicy tomatoes, melted cheese, flavorful salami, tangy olives, and topped with a perfectly fried egg – the ultimate treat for pizza lovers.'
+description: 'Homemade pizza topped with tomatoes, mozzarella, olives, and salami, finished with a fried egg.'
 
 pubDate: 2024-01-05
 
@@ -28,9 +28,9 @@ steps:
   - title: 'Add the Fried Egg'
     actions:
       - 'While the pizza is baking, fry an egg in a pan to your preferred doneness. Once the pizza is done, slide the egg onto the center of the pizza.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
-      - 'Slice the pizza and enjoy it hot.'
+      - 'Slice the pizza and serve it hot.'
 
 ingredients:
   - title: 'For the Pizza Dough:'
@@ -74,9 +74,9 @@ ingredients:
 
 recipeNotes:
   [
-    'Dough: If you lack time, you can use store-bought pizza dough.',
-    'Toppings: Although this classic combination is delicious, the toppings for pizza are highly customizable. You can add your favorite ingredients according to your taste.',
-    'Baking Tip: For the best results, bake your pizza on a baking stone or a baking tray preheated in the oven.',
+    'If you lack time, you can use store-bought pizza dough.',
+    'Swap the toppings for whatever you like on a pizza.',
+    'For the best results, bake your pizza on a baking stone or a baking tray preheated in the oven.',
     "Pizza leftovers can be stored in the refrigerator for up to 2-3 days. It's best to reheat slices in a toaster oven or regular oven to maintain the crust's texture.",
   ]
 

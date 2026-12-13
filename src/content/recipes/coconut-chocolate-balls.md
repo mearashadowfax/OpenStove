@@ -1,6 +1,6 @@
 ---
 title: 'Coconut chocolate balls'
-description: 'Satisfy your sweet tooth with these irresistible coconut chocolate balls, a delightful candy dessert that combines the flavors of coconut and chocolate in every bite.'
+description: 'No-bake coconut and condensed milk balls dipped in melted chocolate.'
 
 author: 'mearashadowfax'
 pubDate: 2024-02-20
@@ -31,10 +31,7 @@ steps:
   - title: 'Set and Serve'
     actions:
       - 'Return the baking sheet to the refrigerator for another 15-20 minutes to allow the chocolate coating to set.'
-      - 'Once set, the coconut chocolate balls are ready to be served. Enjoy these decadent treats!'
-  - title: 'Voilà!'
-    actions:
-      - 'Indulge in your creation and savor the moment. Bon appétit!'
+      - 'Once set, the coconut chocolate balls are ready to be served.'
 
 ingredients:
   - title: ''
@@ -61,7 +58,6 @@ recipeNotes:
     'If the coconut mixture is too dry, add more condensed milk, a little at a time, until it reaches the desired consistency.',
     'To prevent the chocolate from seizing when melting, ensure that all utensils and bowls are completely dry before use.',
     'Store the coconut chocolate balls in an airtight container in the refrigerator for up to one week.',
-    'These delicious treats are perfect for parties, potlucks, or as edible gifts for friends and family.',
   ]
 
 tags: ['dessert', 'coconut', 'chocolate']

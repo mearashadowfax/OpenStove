@@ -1,6 +1,6 @@
 ---
 title: 'Fresh garden vegetables salad mix'
-description: 'A refreshing salad bursting with the flavors of fresh garden vegetables, perfect for a light and nutritious meal.'
+description: 'Cucumber, tomato, bell pepper, and red onion with dill and a balsamic dressing.'
 
 pubDate: 2024-03-24
 
@@ -29,7 +29,7 @@ steps:
     actions:
       - 'Transfer the fresh garden vegetables salad mix to serving plates or bowls.'
       - 'Garnish with additional fresh dill if desired.'
-      - 'Serve immediately and enjoy this delightful and nutritious salad!'
+      - 'Serve immediately.'
 
 ingredients:
   - title: ''
@@ -60,11 +60,11 @@ ingredients:
 
 recipeNotes:
   [
-    'Freshness Tip: Choose the freshest vegetables available for the best flavor and texture.',
-    'Customization: Feel free to add other fresh garden vegetables such as lettuce, radishes, or carrots according to your preference.',
-    'Dressing Variation: You can swap the balsamic vinaigrette with a lemon vinaigrette or a creamy ranch dressing for different flavor profiles.',
-    'Make Ahead: You can prepare the vegetables ahead of time and store them in the refrigerator, but dress the salad just before serving to keep it crisp and fresh.',
-    'Garnish with additional fresh herbs like parsley or basil for an extra burst of flavor.',
+    'Choose the freshest vegetables available for the best flavor and texture.',
+    'You can add other fresh garden vegetables such as lettuce, radishes, or carrots according to your preference.',
+    'You can swap the balsamic vinaigrette with a lemon vinaigrette or a creamy ranch dressing.',
+    'You can prepare the vegetables ahead of time and store them in the refrigerator, but dress the salad just before serving to keep it crisp and fresh.',
+    'Garnish with additional fresh herbs like parsley or basil.',
   ]
 
 tags: ['salad', 'vegetables', 'fresh']

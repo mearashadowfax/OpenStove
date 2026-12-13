@@ -1,6 +1,6 @@
 ---
 title: 'Tagliatelle pasta with mussels and mushrooms'
-description: 'A delightful Italian-inspired dish featuring tender mussels and savory mushrooms tossed with tagliatelle pasta in a flavorful garlic and white wine sauce.'
+description: 'Tagliatelle with mussels and mushrooms in a garlic and white wine sauce.'
 
 author: 'mearashadowfax'
 pubDate: 2024-02-01
@@ -43,7 +43,7 @@ steps:
     actions:
       - 'Divide the pasta and mussel mixture among serving plates or bowls.'
       - 'Garnish with freshly chopped parsley and a squeeze of lemon juice, if desired.'
-      - 'Serve immediately and enjoy the delicious flavors of this Italian-inspired dish!'
+      - 'Serve immediately.'
 
 ingredients:
   - title: ''
@@ -81,12 +81,12 @@ ingredients:
 
 recipeNotes:
   [
-    'Mussels: Make sure to discard any mussels with broken shells or that do not close when tapped, as they may be dead and should not be consumed.',
-    'Pasta Water: Reserve some of the pasta cooking water to help create a silky sauce that coats the pasta evenly.',
-    'Feel free to add other seafood like shrimp or clams, or incorporate additional vegetables such as cherry tomatoes or spinach.',
-    'Wine Substitute: If you prefer not to use alcohol, you can substitute the white wine with seafood or vegetable broth.',
-    'This dish is best enjoyed fresh, but any leftovers can be stored in an airtight container in the refrigerator for up to 2 days.',
-    'Garnish: Freshly chopped parsley adds a vibrant color and herbaceous flavor to the dish. A squeeze of lemon juice just before serving adds brightness and freshness.',
+    'Make sure to discard any mussels with broken shells or that do not close when tapped, as they may be dead and should not be consumed.',
+    'Reserve some of the pasta cooking water to help create a silky sauce that coats the pasta evenly.',
+    'You can add other seafood like shrimp or clams, or incorporate additional vegetables such as cherry tomatoes or spinach.',
+    'If you prefer not to use alcohol, you can substitute the white wine with seafood or vegetable broth.',
+    'This dish is best eaten fresh, but any leftovers can be stored in an airtight container in the refrigerator for up to 2 days.',
+    'A squeeze of lemon juice just before serving brightens the dish.',
   ]
 
 tags: ['italian', 'pasta', 'mussels']

@@ -1,6 +1,6 @@
 ---
 title: 'Beef stir-fry with sweet peppers and green beans'
-description: 'A savory and colorful dish featuring tender beef strips stir-fried with sweet peppers and crisp green beans.'
+description: 'Soy- and ginger-marinated beef strips stir-fried with sweet peppers and green beans.'
 
 author: 'mearashadowfax'
 pubDate: 2024-02-23
@@ -42,10 +42,7 @@ steps:
     actions:
       - 'Transfer the beef stir-fry with sweet peppers and green beans to a serving dish.'
       - 'Garnish with sliced green onions or sesame seeds if desired.'
-      - 'Serve hot over steamed rice or noodles, and enjoy!'
-  - title: 'Bon Appétit!'
-    actions:
-      - 'Delight in the savory flavors of your homemade beef stir-fry. Enjoy!'
+      - 'Serve hot over steamed rice or noodles.'
 
 ingredients:
   - title: 'For the Beef Marinade:'
@@ -91,8 +88,8 @@ recipeNotes:
   [
     'Choose tender cuts of beef like sirloin or flank steak for the best results.',
     'For added heat, include sliced chili peppers or a dash of chili flakes in the stir-fry.',
-    'Feel free to add other vegetables like broccoli, carrots, or snap peas for variety.',
-    'Serve the stir-fry immediately to enjoy the crisp texture of the vegetables.',
+    'You can add other vegetables like broccoli, carrots, or snap peas for variety.',
+    'Serve the stir-fry immediately, while the vegetables are still crisp.',
     'Leftovers can be refrigerated and reheated, but note that the vegetables may soften upon reheating.',
     'Adjust the seasoning and soy sauce according to your taste preference.',
   ]

@@ -1,6 +1,6 @@
 ---
 title: 'Fried chicken liver with onions and herbs'
-description: 'Enjoy the rich, iron-packed flavor of chicken livers fried with caramelized onions and fragrant herbs.'
+description: 'Chicken livers fried with caramelized onions, garlic, thyme, and parsley.'
 
 pubDate: 2024-01-10
 

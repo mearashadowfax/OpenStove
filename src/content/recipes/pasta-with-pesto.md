@@ -1,7 +1,7 @@
 ---
 title: 'Pasta with pesto & sun-dried tomato sauce, cauliflower, and carrots'
 cardTitle: 'Pasta with pesto & sun-dried tomato'
-description: 'Enjoy a bowl of your favorite pasta tossed in a savory pesto and sun-dried tomato sauce, served with roasted cauliflower and colorful carrots – a satisfying and nutrient-rich meal.'
+description: 'Pasta in a blended pesto and sun-dried tomato sauce with roasted cauliflower and carrots.'
 
 pubDate: 2024-01-11
 
@@ -27,7 +27,7 @@ steps:
     actions:
       - 'Drain the pasta, reserving some pasta water. Mix the pasta with the prepared sauce, adding pasta water as necessary to achieve the desired consistency.'
       - 'Stir in the roasted vegetables.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Spoon the pasta into bowls and serve immediately, garnished with fresh herbs and Parmesan.'
 
@@ -63,8 +63,8 @@ ingredients:
 recipeNotes:
   [
     'You can use any pasta of your choice, like spaghetti, fusilli, or farfalle. Note that cooking times may vary with different pasta shapes; please adjust accordingly.',
-    'Pesto: If you have fresh basil, you can make your own homemade pesto.',
-    'Sun-Dried Tomatoes: If using sun-dried tomatoes not packed in oil, rehydrate them in warm water for about 20 minutes before using.',
+    'If you have fresh basil, you can make your own homemade pesto.',
+    'If using sun-dried tomatoes not packed in oil, rehydrate them in warm water for about 20 minutes before using.',
   ]
 
 tags: ['pasta', 'pesto', 'cauliflower']

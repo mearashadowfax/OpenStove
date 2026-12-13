@@ -1,6 +1,6 @@
 ---
 title: 'Sweet and sour chicken balls'
-description: 'Crispy, golden brown chicken encased in a tangy, sticky sweet and sour sauce. A classic Chinese dish right in the comfort of your own home.'
+description: 'Fried chicken pieces coated in a sweet and sour sauce of vinegar, sugar, and ketchup.'
 
 pubDate: 2024-01-17
 
@@ -64,9 +64,9 @@ ingredients:
 
 recipeNotes:
   [
-    "Chicken: If you prefer, you can use chicken thigh meat instead of breast. It's juicier and has more flavor.",
-    "Deep Frying Tip: Don't overcrowd the pan when you're frying the chicken, it will lower the temperature of the oil and your chicken won't get as crispy.",
-    'Sauce: If you prefer a smoother sauce, you can blend the sauce ingredients until smooth before cooking.',
+    "If you prefer, you can use chicken thigh meat instead of breast. It's juicier and has more flavor.",
+    "Don't overcrowd the pan when you're frying the chicken, it will lower the temperature of the oil and your chicken won't get as crispy.",
+    'If you prefer a smoother sauce, you can blend the sauce ingredients until smooth before cooking.',
   ]
 
 tags: ['chicken', 'sweet-and-sour', 'chinese']

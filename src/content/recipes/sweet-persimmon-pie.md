@@ -1,6 +1,6 @@
 ---
 title: 'Sweet persimmon pie'
-description: 'A delightful dessert featuring the unique flavor of ripe persimmons in a sweet and creamy pie filling, nestled in a flaky crust.'
+description: 'Custard-style pie with diced ripe persimmons, cream, and cinnamon in a pre-baked crust.'
 
 pubDate: 2024-03-16
 
@@ -27,7 +27,7 @@ steps:
       - 'Pour the persimmon filling into the pre-baked pie crust.'
       - 'Bake the pie in the preheated oven for 45-50 minutes, or until the filling is set and the crust is golden brown.'
       - 'Once baked, remove the pie from the oven and let it cool completely before slicing and serving.'
-  - title: 'Serve and Enjoy'
+  - title: 'Serve'
     actions:
       - 'Slice the sweet persimmon pie and serve it either warm or chilled, optionally topped with whipped cream or vanilla ice cream.'
 
@@ -61,7 +61,7 @@ ingredients:
 recipeNotes:
   [
     'Make sure to use ripe persimmons for the filling, as they will provide the best flavor and texture.',
-    'Feel free to adjust the sweetness of the pie by increasing or decreasing the amount of sugar according to your taste preferences.',
+    'You can adjust the sweetness of the pie by increasing or decreasing the amount of sugar according to your taste preferences.',
     'You can add a splash of vanilla extract or a pinch of nutmeg to the filling for added flavor.',
     'Store any leftover pie in the refrigerator, tightly covered, for up to 3 days.',
     'This pie can also be made with other varieties of persimmons, but be sure to adjust the sugar accordingly based on the sweetness of the fruit.',

@@ -1,6 +1,6 @@
 ---
 title: 'Juicy pork steak with rosemary and tomatoes'
-description: 'Savor the succulence of tender pork steak infused with aromatic rosemary and accompanied by sweet, juicy tomatoes.'
+description: 'Pan-seared pork steak finished with rosemary, blistered cherry tomatoes, and a quick pan sauce.'
 
 pubDate: 2024-01-30
 
@@ -34,13 +34,10 @@ steps:
       - 'Remove the pork steak from the pan and let it rest on a cutting board for a few minutes to allow the juices to redistribute.'
       - 'Slice the steak against the grain into thick, juicy pieces.'
       - 'Arrange the sliced steak on a serving platter, spooning the tomatoes and pan sauce over the top.'
-  - title: 'Garnish and Enjoy!'
+  - title: 'Garnish and Serve'
     actions:
-      - 'Garnish with fresh rosemary sprigs for a burst of fragrance.'
-      - 'Serve the juicy pork steak alongside your favorite side dishes, such as roasted potatoes or steamed vegetables.'
-  - title: 'Voilà!'
-    actions:
-      - 'Indulge in your creation and savor the moment. Bon appétit!'
+      - 'Garnish with fresh rosemary sprigs.'
+      - 'Serve the pork steak alongside your favorite side dishes, such as roasted potatoes or steamed vegetables.'
 
 ingredients:
   - title: ''
@@ -66,11 +63,11 @@ ingredients:
 recipeNotes:
   [
     'Choose a pork steak with a good amount of marbling for optimal juiciness and flavor.',
-    'Ensure the pan is hot before adding the steak to achieve a perfect sear.',
+    'Ensure the pan is hot before adding the steak to get a good sear.',
     'Adjust cooking time based on the thickness of the steak; pork is safe at 145°F (63°C) after a 3-minute rest.',
-    'Feel free to add other herbs or spices to customize the flavor profile of the dish.',
-    'For a complete meal, serve the pork steak with a side of mashed potatoes or a crisp salad.',
-    'Leftovers can be refrigerated and enjoyed the next day, either cold or reheated gently in the microwave or oven.',
+    'You can add other herbs or spices.',
+    'Serve the pork steak with a side of mashed potatoes or a crisp salad.',
+    'Leftovers can be refrigerated and eaten the next day, either cold or reheated gently in the microwave or oven.',
   ]
 
 tags: ['pork', 'steak', 'pan-cooked']

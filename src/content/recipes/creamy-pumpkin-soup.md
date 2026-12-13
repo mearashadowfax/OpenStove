@@ -1,6 +1,6 @@
 ---
 title: 'Homemade creamy pumpkin soup'
-description: 'Warm and comforting, this creamy pumpkin soup is a fall favorite, loaded with flavor and easy to prepare.'
+description: 'Blended pumpkin soup with sage, nutmeg, and cinnamon, finished with cream.'
 
 pubDate: 2024-01-11
 
@@ -27,7 +27,7 @@ steps:
   - title: 'Stir in Cream'
     actions:
       - 'Stir in the heavy cream and season with salt and pepper.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Serve the soup hot, garnished with extra cream and fresh sage.'
 
@@ -69,8 +69,8 @@ ingredients:
 
 recipeNotes:
   [
-    'Pumpkin Variation: You can replace fresh pumpkin with butternut squash or sweet potatoes for a different flavor.',
-    'Vegan Variation: Substitute heavy cream with coconut cream or a dairy-free milk alternative to make this soup vegan.',
+    'You can replace fresh pumpkin with butternut squash or sweet potatoes for a different flavor.',
+    'Substitute heavy cream with coconut cream or a dairy-free milk alternative to make this soup vegan.',
     'Be very careful when blending hot soup. If using a standard blender, be sure to let the soup cool somewhat before blending.',
     'This soup can be stored in the refrigerator for up to 4 days. It also freezes well for up to 2 months.',
   ]

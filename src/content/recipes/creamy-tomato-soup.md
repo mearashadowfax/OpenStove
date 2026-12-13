@@ -1,6 +1,6 @@
 ---
 title: 'Creamy tomato soup'
-description: 'A velvety and comforting classic – this creamy tomato soup is simple to make and perfect for any season.'
+description: 'Blended tomato soup with carrot, celery, and herbs, finished with a little cream.'
 
 author: 'mearashadowfax'
 pubDate: 2024-01-17
@@ -21,7 +21,7 @@ steps:
     actions:
       - 'Pour in the tomatoes (with their juices if using canned) and vegetable broth.'
       - 'Add the dried oregano and basil. Bring to a simmer.'
-      - 'Cover and cook on low heat for 25-30 minutes, or until the vegetables are tender and the flavors have melded together.'
+      - 'Cover and cook on low heat for 25-30 minutes, or until the vegetables are tender.'
   - title: 'Blend and Finish the Soup'
     actions:
       - 'Use an immersion blender to blend the soup until smooth, or carefully transfer to a countertop blender in batches.'
@@ -30,9 +30,6 @@ steps:
   - title: 'Serve the Soup'
     actions:
       - 'Serve hot, garnished with fresh basil leaves and optional croutons or a drizzle of cream.'
-  - title: 'Voilà!'
-    actions:
-      - 'Indulge in your creation and savor the moment. Bon appétit!'
 
 ingredients:
   - title: ''
@@ -72,13 +69,13 @@ ingredients:
 
 recipeNotes:
   [
-    'Tomato Choice: For the richest flavor, use ripe, in-season tomatoes. If out of season, canned San Marzano tomatoes are a good substitute.',
-    'Cream Alternatives: For a vegan version, use coconut milk or cashew cream instead of dairy cream.',
+    'For the richest flavor, use ripe, in-season tomatoes. If out of season, canned San Marzano tomatoes are a good substitute.',
+    'For a vegan version, use coconut milk or cashew cream instead of dairy cream.',
     'For a smoother soup, blend thoroughly. For a chunkier texture, blend only half or use a potato masher.',
     'Garnish with fresh basil or croutons for extra flavor and crunch.',
-    'Storing: This soup can be stored in an airtight container in the fridge for up to 3 days, or freeze for longer storage.',
+    'This soup can be stored in an airtight container in the fridge for up to 3 days, or freeze for longer storage.',
     "The soup's consistency can be adjusted according to your preference by adding more broth or cream.",
-    'This creamy tomato soup pairs wonderfully with a grilled cheese sandwich or a side salad for a complete meal.',
+    'This creamy tomato soup goes well with a grilled cheese sandwich or a side salad.',
     'For an extra touch of richness, a dollop of crème fraîche or a sprinkle of grated Parmesan cheese can also be added upon serving.',
   ]
 

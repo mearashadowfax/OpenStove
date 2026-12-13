@@ -1,6 +1,6 @@
 ---
 title: 'Raw avocado chocolate mousse topped with hazelnuts'
-description: "Indulge in a decadent yet healthy dessert with this raw avocado chocolate mousse. Topped with crunchy hazelnuts, it's a treat that's both delicious and nutritious."
+description: 'Chocolate mousse made from avocado, cacao, and maple syrup, topped with crushed hazelnuts.'
 
 author: 'mearashadowfax'
 pubDate: 2024-01-18
@@ -23,9 +23,6 @@ steps:
   - title: 'Add Toppings and Serve'
     actions:
       - 'Before serving, top each mousse with crushed hazelnuts for added crunch and flavor.'
-  - title: 'Voilà!'
-    actions:
-      - 'Indulge in your creation and savor the moment. Bon appétit!'
 
 ingredients:
   - title: ''
@@ -54,10 +51,10 @@ ingredients:
 recipeNotes:
   [
     'Ensure all the ingredients are at room temperature to achieve the smoothest texture.',
-    'Sweetener Alternatives: You can adjust the type and amount of sweetener based on your preference. Agave syrup is another vegan option you can use.',
-    'Texture Tip: For an even smoother mousse, strain the mixture through a sieve to remove any avocado lumps before chilling.',
-    'Toppings: Get creative with toppings by adding whipped coconut cream, fresh raspberries, or a sprinkle of sea salt.',
-    'Chill Time: For a firmer texture, let the mousse chill overnight. This also allows the flavors to meld together beautifully.',
+    'You can adjust the type and amount of sweetener based on your preference. Agave syrup is another vegan option you can use.',
+    'For an even smoother mousse, strain the mixture through a sieve to remove any avocado lumps before chilling.',
+    'Get creative with toppings by adding whipped coconut cream, fresh raspberries, or a sprinkle of sea salt.',
+    'For a firmer texture, let the mousse chill overnight.',
   ]
 
 tags: ['dessert', 'vegan', 'gluten-free']

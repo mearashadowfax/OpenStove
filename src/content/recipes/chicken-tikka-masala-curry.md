@@ -1,6 +1,6 @@
 ---
 title: 'Chicken tikka masala curry'
-description: 'A rich and flavorful Indian curry featuring tender chicken tikka pieces in a creamy tomato-based sauce infused with aromatic herbs and peppers.'
+description: 'Yogurt-marinated chicken, grilled and then simmered in a spiced tomato and coconut milk sauce.'
 
 author: 'mearashadowfax'
 pubDate: 2024-02-26
@@ -20,12 +20,12 @@ steps:
       - 'In a large skillet or pan, heat oil over medium heat.'
       - 'Add chopped onions, garlic, and ginger. Sauté until onions are soft and translucent.'
       - 'Stir in chopped bell peppers, diced tomatoes, tomato paste, and a blend of ground cumin, coriander, and chili powder. Cook for another 5-7 minutes, until the peppers are tender.'
-      - 'Pour in coconut milk and stir to combine. Let the sauce simmer gently for 10-15 minutes, allowing the flavors to meld together.'
+      - 'Pour in coconut milk and stir to combine. Let the sauce simmer gently for 10-15 minutes.'
   - title: 'Cook the Chicken'
     actions:
       - 'While the sauce simmers, preheat the grill or oven broiler to high heat.'
       - 'Thread the marinated chicken onto skewers and grill or broil until cooked through and slightly charred, about 10-12 minutes, turning occasionally. Alternatively, you can cook the chicken in a hot skillet on the stove.'
-      - 'Once cooked, remove the chicken from the skewers and add it to the simmering sauce. Let it simmer together for an additional 5-10 minutes to allow the flavors to meld.'
+      - 'Once cooked, remove the chicken from the skewers and add it to the simmering sauce. Let it simmer together for an additional 5-10 minutes.'
   - title: 'Finish and Serve'
     actions:
       - 'Stir in chopped fresh cilantro and a squeeze of lemon juice to the curry.'
@@ -106,7 +106,7 @@ recipeNotes:
     'For a smokier flavor, you can char the bell peppers before adding them to the sauce.',
     'If using wooden skewers for grilling, soak them in water for at least 30 minutes before threading the chicken onto them to prevent burning.',
     'This dish pairs well with steamed rice, naan bread, or even roasted vegetables.',
-    'Feel free to customize the recipe by adding other vegetables like peas, carrots, or potatoes.',
+    'You can customize the recipe by adding other vegetables like peas, carrots, or potatoes.',
   ]
 
 tags: ['chicken', 'curry', 'indian']

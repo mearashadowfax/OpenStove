@@ -1,6 +1,6 @@
 ---
 title: 'Creamy mushroom and spinach soup'
-description: 'A comforting and creamy soup loaded with earthy mushrooms and nutritious spinach.'
+description: 'Blended cremini mushroom soup with spinach and cream, topped with sautéed mushrooms.'
 
 author: 'mearashadowfax'
 pubDate: 2024-02-01
@@ -32,13 +32,13 @@ steps:
   - title: 'Add Spinach and Cream'
     actions:
       - 'Stir in the chopped spinach and let it wilt into the soup.'
-      - 'Pour in the heavy cream and stir until well combined. Simmer for an additional 5 minutes, allowing the flavors to meld together.'
+      - 'Pour in the heavy cream and stir until well combined. Simmer for an additional 5 minutes.'
   - title: 'Adjust Seasonings and Serve'
     actions:
       - 'Taste the soup and adjust the seasoning with salt and pepper, if needed.'
       - 'Ladle the creamy mushroom and spinach soup into bowls.'
       - 'Garnish each bowl with a spoonful of the reserved sautéed mushrooms and a sprinkle of freshly chopped parsley.'
-      - 'Serve hot and enjoy!'
+      - 'Serve hot.'
 
 ingredients:
   - title: ''
@@ -81,11 +81,11 @@ ingredients:
 
 recipeNotes:
   [
-    'Mushroom Varieties: You can use a variety of mushrooms such as button mushrooms, shiitake, or portobello for different flavor profiles.',
-    'Creamy Texture: For an even creamier texture, you can blend in some cooked potatoes or add a dollop of sour cream before serving.',
+    'You can use a variety of mushrooms such as button mushrooms, shiitake, or portobello.',
+    'For an even creamier texture, you can blend in some cooked potatoes or add a dollop of sour cream before serving.',
     'Store any leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently on the stovetop, adding a splash of broth or cream if needed to thin the soup.',
-    'Feel free to add other herbs like rosemary or parsley for added flavor, or a pinch of nutmeg for a hint of warmth.',
-    'Vegetarian/Vegan Option: Substitute the butter with olive oil and use coconut cream instead of heavy cream for a vegan-friendly version.',
+    'You can add other herbs like rosemary or parsley for added flavor, or a pinch of nutmeg for a hint of warmth.',
+    'Substitute the butter with olive oil and use coconut cream instead of heavy cream for a vegan-friendly version.',
   ]
 
 tags: ['soup', 'mushrooms', 'spinach']

@@ -1,6 +1,6 @@
 ---
 title: 'Homemade oat pancakes with blueberries'
-description: 'Start your day with these wholesome oat pancakes, bursting with the fresh sweetness of blueberries – a healthy twist on a breakfast classic.'
+description: 'Oat flour pancakes with fresh blueberries folded into the batter.'
 
 pubDate: 2024-01-11
 
@@ -30,9 +30,6 @@ steps:
   - title: 'Serve with Toppings'
     actions:
       - 'Serve the pancakes warm, topped with additional blueberries and a drizzle of maple syrup or honey.'
-  - title: 'Voilà!'
-    actions:
-      - 'Indulge in your creation and savor the moment. Bon appétit!'
 
 ingredients:
   - title: ''
@@ -66,13 +63,13 @@ ingredients:
 
 recipeNotes:
   [
-    'Oat Flour: You can make your own oat flour by finely grinding rolled oats in a food processor or blender.',
-    'Batter Consistency: If the batter is too thick, add a bit more milk to reach the desired consistency.',
+    'You can make your own oat flour by finely grinding rolled oats in a food processor or blender.',
+    'If the batter is too thick, add a bit more milk to reach the desired consistency.',
     'A pinch of cinnamon or vanilla extract can be added to the batter for an extra layer of flavor.',
-    'Blueberry Variation: Feel free to fold in other fruits like sliced bananas, chocolate chips, or raspberries according to your preference.',
+    'You can fold in other fruits like sliced bananas, chocolate chips, or raspberries according to your preference.',
     "These oat pancakes are naturally gluten-free if you're using certified gluten-free oats.",
     'For an extra nutrition boost, you can add a scoop of your favorite protein powder to the pancake batter.',
-    'Storing: Store any leftover pancakes in the refrigerator for up to 2 days. Reheat in the microwave or on a pan for best results.',
+    'Store any leftover pancakes in the refrigerator for up to 2 days. Reheat in the microwave or on a pan for best results.',
   ]
 
 tags: ['pancakes', 'oats', 'blueberries']

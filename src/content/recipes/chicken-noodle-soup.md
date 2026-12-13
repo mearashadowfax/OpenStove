@@ -1,6 +1,6 @@
 ---
 title: 'Homemade chicken noodle soup'
-description: 'A comforting classic made with homemade chicken broth, tender chicken, and springy noodles.'
+description: 'Chicken simmered with carrots, celery, and onion into a simple broth, served over egg noodles.'
 
 author: 'mearashadowfax'
 pubDate: 2024-04-19
@@ -27,9 +27,6 @@ steps:
       - 'In a serving bowl, combine the cooked noodles and the hot broth with its vegetables.'
       - 'Add the shredded chicken, chopped fresh parsley, and a pinch of salt and pepper to taste.'
       - 'Optional: Drizzle with the olive oil for added flavor.'
-  - title: 'Enjoy!'
-    actions:
-      - 'Savor your homemade chicken noodle soup, a perfect comfort food for any day.'
 
 ingredients:
   - title: ''
@@ -69,7 +66,7 @@ recipeNotes:
   [
     'For a clearer broth, skim off the foam as the pot comes to a boil and keep it at a gentle simmer rather than a hard boil.',
     'For a richer flavored broth, roast the chicken breast or thighs in the oven at 400°F (200°C) for 20 minutes before adding it to the pot.',
-    'Feel free to customize the vegetables in your soup. Add other chopped vegetables like zucchini, peas, or green beans.',
+    'You can customize the vegetables in your soup. Add other chopped vegetables like zucchini, peas, or green beans.',
   ]
 
 tags: ['chicken', 'soup', 'noodles']

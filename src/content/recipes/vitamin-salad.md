@@ -1,7 +1,7 @@
 ---
 title: 'Vitamin salad with fresh tomatoes, arugula, feta cheese, and peppers'
 cardTitle: 'Vitamin salad with tomatoes & feta'
-description: 'A vibrant and nutritious salad packed with vitamins and flavor, featuring fresh tomatoes, peppery arugula, tangy feta cheese, and sweet peppers.'
+description: 'Tomatoes, arugula, feta, and sweet pepper in a balsamic and mustard dressing.'
 
 pubDate: 2024-02-25
 
@@ -30,9 +30,6 @@ steps:
     actions:
       - 'Divide the salad into individual serving plates or bowls.'
       - 'Serve immediately as a refreshing and nutritious side dish or light meal.'
-  - title: 'Enjoy!'
-    actions:
-      - 'Savor the vibrant flavors and nutritional goodness of your homemade vitamin salad. Enjoy!'
 
 ingredients:
   - title: 'Salad Ingredients:'
@@ -78,7 +75,7 @@ ingredients:
 
 recipeNotes:
   [
-    'Feel free to customize your salad with additional ingredients like sliced red onion, olives, cucumber slices, or avocado.',
+    'You can customize your salad with additional ingredients like sliced red onion, olives, cucumber slices, or avocado.',
     'For a more intense flavor, you can marinate the sliced tomatoes in the dressing for 10-15 minutes before assembling the salad.',
     'Toasting nuts before adding them to the salad enhances their flavor and crunchiness.',
     'You can adjust the sweetness of the dressing by adding more or less honey or maple syrup according to your taste preference.',

@@ -1,6 +1,6 @@
 ---
 title: 'Russian Olivier salad with salmon caviar'
-description: 'A traditional Russian salad featuring a medley of diced vegetables, boiled eggs, pickles, and mayonnaise, topped with luxurious salmon caviar for a gourmet touch.'
+description: 'Russian salad of diced potato, carrot, chicken, egg, and pickle in mayonnaise, topped with salmon caviar.'
 
 pubDate: 2024-02-09
 
@@ -23,9 +23,9 @@ steps:
   - title: 'Serve with Salmon Caviar'
     actions:
       - 'Transfer the salad to a serving dish or individual plates.'
-      - 'Top the salad with a generous dollop of luxurious salmon caviar.'
+      - 'Top the salad with a generous spoonful of salmon caviar.'
       - 'Garnish with freshly chopped dill.'
-      - 'Serve immediately and enjoy the rich flavors of this classic Russian dish.'
+      - 'Serve immediately.'
 
 ingredients:
   - title: ''
@@ -55,11 +55,11 @@ ingredients:
 
 recipeNotes:
   [
-    'Feel free to add or substitute other vegetables such as peas, corn, or green beans according to your preference.',
+    'You can add or substitute other vegetables such as peas, corn, or green beans according to your preference.',
     'Instead of chicken breast, you can use cooked ham, bologna, or beef.',
     'Adjust the amount of mayonnaise according to your preference for creaminess.',
-    'Caviar Substitution: If salmon caviar is not available, you can use other types of caviar or omit it altogether.',
-    'Make-Ahead Tip: You can prepare the salad ingredients ahead of time and assemble the salad just before serving to maintain freshness.',
+    'If salmon caviar is not available, you can use other types of caviar or omit it altogether.',
+    'You can prepare the salad ingredients ahead of time and assemble the salad just before serving to maintain freshness.',
   ]
 
 tags: ['russian', 'salad', 'caviar']
