@@ -1,6 +1,6 @@
 ---
 title: 'Dolma'
-description: 'A classic Middle Eastern dish featuring tender grape leaves stuffed with a mixture of ground meat, rice, and aromatic spices.'
+description: 'Grape leaves stuffed with ground meat, rice, and herbs, then simmered until tender.'
 
 author: 'mearashadowfax'
 pubDate: 2024-02-06
@@ -9,6 +9,7 @@ image: 'dolma-stuffed-grape-leaves.avif'
 imageAlt: 'Stuffed grape leaves with ground meat'
 
 cookingTime: 90
+servings: 4
 
 steps:
   - title: 'Prepare the Grape Leaves'
@@ -33,7 +34,7 @@ steps:
       - 'Place a heatproof plate upside down on top of the dolma to keep them submerged while cooking.'
       - 'Cover the pot with a lid and bring the liquid to a boil.'
       - 'Reduce the heat to low and simmer for 60-70 minutes, or until the grape leaves are tender and the filling is cooked through.'
-  - title: 'Voila!'
+  - title: 'Serve'
     actions:
       - 'Once cooked, remove the dolma from the pot using a slotted spoon and transfer them to a serving platter.'
       - 'Serve hot or at room temperature, garnished with a squeeze of lemon juice and a dollop of yogurt or tzatziki sauce if desired.'
@@ -41,8 +42,8 @@ steps:
 ingredients:
   - title: ''
     items:
-      - quantity: '10'
-        name: 'grape leaves, or fresh grape leaves'
+      - quantity: '30'
+        name: 'jarred grape leaves in brine (or fresh grape leaves), plus a few extra for lining the pot'
       - quantity: '250'
         unit: 'gram'
         name: 'ground meat (lamb, beef, or a combination)'
@@ -81,12 +82,12 @@ ingredients:
 
 recipeNotes:
   [
-    'Grape Leaves: If using jarred grape leaves, rinse them well to remove excess brine. If using fresh grape leaves, blanch them briefly in boiling water to soften before using.',
+    'If using jarred grape leaves, rinse them well to remove excess brine. If using fresh grape leaves, blanch them briefly in boiling water to soften before using.',
     'Ground lamb or beef is traditional for dolma, but you can use a combination of both for added flavor.',
     'Use cooked rice in the filling mixture. You can use long-grain white rice or short-grain rice, such as Arborio.',
-    'Cooking Liquid: Water or broth can be used to cook the dolma. The liquid should cover the dolma completely in the pot.',
+    'Water or broth can be used to cook the dolma. The liquid should cover the dolma completely in the pot.',
     'Leftover dolma can be refrigerated in an airtight container for up to 3 days. Reheat gently before serving.',
-    'Variations: Dolma can be made vegetarian by omitting the meat and doubling the amount of rice. You can also add pine nuts or currants to the filling for extra texture and flavor.',
+    'Dolma can be made vegetarian by omitting the meat and doubling the amount of rice. You can also add pine nuts or currants to the filling for extra texture and flavor.',
   ]
 
 tags: ['dolma', 'stuffed', 'middle-eastern']

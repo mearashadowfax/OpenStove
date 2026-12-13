@@ -1,6 +1,6 @@
 ---
 title: 'Indian dal spicy curry bowl'
-description: 'Experience the bold and aromatic flavors of India with this spicy lentil curry bowl, served over fluffy rice for a satisfying and soul-warming meal.'
+description: 'Red or yellow lentils simmered and stirred into a spiced tomato sauce, served with rice or naan.'
 
 author: 'mearashadowfax'
 pubDate: 2024-02-03
@@ -25,13 +25,12 @@ steps:
   - title: 'Combine Lentils and Sauce'
     actions:
       - 'Once the lentils are cooked, add them to the skillet with the spicy curry sauce.'
-      - 'Mix well to combine, allowing the flavors to meld together. If the mixture is too thick, you can add a splash of water to reach your desired consistency.'
+      - 'Mix well to combine. If the mixture is too thick, you can add a splash of water to reach your desired consistency.'
       - 'Simmer for an additional 5-10 minutes, stirring occasionally, to let the flavors develop.'
   - title: 'Serve'
     actions:
       - 'Serve the spicy lentil curry over cooked rice or with naan bread.'
       - 'Garnish with fresh cilantro leaves and a dollop of plain yogurt, if desired.'
-      - 'Enjoy your comforting and flavorful Indian Dal Spicy Curry Bowl!'
 
 ingredients:
   - title: ''

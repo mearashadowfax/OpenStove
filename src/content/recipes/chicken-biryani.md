@@ -7,7 +7,7 @@ pubDate: 2025-06-21
 image: 'chicken-biryani.avif'
 imageAlt: 'Bowl of chicken biryani with saffron basmati rice, fried onions, and fresh cilantro on a gray stone background'
 
-cookingTime: 90
+cookingTime: 135
 
 servings: 1
 

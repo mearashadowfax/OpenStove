@@ -95,6 +95,7 @@ Key rules:
 - **Scaling.** By default a recipe is written for one serving and readers get a stepper. For a whole dish (cake, pie, loaf) set `servings: 8` and `scalable: false`; readers then see "Serves 8".
 - **Tags.** Lowercase, up to three, each one gets its own page.
 - **Long titles.** Cards clamp titles to two lines. If the full title is long, add an optional `cardTitle` for the card; the recipe page keeps `title`.
+- **Sign-off.** Every recipe ends with a "Voilà!" that the site adds itself, so don't write a closing "Enjoy!" step. If you have a closing line of your own, put it in the optional `signOff`.
 
 A blank copy with no placeholders is in [`Ready-to-go-Template.md`](Ready-to-go-Template.md).
 

@@ -1,6 +1,6 @@
 ---
 title: 'Classic pavlova'
-description: "Australia's iconic meringue-based dessert with a crisp exterior and soft marshmallow center, topped with fresh cream and seasonal fruit."
+description: 'Meringue with a crisp shell and a soft marshmallow center, topped with whipped cream and fresh fruit.'
 
 pubDate: 2025-05-24
 
@@ -30,9 +30,6 @@ steps:
     actions:
       - 'Just before serving, top pavlova with whipped cream and arrange fresh fruit on top.'
       - 'Slice carefully with a sharp knife and serve immediately.'
-  - title: 'Voilà!'
-    actions:
-      - "Enjoy this light and refreshing dessert that's perfect for summer gatherings!"
 
 ingredients:
   - title: 'For the Meringue'
@@ -77,7 +74,7 @@ recipeNotes:
     'Ensure your bowl and beaters are completely clean and grease-free for the best meringue.',
     'The pavlova base can be made up to 2 days ahead and stored in an airtight container.',
     'Only add cream and fruit just before serving to prevent the meringue from becoming soggy.',
-    'A perfect pavlova should have a crisp shell and a soft, marshmallow-like interior.',
+    'A good pavlova has a crisp shell and a soft, marshmallow-like interior.',
     "If cracks appear during baking, don't worry - they add to the rustic charm and can be hidden with cream.",
     'Popular fruit combinations include berry medley, tropical fruits, or stone fruits in season.',
   ]

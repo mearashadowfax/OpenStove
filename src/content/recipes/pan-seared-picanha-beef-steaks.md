@@ -1,6 +1,6 @@
 ---
 title: 'Pan-seared Picanha beef steaks'
-description: 'Enjoy the exquisite flavors of pan-seared Picanha beef steaks, a delightful alternative to grilling that promises succulent results.'
+description: 'Picanha steak seared in a hot pan, fat side first, then rested and sliced against the grain.'
 
 author: 'mearashadowfax'
 pubDate: 2024-01-28
@@ -9,6 +9,7 @@ image: 'pan-seared-picanha-beef-steaks.avif'
 imageAlt: 'Pan-seared Picanha beef steaks sizzling in a skillet'
 
 cookingTime: 20
+servings: 2
 
 steps:
   - title: 'Preheat the Pan'
@@ -31,17 +32,16 @@ steps:
       - 'Remove the pan-seared Picanha steaks from the heat and let them rest for 5 minutes to allow the juices to settle.'
       - 'Slice the steaks against the grain into thin strips for serving.'
 
-  - title: 'Serve and Enjoy'
+  - title: 'Serve'
     actions:
-      - 'Arrange the sliced Picanha beef steaks on a serving platter.'
-      - 'Garnish with a sprinkle of fresh herbs like parsley or thyme, if desired.'
-      - 'Serve hot and relish the irresistible flavors of pan-seared Picanha beef steaks!'
+      - 'Arrange the sliced steak on a serving platter.'
+      - 'Garnish with fresh herbs like parsley or thyme, if desired, and serve hot.'
 
 ingredients:
   - title: ''
     items:
       - quantity: '1'
-        name: 'Picanha beef steaks, about 1 pound each'
+        name: 'Picanha beef steak, about 1 pound'
       - quantity: ''
         unit: 'Pinch'
         name: 'of salt and pepper, to taste'
@@ -54,10 +54,10 @@ ingredients:
 
 recipeNotes:
   [
-    'Picanha Tip: Opt for well-marbled Picanha steaks for the juiciest and most flavorful outcome when pan-searing.',
-    'Resting Time: Allowing the steaks to rest after cooking helps retain their juices and ensures maximum tenderness.',
+    'Opt for well-marbled Picanha steaks for the juiciest and most flavorful outcome when pan-searing.',
+    'Allowing the steaks to rest after cooking helps retain their juices and ensures maximum tenderness.',
     'Pair the pan-seared Picanha beef steaks with your favorite sides like mashed potatoes, roasted vegetables, or a crisp salad for a satisfying meal.',
-    'Store any leftover pan-seared Picanha beef steaks in an airtight container in the refrigerator for up to 3 days. Enjoy reheated in sandwiches or salads, or add them to pasta dishes for extra flavor.',
+    'Store any leftover pan-seared Picanha beef steaks in an airtight container in the refrigerator for up to 3 days. Use them in sandwiches, salads, or pasta.',
   ]
 
 tags: ['beef', 'pan-sear', 'steak']

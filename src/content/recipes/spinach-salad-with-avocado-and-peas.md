@@ -1,6 +1,6 @@
 ---
 title: 'Spinach salad with avocado and peas'
-description: 'A refreshing and nutritious salad combining the goodness of spinach, creamy avocado, and sweet peas.'
+description: 'Spinach, avocado, and sweet peas in a lemon, mustard, and honey dressing.'
 
 pubDate: 2024-02-18
 
@@ -20,7 +20,7 @@ steps:
     actions:
       - 'Drizzle the dressing over the salad ingredients.'
       - 'Gently toss until everything is evenly coated with the dressing.'
-      - 'Transfer to a serving plate and enjoy immediately.'
+      - 'Transfer to a serving plate and serve immediately.'
 
 ingredients:
   - title: ''
@@ -53,7 +53,7 @@ recipeNotes:
   [
     'For added flavor and texture, consider topping the salad with toasted nuts or seeds like almonds or pumpkin seeds.',
     'For a more substantial meal, you can add grilled chicken, shrimp, or tofu to the salad.',
-    'Feel free to customize the dressing by adding herbs like chopped fresh basil or parsley.',
+    'You can customize the dressing by adding herbs like chopped fresh basil or parsley.',
     'To keep the avocado from browning, toss it with a bit of lemon juice before adding it to the salad.',
     'This salad is best served fresh but can be stored in an airtight container in the refrigerator for up to a day. Add avocado just before serving to prevent it from browning.',
   ]

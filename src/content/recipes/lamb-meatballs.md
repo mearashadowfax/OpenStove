@@ -1,6 +1,6 @@
 ---
 title: 'Lamb meatballs with potatoes, cranberries, yogurt, and mint'
-description: 'Tender and flavorful lamb meatballs served with roasted potatoes and cranberries, topped with a tangy yogurt sauce and refreshing mint.'
+description: 'Mint and garlic lamb meatballs with pan-fried potatoes, yogurt sauce, and dried cranberries.'
 
 pubDate: 2024-01-06
 
@@ -8,6 +8,7 @@ image: 'lamb-meatballs-with-cranberries-yogurt-and-mint.avif'
 imageAlt: 'Plate of lamb meatballs with potatoes, cranberries, yogurt, and mint'
 
 cookingTime: 60
+servings: 4
 
 steps:
   - title: 'Prepare the Lamb Meatballs'
@@ -20,7 +21,7 @@ steps:
   - title: 'Make the Yogurt Sauce'
     actions:
       - 'In a small bowl, mix together yogurt, mint, garlic, lemon juice, and a pinch of salt and pepper to taste.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Serve the meatballs on a bed of the crispy potatoes. Top with dried cranberries, a drizzle of the yogurt sauce, and a sprinkle of fresh mint.'
 
@@ -63,9 +64,9 @@ ingredients:
 
 recipeNotes:
   [
-    "Meatballs: If the lamb mixture is too sticky to form meatballs, you can add more breadcrumbs. If it's too dry, add a little more egg. For extra flavor, consider adding feta cheese to the meatball mixture.",
+    "If the lamb mixture is too sticky to form meatballs, you can add more breadcrumbs. If it's too dry, add a little more egg. For extra flavor, consider adding feta cheese to the meatball mixture.",
     'For crispier potatoes, make sure not to crowd the skillet while cooking them.',
-    "Yogurt Sauce: If you're not a fan of mint, you can switch it out for dill or parsley.",
+    "If you're not a fan of mint, you can switch it out for dill or parsley.",
     'Leftovers can be stored in the refrigerator in an airtight container for up to 3 days. Reheat in the oven or microwave before serving.',
   ]
 

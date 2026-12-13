@@ -1,6 +1,6 @@
 ---
 title: 'Buckwheat porridge with mushrooms'
-description: 'A comforting and nutritious bowl of porridge made with buckwheat groats and savory sautéed mushrooms.'
+description: 'Buckwheat groats simmered until tender and topped with sautéed mushrooms.'
 
 author: 'mearashadowfax'
 pubDate: 2024-03-03
@@ -25,9 +25,6 @@ steps:
       - 'Once the buckwheat is cooked, fluff it with a fork and divide it into serving bowls.'
       - 'Top the buckwheat porridge with the sautéed mushrooms.'
       - 'Garnish with chopped parsley or green onions if desired.'
-  - title: 'Enjoy!'
-    actions:
-      - 'Serve the buckwheat porridge with mushrooms hot, and enjoy the comforting and nutritious meal!'
 
 ingredients:
   - title: 'For the Buckwheat Porridge:'
@@ -58,8 +55,8 @@ ingredients:
 
 recipeNotes:
   [
-    'Variations: Feel free to add other vegetables such as spinach or kale to the porridge for added nutrition and flavor.',
-    'Protein Boost: You can also add cooked chicken, tofu, or a poached egg on top of the porridge for extra protein.',
+    'You can add other vegetables such as spinach or kale to the porridge for added nutrition and flavor.',
+    'You can also add cooked chicken, tofu, or a poached egg on top of the porridge for extra protein.',
   ]
 
 tags: ['buckwheat', 'porridge', 'mushrooms']

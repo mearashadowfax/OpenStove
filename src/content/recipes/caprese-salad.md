@@ -1,6 +1,6 @@
 ---
 title: 'Caprese salad with lettuce'
-description: 'A gourmet twist on the classic Caprese salad featuring ripe tomatoes, fresh mozzarella, basil, and a drizzle of balsamic glaze, served alongside a crisp lettuce salad.'
+description: 'Sliced tomato, fresh mozzarella, and basil with balsamic glaze, served next to a simple lettuce salad.'
 
 pubDate: 2024-02-04
 
@@ -35,7 +35,7 @@ ingredients:
   - title: 'For the Tomato Mozzarella Caprese Salad:'
     items:
       - quantity: '1'
-        name: 'ripe tomatoes'
+        name: 'ripe tomato'
       - quantity: '115'
         unit: 'gram'
         name: 'fresh mozzarella'
@@ -66,11 +66,11 @@ ingredients:
 
 recipeNotes:
   [
-    'Quality Ingredients: Use ripe, flavorful tomatoes and high-quality fresh mozzarella for the best taste.',
-    'Balsamic Glaze: You can make your own balsamic glaze by simmering balsamic vinegar until it reduces and thickens, or purchase it pre-made for convenience.',
+    'Use ripe, flavorful tomatoes and high-quality fresh mozzarella for the best taste.',
+    'You can make your own balsamic glaze by simmering balsamic vinegar until it reduces and thickens, or purchase it pre-made for convenience.',
     'Arrange the Tomato Mozzarella Caprese Salad on a platter in a circular pattern for an elegant presentation.',
-    'Feel free to add other ingredients to the lettuce salad, such as sliced red onions, avocado, or toasted nuts.',
-    'Make-Ahead Tip: You can prepare the Tomato Mozzarella Caprese Salad ahead of time, but dress it with olive oil, salt, pepper, and balsamic glaze just before serving to prevent the tomatoes from becoming too watery.',
+    'You can add other ingredients to the lettuce salad, such as sliced red onions, avocado, or toasted nuts.',
+    'You can prepare the Tomato Mozzarella Caprese Salad ahead of time, but dress it with olive oil, salt, pepper, and balsamic glaze just before serving to prevent the tomatoes from becoming too watery.',
     'Store any leftover salad components separately in airtight containers in the refrigerator. Assemble just before serving to maintain freshness.',
   ]
 

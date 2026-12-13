@@ -1,6 +1,6 @@
 ---
 title: 'Homemade pound cake with almonds'
-description: 'A dense and buttery pound cake bursting with almond flavor. Perfect for tea time or a delightful afternoon snack.'
+description: 'Dense, buttery loaf cake flavored with almond extract and sliced almonds.'
 
 author: 'mearashadowfax'
 pubDate: 2024-04-24
@@ -18,7 +18,7 @@ steps:
       - 'Preheat your oven to 325°F (165°C). Grease and flour a loaf pan (8x4 inches) or a bundt pan.'
       - 'In a large mixing bowl, cream together softened butter and granulated sugar until light and fluffy, about 3-5 minutes. Beat in eggs, one at a time, until fully incorporated after each addition. Scrape down the sides of the bowl as needed.'
       - 'In a separate bowl, whisk together all-purpose flour, baking powder, and a pinch of salt.'
-      - 'Alternately add the dry ingredients and almond extract to the wet ingredients in three batches, mixing on low speed until just combined. Do not overmix. Fold in sliced almonds.'
+      - 'Stir the almond extract into the milk. Add the dry ingredients to the butter mixture in three batches, alternating with the milk and mixing on low speed until just combined. Do not overmix. Fold in sliced almonds.'
 
   - title: 'Bake the Cake'
     actions:
@@ -29,7 +29,7 @@ steps:
     actions:
       - 'Let the cake cool in the pan for 10 minutes before transferring it to a wire rack to cool completely.'
       - 'Dust with powdered sugar for an optional finishing touch.'
-      - 'Slice and serve your homemade pound cake with almonds, enjoying its rich flavor and delightful texture.'
+      - 'Slice and serve.'
 
 ingredients:
   - title: ''
@@ -42,6 +42,9 @@ ingredients:
         name: 'granulated sugar'
       - quantity: '2'
         name: 'large eggs'
+      - quantity: '1/2'
+        unit: 'cup'
+        name: 'milk, at room temperature'
       - quantity: '1.5'
         unit: 'cup'
         name: 'all-purpose flour'

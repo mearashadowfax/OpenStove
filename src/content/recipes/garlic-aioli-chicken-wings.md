@@ -1,6 +1,6 @@
 ---
 title: 'Garlic aioli chicken wings with glazed yams'
-description: 'Savor the rich, tangy flavors of chicken wings marinated in garlic aioli, served with sweet and tender glazed yams.'
+description: 'Chicken wings marinated in garlic aioli and baked, served with yams glazed in butter and brown sugar.'
 
 pubDate: 2024-01-11
 
@@ -8,6 +8,7 @@ image: 'garlic-aioli-chicken-wings.avif'
 imageAlt: 'Plate of garlic aioli chicken wings with glazed yams'
 
 cookingTime: 60
+servings: 2
 
 steps:
   - title: 'Prepare the Garlic Aioli'
@@ -24,7 +25,7 @@ steps:
       - 'Peel the yams and cut into equal-sized chunks.'
       - 'Cook the yams in a pot of boiling water until tender. Drain well.'
       - 'In a skillet, melt butter and brown sugar, then add the cooked yams. Toss the yams in the glaze until well coated.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Serve the garlic aioli chicken wings with the glazed yams on the side.'
 
@@ -59,8 +60,8 @@ ingredients:
 
 recipeNotes:
   [
-    'Chicken Wings: Be sure to marinate the chicken wings for at least 30 minutes. The longer the marinade time, the better the flavor.',
-    'Glazed Yams: Feel free to adjust the amount of butter and brown sugar to achieve your preferred level of sweetness.',
+    'Be sure to marinate the chicken wings for at least 30 minutes. The longer the marinade time, the better the flavor.',
+    'You can adjust the amount of butter and brown sugar to achieve your preferred level of sweetness.',
   ]
 
 tags: ['chicken', 'aioli', 'yams']

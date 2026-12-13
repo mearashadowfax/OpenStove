@@ -1,6 +1,6 @@
 ---
 title: 'Kharcho: spicy beef and rice soup'
-description: 'A hearty and flavorful Georgian soup featuring tender beef, fluffy rice, and a rich broth spiced with aromatic herbs.'
+description: 'Georgian beef and rice soup with tomatoes and khmeli suneli.'
 
 author: 'mearashadowfax'
 pubDate: 2024-04-21
@@ -8,7 +8,8 @@ pubDate: 2024-04-21
 image: 'kharcho-soup.avif'
 imageAlt: 'A bowl of kharcho soup with red broth, chunks of beef, rice, and fresh herbs'
 
-cookingTime: 60
+cookingTime: 130
+servings: 4
 
 steps:
   - title: 'Make the Khmeli Suneli Spice Mix (Optional)'
@@ -29,11 +30,11 @@ steps:
 
   - title: 'Simmer with Spices and Herbs'
     actions:
-      - 'Return the browned beef to the pot. Add the prepared khmeli suneli spice mix (or store-bought), bay leaf, and a pinch of dried red pepper flakes (adjust to your spice preference). Simmer for 30 minutes, or until the beef is tender.'
+      - 'Return the browned beef to the pot. Add the prepared khmeli suneli spice mix (or store-bought), bay leaf, and a pinch of dried red pepper flakes (adjust to your spice preference). Cover and simmer over low heat for about 1 1/2 hours, or until the beef is tender.'
 
   - title: 'Cook the Rice'
     actions:
-      - 'In a separate pot, bring water or beef broth to a boil. Add rinsed white rice and a pinch of salt. Reduce heat, cover, and simmer for 15 minutes, or until the rice is cooked through and fluffy.'
+      - 'Stir the rinsed rice into the soup and simmer for 15-20 minutes, until the rice is tender. Add a splash of water if the soup gets too thick.'
 
   - title: 'Thicken the Soup (Optional)'
     actions:
@@ -41,7 +42,7 @@ steps:
 
   - title: 'Assemble and Serve'
     actions:
-      - 'Stir the cooked rice into the soup pot. Remove the bay leaf. Taste and adjust seasonings with salt, pepper, and additional red pepper flakes if desired.'
+      - 'Remove the bay leaf. Taste and adjust seasonings with salt, pepper, and additional red pepper flakes if desired.'
       - 'Garnish with chopped fresh cilantro and parsley. Serve hot alongside crusty bread for a satisfying meal.'
 
 ingredients:
@@ -75,20 +76,21 @@ ingredients:
       - quantity: '2'
         unit: 'clove'
         name: 'garlic, minced'
-      - quantity: '1'
+      - quantity: '6'
         unit: 'cup'
         name: 'beef broth or water'
       - quantity: '1'
         unit: 'can'
         name: 'diced tomatoes, undrained'
       - quantity: '1'
-        name: 'prepared khmeli suneli spice mix (or store-bought, see recipe note)'
+        unit: 'tablespoon'
+        name: 'khmeli suneli (homemade, above, or store-bought)'
       - quantity: '1'
         name: 'bay leaf'
       - quantity: ''
         unit: 'Pinch'
         name: 'of dried red pepper flakes'
-      - quantity: '1'
+      - quantity: '1/2'
         unit: 'cup'
         name: 'white rice, rinsed'
       - quantity: '1'
@@ -111,8 +113,8 @@ recipeNotes:
   [
     'Khmeli suneli is a Georgian spice blend that typically includes coriander, fenugreek, marigold petals, blue fenugreek, cloves, cinnamon, and sometimes chilies. If unavailable, you can substitute with a mixture of ground coriander, turmeric, and paprika.',
     'For a richer flavored soup, use bone-in beef chuck roast instead of stew meat. However, increase the cooking time until the beef is very tender, falling off the bone.',
-    'Adjust the amount of red pepper flakes to your desired spice level. You can also add a chopped fresh chili pepper for an extra kick.',
-    'Chopped fresh tarragon can be used in place of, or in addition to, cilantro and parsley for a different flavor profile.',
+    'Adjust the amount of red pepper flakes to your desired spice level. You can also add a chopped fresh chili pepper for more heat.',
+    'Chopped fresh tarragon can be used in place of, or in addition to, cilantro and parsley.',
   ]
 
 tags: ['soup', 'beef', 'georgian']

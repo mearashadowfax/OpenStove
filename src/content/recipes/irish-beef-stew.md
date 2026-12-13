@@ -1,6 +1,6 @@
 ---
 title: 'Irish beef stew'
-description: 'A traditional Irish stew made with tender beef, potatoes, carrots, and onions simmered in a rich, flavorful broth.'
+description: 'Beef stew with potatoes, carrots, and onions, simmered slowly in beef broth.'
 
 pubDate: 2024-06-30
 
@@ -9,7 +9,7 @@ imageAlt: 'A hearty bowl of Irish beef stew with chunks of beef, potatoes, and c
 
 cookingTime: 120
 
-servings: 1
+servings: 4
 
 steps:
   - title: 'Prepare the Ingredients'
@@ -37,34 +37,34 @@ steps:
 ingredients:
   - title: ''
     items:
-      - quantity: '1/2'
+      - quantity: '2'
         unit: 'tablespoon'
         name: 'olive oil'
-      - quantity: '1/4'
+      - quantity: '1'
         unit: 'pound'
         name: 'beef stew meat, cut into cubes'
-      - quantity: '1/4'
+      - quantity: '1'
         name: 'large onion, chopped'
-      - quantity: '3/4'
+      - quantity: '3'
         unit: 'clove'
         name: 'garlic, minced'
-      - quantity: '1'
-        name: 'carrot, chopped'
-      - quantity: '1'
-        name: 'potato, chopped'
-      - quantity: '1'
+      - quantity: '4'
+        name: 'carrots, chopped'
+      - quantity: '4'
+        name: 'potatoes, chopped'
+      - quantity: '4'
         unit: 'cup'
         name: 'beef broth'
-      - quantity: '1/2'
+      - quantity: '2'
         unit: 'tablespoon'
         name: 'tomato paste'
-      - quantity: '1/4'
+      - quantity: '1'
         unit: 'tablespoon'
         name: 'Worcestershire sauce'
-      - quantity: '1/4'
+      - quantity: '1'
         unit: 'teaspoon'
         name: 'dried thyme'
-      - quantity: '1/4'
+      - quantity: '1'
         name: 'bay leaf'
       - quantity: ''
         unit: 'Pinch'

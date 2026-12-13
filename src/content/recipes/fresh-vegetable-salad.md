@@ -1,6 +1,6 @@
 ---
 title: 'Fresh vegetable salad'
-description: 'A crisp and refreshing salad made with a colorful mix of fresh vegetables – a perfect side dish or a light meal on its own.'
+description: 'Lettuce, cucumber, bell pepper, tomato, and olives in a mustard vinaigrette.'
 
 pubDate: 2024-01-11
 
@@ -8,6 +8,7 @@ image: 'fresh-vegetable-salad.avif'
 imageAlt: 'Bowl of fresh vegetable salad'
 
 cookingTime: 15
+servings: 4
 
 steps:
   - title: 'Prepare the Vegetables'
@@ -19,7 +20,7 @@ steps:
   - title: 'Assemble the Salad'
     actions:
       - 'In a large bowl, combine all the prepared vegetables. Pour the dressing over the salad and toss until well coated.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Serve the salad immediately, garnished with fresh herbs.'
 
@@ -61,7 +62,7 @@ ingredients:
 recipeNotes:
   [
     'You can add or substitute any of your favorite vegetables or even fruits. Carrots, radishes, avocados or strawberries would make great additions.',
-    'Dressing: The recipe for the dressing is basic. Feel free to jazz it up with your favorite herbs or substituting the vinegar with lemon juice.',
+    'The recipe for the dressing is basic. You can add your favorite herbs or swap the vinegar for lemon juice.',
     "If you want to prepare the salad in advance, keep the dressing and salad separate until you're ready to serve.",
   ]
 

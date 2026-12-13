@@ -1,6 +1,6 @@
 ---
 title: 'Chinese quail egg stew with belly pork'
-description: 'A hearty and flavorful Chinese stew featuring tender quail eggs and succulent belly pork, simmered in a rich and aromatic broth.'
+description: 'Pork belly and quail eggs simmered in a broth of soy sauce, Shaoxing wine, and star anise.'
 
 pubDate: 2024-02-16
 
@@ -25,15 +25,12 @@ steps:
   - title: 'Add Quail Eggs'
     actions:
       - 'Carefully add the peeled quail eggs to the stew, making sure they are submerged in the broth.'
-      - 'Simmer for an additional 15-20 minutes to allow the flavors to meld together and the eggs to absorb the broth.'
+      - 'Simmer for an additional 15-20 minutes so the eggs absorb the broth.'
   - title: 'Adjust Seasonings and Serve'
     actions:
       - 'Taste the stew and adjust the seasoning with salt and pepper as needed.'
       - 'Remove the star anise and cinnamon stick.'
       - 'Serve the Chinese quail egg stew hot, garnished with chopped fresh cilantro if desired.'
-  - title: 'Enjoy!'
-    actions:
-      - 'Savor the rich flavors of this comforting Chinese dish. Enjoy it on its own or with steamed rice for a complete meal.'
 
 ingredients:
   - title: ''
@@ -84,9 +81,8 @@ recipeNotes:
     'Quail eggs can be found in many Asian markets or specialty grocery stores.',
     'Belly pork adds richness and flavor to the stew, but you can also use other cuts of pork like shoulder or loin.',
     'Adjust the amount of soy sauce and sugar according to your taste preferences.',
-    'Garnish with fresh cilantro for a burst of freshness.',
     'Leftovers can be refrigerated in an airtight container for up to 3 days.',
-    'This stew pairs well with steamed rice or crusty bread for soaking up the delicious broth.',
+    'This stew pairs well with steamed rice or crusty bread for soaking up the broth.',
   ]
 
 tags: ['chinese', 'stew', 'belly pork']

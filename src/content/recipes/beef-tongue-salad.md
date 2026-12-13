@@ -1,13 +1,13 @@
 ---
 title: 'Beef tongue salad with potato, spinach, and mushrooms'
-description: 'A hearty and flavorful salad featuring tender beef tongue, creamy potatoes, fresh spinach, and earthy mushrooms.'
+description: 'Warm salad of simmered beef tongue, pan-fried potato, mushrooms, and blanched spinach.'
 
 pubDate: 2024-03-10
 
 image: 'beef-tongue-salad.avif'
 imageAlt: 'A plate of beef tongue salad with potato, spinach, and mushrooms'
 
-cookingTime: 90
+cookingTime: 135
 
 steps:
   - title: 'Prepare the Beef Tongue'
@@ -18,7 +18,7 @@ steps:
   - title: 'Cook the Potatoes and Mushrooms'
     actions:
       - 'While the beef tongue is cooking, peel the potatoes and cut them into bite-sized cubes.'
-      - 'In a separate pan, heat some olive oil over medium heat. Add the cubed potatoes and sauté until golden brown and cooked through.'
+      - 'In a separate pan, heat the olive oil over medium heat. Add the cubed potatoes and sauté until golden brown and cooked through.'
       - 'In the same pan, add sliced mushrooms and cook until they are tender and golden. Set aside.'
   - title: 'Blanch the Spinach'
     actions:
@@ -42,13 +42,16 @@ ingredients:
         unit: 'gram'
         name: 'beef tongue'
       - quantity: '1'
-        name: 'medium potatoes, peeled and cubed'
-      - quantity: '10'
+        name: 'medium potato, peeled and cubed'
+      - quantity: '60'
         unit: 'gram'
         name: 'sliced mushrooms (any variety)'
       - quantity: '30'
         unit: 'gram'
         name: 'fresh spinach leaves'
+      - quantity: '1'
+        unit: 'tablespoon'
+        name: 'olive oil'
       - quantity: ''
         unit: 'Pinch'
         name: 'of salt and pepper to taste'
@@ -57,11 +60,11 @@ ingredients:
       - quantity: '1/4'
         name: 'onion, peeled and halved'
       - quantity: '1'
-        name: 'garlic cloves, smashed'
+        name: 'garlic clove, smashed'
       - quantity: '1/2'
-        name: 'carrots, peeled and chopped'
+        name: 'carrot, peeled and chopped'
       - quantity: '1'
-        name: 'bay leaves'
+        name: 'bay leaf'
   - title: 'For Garnish (Optional):'
     items:
       - quantity: ''
@@ -73,11 +76,11 @@ ingredients:
 
 recipeNotes:
   [
-    'Beef Tongue: Cooking times may vary depending on the size and thickness of the beef tongue. It should be tender and easily pierced with a fork when done.',
-    'Potatoes and Mushrooms: You can cook the potatoes and mushrooms simultaneously to save time.',
-    'Spinach: Blanching the spinach helps retain its vibrant green color and removes any bitterness.',
-    'Dressing: Choose a dressing that complements the flavors of the salad, such as a simple vinaigrette or a creamy dressing with mustard and herbs.',
-    'Variations: Feel free to add other ingredients like roasted bell peppers, cherry tomatoes, or avocado for additional flavor and texture.',
+    'Cooking times may vary depending on the size and thickness of the beef tongue. It should be tender and easily pierced with a fork when done.',
+    'You can cook the potatoes and mushrooms simultaneously to save time.',
+    'Blanching the spinach helps retain its green color and removes any bitterness.',
+    'Choose a dressing that complements the flavors of the salad, such as a simple vinaigrette or a creamy dressing with mustard and herbs.',
+    'You can add other ingredients like roasted bell peppers, cherry tomatoes, or avocado for additional flavor and texture.',
   ]
 
 tags: ['salad', 'beef', 'potatoes']

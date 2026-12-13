@@ -1,6 +1,6 @@
 ---
 title: 'Eggs Benedict toast with salmon'
-description: 'A delightful twist on the classic Eggs Benedict, featuring perfectly poached eggs, smoked salmon, and creamy hollandaise sauce atop toasted English muffins.'
+description: 'Poached eggs and smoked salmon on toasted English muffin halves with hollandaise.'
 
 author: 'mearashadowfax'
 pubDate: 2024-02-01
@@ -30,20 +30,19 @@ steps:
     actions:
       - 'Top each toasted English muffin half with a slice of smoked salmon.'
       - 'Carefully place a poached egg on top of the smoked salmon.'
-  - title: 'Voila!'
+  - title: 'Serve'
     actions:
-      - 'Drizzle the prepared hollandaise sauce over the poached eggs.'
-      - 'Garnish with freshly chopped chives or dill for added flavor and visual appeal.'
-      - 'Serve the portioned eggs benedict toast with salmon immediately, and enjoy this indulgent breakfast or brunch treat!'
+      - 'Drizzle the hollandaise over the poached eggs.'
+      - 'Garnish with chopped chives or dill and serve immediately.'
 
 ingredients:
   - title: ''
     items:
-      - quantity: '1'
-        name: 'large egg'
+      - quantity: '2'
+        name: 'large eggs'
       - quantity: '1'
         name: 'English muffin, split and toasted'
-      - quantity: '1'
+      - quantity: '2'
         unit: 'slice'
         name: 'smoked salmon'
       - quantity: '1'
@@ -67,11 +66,11 @@ ingredients:
 recipeNotes:
   [
     'Use fresh eggs for poaching, as they hold their shape better in the water.',
-    'Hollandaise Tips: Ensure the water in the double boiler is barely simmering to prevent the eggs from scrambling. If the sauce gets too thick, you can thin it out with a little warm water.',
-    'Salmon Substitution: If preferred, you can use cooked bacon, ham, or spinach as a substitute for the smoked salmon.',
-    'English Muffin Variation: Feel free to use other types of bread such as brioche or sourdough for a different flavor profile.',
+    'Ensure the water in the double boiler is barely simmering to prevent the eggs from scrambling. If the sauce gets too thick, you can thin it out with a little warm water.',
+    'If preferred, you can use cooked bacon, ham, or spinach as a substitute for the smoked salmon.',
+    'You can use other types of bread such as brioche or sourdough.',
     'The hollandaise sauce can be made ahead of time and gently reheated before serving. Poach the eggs just before assembling.',
-    'Add sliced avocado or tomato for extra flavor and texture, or sprinkle with capers for a briny kick.',
+    'Add sliced avocado or tomato for extra flavor and texture, or sprinkle with capers.',
   ]
 
 tags: ['eggs benedict', 'salmon', 'breakfast']

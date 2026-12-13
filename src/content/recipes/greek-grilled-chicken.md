@@ -1,13 +1,14 @@
 ---
 title: 'Greek grilled chicken with green beans'
-description: 'Marinated in flavorful Greek seasonings, this grilled chicken is served with a side of crisp, tender green beans for a healthy and balanced meal.'
+description: 'Chicken breasts marinated in lemon, garlic, and oregano, grilled and served with blanched green beans.'
 
 pubDate: 2024-01-08
 
 image: 'greek-grilled-chicken-with-green-beans.avif'
 imageAlt: 'Greek grilled chicken with green beans on a plate'
 
-cookingTime: 45
+cookingTime: 90
+servings: 4
 
 steps:
   - title: 'Marinate the Chicken'
@@ -19,7 +20,7 @@ steps:
   - title: 'Cook the Green Beans'
     actions:
       - 'While the chicken is grilling, blanch the green beans in boiling water for 2-3 minutes until tender but still crisp. Drain and toss in olive oil, salt, and pepper.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Serve the grilled chicken with a side of green beans. Garnish with lemon slices and fresh herbs, if desired.'
 
@@ -51,9 +52,9 @@ ingredients:
 
 recipeNotes:
   [
-    "Marination: The longer you marinate the chicken, the more flavorful it will be. If you have the time, it's recommended to marinate the chicken overnight.",
-    'Green Beans: For a more vibrant color, you can quickly put the blanched green beans into an ice bath after boiling. This will also help them retain a nice crunch.',
-    'This dish works perfectly with a side of Greek salad or a slice of fresh bread.',
+    "The longer you marinate the chicken, the more flavorful it will be. If you have the time, it's recommended to marinate the chicken overnight.",
+    'For a brighter color, you can quickly put the blanched green beans into an ice bath after boiling. This will also help them retain a nice crunch.',
+    'This dish goes well with a side of Greek salad or a slice of fresh bread.',
   ]
 
 tags: ['greek', 'chicken', 'beans']

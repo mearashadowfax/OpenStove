@@ -1,6 +1,6 @@
 ---
 title: 'Chicken tagine'
-description: 'Experience the rich flavors of Moroccan cuisine with this aromatic Chicken Tagine. Infused with the tartness of preserved lemons and the distinct taste of olives, this dish is a feast for the senses.'
+description: 'Moroccan-style chicken thighs braised with warm spices, olives, and preserved lemon.'
 
 pubDate: 2024-01-08
 
@@ -8,6 +8,7 @@ image: 'chicken-tagine.avif'
 imageAlt: 'Colorful and fragrant Chicken Tagine with Kalamata olives, cracked green olives, and slices of preserved lemons'
 
 cookingTime: 60
+servings: 4
 
 steps:
   - title: 'Marinate the Chicken'
@@ -35,9 +36,6 @@ steps:
     actions:
       - 'Check seasoning and adjust if necessary.'
       - 'Garnish with chopped cilantro or parsley before serving.'
-  - title: 'Voilà!'
-    actions:
-      - 'Indulge in your creation and savor the moment. Bon appétit!'
 
 ingredients:
   - title: ''
@@ -87,12 +85,12 @@ ingredients:
 
 recipeNotes:
   [
-    'Marinating Time: For deeper flavors, marinate the chicken overnight in the refrigerator with the spices, garlic, and a bit of olive oil.',
+    'For deeper flavors, marinate the chicken overnight in the refrigerator with the spices, garlic, and a bit of olive oil.',
     'If you have a traditional tagine pot, use it to cook the dish. Otherwise, a heavy-bottomed pot or Dutch oven will work just fine.',
-    'This dish is traditionally served with couscous, but it can also be enjoyed with bread or rice.',
-    'Preserved Lemons: If you can’t find preserved lemons, use fresh lemon zest and a little extra salt as a substitute.',
+    'This dish is traditionally served with couscous, but bread or rice work too.',
+    'If you can’t find preserved lemons, use fresh lemon zest and a little extra salt as a substitute.',
     'Be careful with salt as olives and preserved lemons are already salty.',
-    'Chicken tagine can be made ahead of time; in fact, it tastes even better the next day as the flavors meld.',
+    'Chicken tagine can be made ahead of time; in fact, it tastes even better the next day.',
   ]
 
 tags: ['main', 'chicken', 'moroccan']

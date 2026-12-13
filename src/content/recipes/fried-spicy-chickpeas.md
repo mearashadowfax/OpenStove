@@ -1,6 +1,6 @@
 ---
 title: 'Fried spicy chickpeas'
-description: 'Crispy fried chickpeas tossed in spicy seasonings for a flavorful and indulgent snack.'
+description: 'Chickpeas fried until crisp and tossed with smoked paprika, cumin, and cayenne.'
 
 author: 'mearashadowfax'
 pubDate: 2024-03-16
@@ -13,7 +13,7 @@ cookingTime: 20
 steps:
   - title: 'Prepare the Chickpeas'
     actions:
-      - 'If using canned chickpeas, drain and rinse them. If using dry chickpeas, soak them in water overnight, then drain and rinse. Pat them dry with a paper towel to remove excess moisture.'
+      - 'If using canned chickpeas, drain and rinse them. If using dry chickpeas, soak them in water overnight, then boil until tender (45-60 minutes) and drain. Pat them dry with a paper towel to remove excess moisture.'
   - title: 'Heat the Oil'
     actions:
       - 'In a large skillet or frying pan, heat vegetable oil over medium-high heat until hot.'
@@ -34,7 +34,7 @@ ingredients:
     items:
       - quantity: '200'
         unit: 'gram'
-        name: 'chickpeas (canned or soaked dry)'
+        name: 'cooked chickpeas (canned, or dried chickpeas soaked and boiled)'
       - quantity: '60'
         unit: 'ml'
         name: 'vegetable oil (for frying)'
@@ -56,7 +56,7 @@ recipeNotes:
     'Be cautious when frying the chickpeas as they may splatter when added to the hot oil.',
     'Adjust the level of spiciness according to your preference by increasing or decreasing the amount of cayenne pepper.',
     'For extra flavor, you can sprinkle the fried chickpeas with a squeeze of fresh lemon juice before serving.',
-    'These fried spicy chickpeas are best enjoyed immediately while still crispy, but they can be stored in an airtight container at room temperature for up to 2 days.',
+    'These fried spicy chickpeas are best eaten immediately while still crispy, but they can be stored in an airtight container at room temperature for up to 2 days.',
   ]
 
 tags: ['chickpeas', 'spicy', 'fried']

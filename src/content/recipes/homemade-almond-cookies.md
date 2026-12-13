@@ -1,6 +1,6 @@
 ---
 title: 'Homemade almond cookies'
-description: 'Crispy, buttery almond cookies with a delicate nutty flavor – perfect for tea time or as a sweet snack.'
+description: 'Crisp almond flour cookies made with coconut oil. Good with tea.'
 
 pubDate: 2024-02-13
 
@@ -32,9 +32,6 @@ steps:
     actions:
       - 'Remove the cookies from the oven and let them cool on the baking sheet for 5 minutes.'
       - 'Transfer the cookies to a wire rack to cool completely before serving.'
-  - title: 'Enjoy!'
-    actions:
-      - 'Once cooled, serve and enjoy these delicious homemade almond cookies with your favorite hot beverage!'
 
 ingredients:
   - title: ''
@@ -63,8 +60,7 @@ recipeNotes:
     'If you prefer a sweeter cookie, you can increase the amount of sugar to suit your taste.',
     'For added texture and flavor, you can mix in chopped almonds or almond flakes into the dough before shaping the cookies.',
     'Ensure the cookies are cooled completely before storing them in an airtight container to maintain their crispness.',
-    'These almond cookies make a delightful homemade gift for friends and family. Simply pack them in a decorative box or jar!',
-    'Experiment with different extracts such as almond or lemon extract to add a unique twist to the flavor of these cookies.',
+    'Try almond or lemon extract in place of the vanilla.',
   ]
 
 tags: ['cookies', 'almonds', 'dessert']

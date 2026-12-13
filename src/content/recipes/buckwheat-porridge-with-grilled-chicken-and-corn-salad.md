@@ -1,7 +1,7 @@
 ---
 title: 'Buckwheat porridge with grilled chicken fillet, corn salad, microgreens, and daikon'
 cardTitle: 'Buckwheat porridge with grilled chicken'
-description: 'Indulge in the wholesome goodness of buckwheat porridge paired with tender grilled chicken fillet, a zesty corn salad, and the crispness of fresh microgreens and daikon radish.'
+description: 'Buckwheat porridge topped with grilled chicken, a lime-dressed corn salad, microgreens, and daikon.'
 
 pubDate: 2024-01-15
 
@@ -32,7 +32,7 @@ steps:
       - 'Place sliced grilled chicken on top of the buckwheat.'
       - 'Add a generous serving of the corn salad beside the chicken.'
       - 'Garnish with microgreens and thin strips or shreds of daikon radish.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Serve immediately, offering extra dressing or vinaigrette on the side, if desired.'
 
@@ -52,7 +52,7 @@ ingredients:
         name: 'olive oil, plus more for dressing'
       - quantity: '1/2'
         unit: 'cup'
-        name: 'fresh corn kernels (from about 2 ears of corn)'
+        name: 'fresh corn kernels (from about 1 ear of corn)'
       - quantity: '1'
         name: 'red bell pepper, finely chopped'
       - quantity: '2'
@@ -74,7 +74,7 @@ recipeNotes:
   [
     'You can substitute corn with other seasonal vegetables to vary the flavor of the salad.',
     'If buckwheat groats are not available, you can use quinoa or brown rice as a healthy alternative.',
-    'For an extra kick, add a pinch of chili flakes to the chicken seasoning or the corn salad dressing.',
+    'For some heat, add a pinch of chili flakes to the chicken seasoning or the corn salad dressing.',
     'Ensure the chicken is rested after cooking to retain its juices and ensure tenderness.',
     'For a vegan option, replace the chicken with grilled tofu or tempeh marinated in a soy sauce-based marinade.',
   ]

@@ -1,6 +1,6 @@
 ---
 title: 'Baked omelette with broccoli'
-description: 'A simple and nutritious baked omelette loaded with tender broccoli and seasoned to perfection.'
+description: 'A small baked omelette with steamed broccoli, made in a ramekin.'
 
 author: 'mearashadowfax'
 pubDate: 2024-09-27
@@ -58,7 +58,7 @@ recipeNotes:
     'You can add other vegetables like spinach, mushrooms, or bell peppers to the omelette.',
     'For a dairy-free option, substitute the milk with a plant-based alternative and omit the cheese or use a dairy-free version.',
     'This baked omelette can be stored in the refrigerator for up to 2 days. Reheat in the oven or microwave before serving.',
-    'Serve with a side salad or toast for a complete meal.',
+    'Serve with a side salad or toast.',
   ]
 
 tags: ['omelette', 'broccoli', 'breakfast']

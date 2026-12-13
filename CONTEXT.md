@@ -16,6 +16,10 @@ _Avoid_: ingredient item, count
 The numeric amount on an ingredient line, written as a number, decimal, fraction, mixed number, or a range of two of those. A quantity never contains a unit; "125g" is a quantity of 125 with unit g.
 _Avoid_: amount, measure
 
+**Sign-off**:
+The "Voilà!" the site shows after a recipe's last step, with the recipe's own optional closing line beneath it. It is not a step and is never written into the steps.
+_Avoid_: closing step, outro
+
 **Serving**:
 The portion size a recipe's quantities are written for. A recipe that is scalable is written for one serving; a non-scalable recipe (a whole cake) lists a fixed number of servings.
 

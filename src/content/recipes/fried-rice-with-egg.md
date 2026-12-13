@@ -1,6 +1,6 @@
 ---
 title: 'Fried rice with egg'
-description: 'This classic Fried Rice with Egg recipe is a simple and satisfying dish, perfect for a quick lunch or dinner. Packed with flavor, it’s a crowd-pleaser that you can whip up in no time.'
+description: 'Day-old rice stir-fried with scrambled egg, onion, peas, and carrots.'
 
 pubDate: 2024-01-04
 
@@ -8,6 +8,7 @@ image: 'fried-rice-with-egg.avif'
 imageAlt: 'A plate of savory fried rice with egg, peas, carrots, and green onions'
 
 cookingTime: 20
+servings: 2
 
 steps:
   - title: 'Scramble the Eggs'
@@ -36,9 +37,6 @@ steps:
   - title: 'Garnish and Serve'
     actions:
       - 'Garnish with sliced green onions before serving.'
-  - title: 'Voilà!'
-    actions:
-      - 'Indulge in your creation and savor the moment. Bon appétit!'
 
 ingredients:
   - title: ''
@@ -70,10 +68,10 @@ ingredients:
 
 recipeNotes:
   [
-    "Rice Tip: Day-old rice is best for making fried rice as it's less sticky and easier to work with compared to fresh rice.",
-    'Customization: Feel free to experiment with additional vegetables or protein sources like diced ham, shrimp, or tofu to suit your taste.',
-    'Serving Suggestion: Garnish with extra green onions, bell peppers, mushrooms, bean sprouts, sesame seeds, or a drizzle of sesame oil for an authentic touch.',
-    'Leftovers: Store leftovers in an airtight container and refrigerate for up to 3 days. Reheat thoroughly before serving again.',
+    "Day-old rice is best for making fried rice as it's less sticky and easier to work with compared to fresh rice.",
+    'You can experiment with additional vegetables or protein sources like diced ham, shrimp, or tofu to suit your taste.',
+    'Garnish with extra green onions, bell peppers, mushrooms, bean sprouts, sesame seeds, or a drizzle of sesame oil for an authentic touch.',
+    'Store leftovers in an airtight container and refrigerate for up to 3 days. Reheat thoroughly before serving again.',
   ]
 
 tags: ['rice', 'eggs', 'asian']

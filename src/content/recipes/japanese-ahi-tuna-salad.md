@@ -1,6 +1,6 @@
 ---
 title: 'Japanese-style salad with medium-rare grilled Ahi tuna and sesame'
-description: 'Experience the fresh flavors of Japan with this traditional salad, featuring succulent medium-rare grilled ahi tuna, mixed with a rainbow of fresh vegetables.'
+description: 'Seared ahi tuna, still pink in the middle, over salad greens with a sesame-ginger dressing.'
 
 pubDate: 2024-01-14
 
@@ -32,7 +32,7 @@ steps:
       - 'In a large bowl, mix the salad greens, cucumber, radishes, shredded carrot, green onions, and sliced avocado.'
       - 'Drizzle with sesame dressing and toss to coat evenly.'
       - 'Arrange the salad on plates and top with slices of the grilled ahi tuna.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Garnish with sesame seeds and a few drops of wasabi paste or sliced nori. Serve with extra dressing on the side if desired.'
 
@@ -40,7 +40,7 @@ ingredients:
   - title: ''
     items:
       - quantity: '1'
-        name: 'ahi tuna steaks (3-4 oz. each)'
+        name: 'ahi tuna steak (3-4 oz.)'
       - quantity: '1'
         unit: 'tablespoon'
         name: 'soy sauce, for marinade'
@@ -62,9 +62,7 @@ ingredients:
       - quantity: '1'
         unit: 'tablespoon'
         name: 'rice vinegar'
-      - quantity: '1/2'
-        unit: 'Pinch'
-        name: 'of sugar, for marinade and dressing'
+      - name: 'Pinch of sugar, for marinade and dressing'
       - quantity: '1/2'
         unit: 'teaspoon'
         name: 'minced ginger'

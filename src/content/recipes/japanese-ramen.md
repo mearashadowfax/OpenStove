@@ -1,6 +1,6 @@
 ---
 title: 'Japanese ramen'
-description: 'Authentic ramen with rich broth, tender pork, and chewy noodles. A taste of Tokyo in your kitchen!'
+description: 'Miso ramen with a simmered broth, noodles, chashu pork, and a soft-boiled egg.'
 
 author: 'mearashadowfax'
 pubDate: 2024-01-25
@@ -30,9 +30,6 @@ steps:
       - 'Carefully ladle the hot miso soup over the noodles.'
       - 'Top with chashu or chicken, a sliced soft-boiled egg, bean sprouts, nori strips, bamboo shoots, and chopped green onions.'
       - 'If desired, add a small pat of butter and a few drops of chili oil for added richness and spice.'
-  - title: 'Voilà!'
-    actions:
-      - 'Indulge in your creation and savor the moment. Bon appétit!'
 
 ingredients:
   - title: 'For the Miso Tare (Sauce):'
@@ -83,33 +80,32 @@ ingredients:
         name: 'shiitake mushrooms, sliced (optional)'
   - title: 'For the Ramen:'
     items:
+      - quantity: '100'
+        unit: 'gram'
+        name: 'fresh or dried ramen noodles'
+      - quantity: '2'
+        name: 'slices chashu pork (or cooked chicken)'
       - quantity: '1'
-        unit: 'cup'
-        name: 'chicken or vegetable broth'
-      - quantity: '1/2'
-        unit: 'cup'
-        name: 'water'
+        name: 'soft-boiled egg, halved'
       - quantity: '1/4'
-        unit: 'tablespoon'
-        name: 'vegetable oil'
+        unit: 'cup'
+        name: 'bean sprouts'
       - quantity: '2'
         unit: 'tablespoon'
-        name: 'sliced green onions'
+        name: 'bamboo shoots (menma)'
       - quantity: '1/2'
-        unit: 'tablespoon'
-        name: 'chopped onions'
-      - quantity: '1'
-        unit: 'ounce'
-        name: 'shiitake mushrooms, sliced (optional)'
+        name: 'sheet nori, cut into strips'
+      - name: 'Chopped green onions, for garnish'
+      - name: 'Butter and chili oil (optional)'
 
 recipeNotes:
   [
-    'Dashi Stock Variation: For a more authentic base, you can use dashi stock combined with the broth for deeper flavor.',
-    'Cooking Eggs: For soft-boiled eggs, cook them for 6-7 minutes in boiling water, then place them in ice water. For hard-boiled eggs, cook them for 9-12 minutes.',
-    'Vegetarian Option: Substitute the chashu or chicken with tofu and use vegetable broth to make this dish vegetarian.',
-    'Gluten-Free Option: Use gluten-free tamari instead of soy sauce, and purchase gluten-free ramen noodles.',
-    'Toppings: Feel free to customize your ramen with various toppings like corn, buttered mushrooms, or spinach.',
-    'Miso Paste: The ratio of red to white miso can be adjusted to taste; white miso is milder and sweeter, while red miso is stronger and saltier.',
+    'For a more authentic base, you can use dashi stock combined with the broth for deeper flavor.',
+    'For soft-boiled eggs, cook them for 6-7 minutes in boiling water, then place them in ice water. For hard-boiled eggs, cook them for 9-12 minutes.',
+    'Substitute the chashu or chicken with tofu and use vegetable broth to make this dish vegetarian.',
+    'Use gluten-free tamari instead of soy sauce, and purchase gluten-free ramen noodles.',
+    'You can customize your ramen with various toppings like corn, buttered mushrooms, or spinach.',
+    'The ratio of red to white miso can be adjusted to taste; white miso is milder and sweeter, while red miso is stronger and saltier.',
   ]
 
 tags: ['japanese', 'ramen', 'noodles']

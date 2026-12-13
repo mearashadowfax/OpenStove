@@ -1,6 +1,6 @@
 ---
 title: 'Savory dim sum'
-description: 'Indulge in the rich flavors of Chinese cuisine with these savory dim sum, a traditional bite-sized delicacy that delivers a pleasing combination of textures and flavors.'
+description: 'Steamed pork and shrimp dumplings with green onion, soy sauce, and sesame oil.'
 
 pubDate: 2024-01-11
 
@@ -8,6 +8,7 @@ image: 'dimsum.avif'
 imageAlt: 'Plate of savory dim sum'
 
 cookingTime: 60
+servings: 4
 
 steps:
   - title: 'Prepare the Filling'
@@ -19,7 +20,7 @@ steps:
   - title: 'Cook the Dim Sum'
     actions:
       - 'Place the dim sum in a steamer basket over simmering water. Steam for about 15 minutes or until cooked through.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Serve the dim sum hot with a side of soy sauce or your preferred dim sum dipping sauce.'
 
@@ -49,10 +50,10 @@ ingredients:
 
 recipeNotes:
   [
-    'Feel free to get creative with your fillings–add different meats, seafood, or vegetables as per your preference.',
-    'Dumpling Wrappers: These can usually be found in the freezer aisle of any Asian grocery store. Make sure to leave them out at room temperature for a bit before trying to separate them.',
-    'Freezing: You can make these in bulk and freeze them. Just place them in a single layer on a baking sheet and freeze until solid before transferring them to a bag or container. You can cook them straight from the freezer, adding a few extra minutes to the cooking time.',
-    'Gluten-Free: For a gluten-free version, make sure you are using gluten-free dumpling wrappers and soy sauce.',
+    'You can vary the fillings: add different meats, seafood, or vegetables.',
+    'These can usually be found in the freezer aisle of any Asian grocery store. Make sure to leave them out at room temperature for a bit before trying to separate them.',
+    'You can make these in bulk and freeze them. Just place them in a single layer on a baking sheet and freeze until solid before transferring them to a bag or container. You can cook them straight from the freezer, adding a few extra minutes to the cooking time.',
+    'For a gluten-free version, make sure you are using gluten-free dumpling wrappers and soy sauce.',
   ]
 
 tags: ['dim-sum', 'chinese', 'steamed']

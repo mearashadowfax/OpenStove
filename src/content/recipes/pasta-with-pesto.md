@@ -1,7 +1,7 @@
 ---
 title: 'Pasta with pesto & sun-dried tomato sauce, cauliflower, and carrots'
 cardTitle: 'Pasta with pesto & sun-dried tomato'
-description: 'Enjoy a bowl of your favorite pasta tossed in a savory pesto and sun-dried tomato sauce, served with roasted cauliflower and colorful carrots – a satisfying and nutrient-rich meal.'
+description: 'Pasta in a blended pesto and sun-dried tomato sauce with roasted cauliflower and carrots.'
 
 pubDate: 2024-01-11
 
@@ -9,6 +9,7 @@ image: 'pasta-with-pesto-and-sun-dried-tomato-sauce.avif'
 imageAlt: 'Plate of penne pasta with pesto and sun-dried tomato sauce, cauliflower, and carrots'
 
 cookingTime: 40
+servings: 2
 
 steps:
   - title: 'Prepare the Sauce'
@@ -16,7 +17,7 @@ steps:
       - 'In a blender, combine the pesto, sun-dried tomatoes and olive oil. Blend until smooth.'
   - title: 'Cook the Pasta'
     actions:
-      - 'Cook the penne pasta according to the package instructions until it is al dente.'
+      - 'Cook the pasta according to the package instructions until it is al dente.'
   - title: 'Roast the Vegetables'
     actions:
       - 'Preheat your oven to 400°F (200°C).'
@@ -26,7 +27,7 @@ steps:
     actions:
       - 'Drain the pasta, reserving some pasta water. Mix the pasta with the prepared sauce, adding pasta water as necessary to achieve the desired consistency.'
       - 'Stir in the roasted vegetables.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Spoon the pasta into bowls and serve immediately, garnished with fresh herbs and Parmesan.'
 
@@ -62,8 +63,8 @@ ingredients:
 recipeNotes:
   [
     'You can use any pasta of your choice, like spaghetti, fusilli, or farfalle. Note that cooking times may vary with different pasta shapes; please adjust accordingly.',
-    'Pesto: If you have fresh basil, you can make your own homemade pesto.',
-    'Sun-Dried Tomatoes: If using sun-dried tomatoes not packed in oil, rehydrate them in warm water for about 20 minutes before using.',
+    'If you have fresh basil, you can make your own homemade pesto.',
+    'If using sun-dried tomatoes not packed in oil, rehydrate them in warm water for about 20 minutes before using.',
   ]
 
 tags: ['pasta', 'pesto', 'cauliflower']

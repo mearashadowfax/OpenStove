@@ -1,0 +1,29 @@
+---
+/**
+ * The house sign-off shown after a recipe's last step: a "Voilà!" flourish,
+ * plus the recipe's own closing line when it has one. Not a step.
+ */
+interface Props {
+  line?: string;
+}
+
+const { line } = Astro.props;
+---
+
+<div class="no-print mt-6 text-center">
+  <p
+    class="flex items-center justify-center gap-x-3"
+    aria-hidden={line ? undefined : 'true'}
+  >
+    <span class="bg-sand-dark h-px w-10 dark:bg-stone-600"></span>
+    <span class="font-display text-secondary dark:text-primary text-xl italic 2xl:text-2xl">
+      Voilà!
+    </span>
+    <span class="bg-sand-dark h-px w-10 dark:bg-stone-600"></span>
+  </p>
+  {line && (
+    <p class="text-muted mx-auto mt-1 max-w-prose text-base text-pretty 2xl:text-lg dark:text-stone-400">
+      {line}
+    </p>
+  )}
+</div>

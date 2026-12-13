@@ -1,5 +1,5 @@
 ---
-title: 'Pan-Fried Pork and Cabbage Jiaozi'
+title: 'Pan-fried pork and cabbage jiaozi'
 description: 'Homemade pork and cabbage dumplings, pan-fried until golden and crisp, then steamed so the tops stay tender.'
 
 author: 'Vagner Carvalho'

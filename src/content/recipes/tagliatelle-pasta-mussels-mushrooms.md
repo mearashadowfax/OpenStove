@@ -1,6 +1,6 @@
 ---
 title: 'Tagliatelle pasta with mussels and mushrooms'
-description: 'A delightful Italian-inspired dish featuring tender mussels and savory mushrooms tossed with tagliatelle pasta in a flavorful garlic and white wine sauce.'
+description: 'Tagliatelle with mussels and mushrooms in a garlic and white wine sauce.'
 
 author: 'mearashadowfax'
 pubDate: 2024-02-01
@@ -27,22 +27,23 @@ steps:
     actions:
       - 'In the same skillet used for the mushrooms, add more olive oil if needed.'
       - 'Add the minced garlic and red pepper flakes, and sauté until fragrant, about 1 minute.'
-      - 'Pour in the white wine and let it simmer for 2-3 minutes to reduce slightly.'
+      - 'Pour in the white wine and let it simmer for 1 minute.'
   - title: 'Cook the Mussels'
     actions:
       - 'Add the cleaned mussels to the skillet.'
       - 'Cover the skillet with a lid and let the mussels steam for 5-7 minutes, or until they have opened. Discard any unopened mussels.'
-      - 'Remove the cooked mussels from the skillet and set aside, discarding any that remain closed.'
+      - 'Lift the cooked mussels out of the skillet and set aside, leaving the cooking liquid in the pan.'
   - title: 'Combine the Ingredients'
     actions:
       - 'Return the sautéed mushrooms to the skillet with the garlic white wine sauce.'
-      - 'Add the cooked tagliatelle pasta to the skillet, along with the reserved pasta water.'
+      - 'Add the cooked tagliatelle and a splash of the reserved pasta water.'
       - 'Toss everything together until the pasta is coated in the sauce and heated through.'
+      - 'Return the mussels to the skillet and toss gently to warm them through.'
   - title: 'Serve'
     actions:
       - 'Divide the pasta and mussel mixture among serving plates or bowls.'
       - 'Garnish with freshly chopped parsley and a squeeze of lemon juice, if desired.'
-      - 'Serve immediately and enjoy the delicious flavors of this Italian-inspired dish!'
+      - 'Serve immediately.'
 
 ingredients:
   - title: ''
@@ -62,8 +63,8 @@ ingredients:
       - quantity: '1'
         unit: 'tablespoon'
         name: 'olive oil'
-      - quantity: '1'
-        unit: 'tablespoon'
+      - quantity: '1/3'
+        unit: 'cup'
         name: 'dry white wine'
       - quantity: ''
         unit: 'Pinch'
@@ -80,12 +81,12 @@ ingredients:
 
 recipeNotes:
   [
-    'Mussels: Make sure to discard any mussels with broken shells or that do not close when tapped, as they may be dead and should not be consumed.',
-    'Pasta Water: Reserve some of the pasta cooking water to help create a silky sauce that coats the pasta evenly.',
-    'Feel free to add other seafood like shrimp or clams, or incorporate additional vegetables such as cherry tomatoes or spinach.',
-    'Wine Substitute: If you prefer not to use alcohol, you can substitute the white wine with seafood or vegetable broth.',
-    'This dish is best enjoyed fresh, but any leftovers can be stored in an airtight container in the refrigerator for up to 2 days.',
-    'Garnish: Freshly chopped parsley adds a vibrant color and herbaceous flavor to the dish. A squeeze of lemon juice just before serving adds brightness and freshness.',
+    'Make sure to discard any mussels with broken shells or that do not close when tapped, as they may be dead and should not be consumed.',
+    'Reserve some of the pasta cooking water to help create a silky sauce that coats the pasta evenly.',
+    'You can add other seafood like shrimp or clams, or incorporate additional vegetables such as cherry tomatoes or spinach.',
+    'If you prefer not to use alcohol, you can substitute the white wine with seafood or vegetable broth.',
+    'This dish is best eaten fresh, but any leftovers can be stored in an airtight container in the refrigerator for up to 2 days.',
+    'A squeeze of lemon juice just before serving brightens the dish.',
   ]
 
 tags: ['italian', 'pasta', 'mussels']

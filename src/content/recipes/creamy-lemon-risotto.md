@@ -1,6 +1,6 @@
 ---
 title: 'Creamy lemon risotto bowl with barley, spinach, and broccoli'
-description: 'This creamy lemon risotto bowl is packed with nutritious fiber-rich barley, vibrant spinach, and crunchy broccoli – an indulgently nutritious meal with a refreshing citrus twist.'
+description: 'Lemon risotto with barley, spinach, and broccoli, finished with Parmesan.'
 
 pubDate: 2024-01-11
 
@@ -8,6 +8,7 @@ image: 'creamy-lemon-risotto.avif'
 imageAlt: 'Bowl of creamy lemon risotto with barley, spinach, and broccoli'
 
 cookingTime: 60
+servings: 4
 
 steps:
   - title: 'Cook the Barley'
@@ -73,9 +74,9 @@ ingredients:
 
 recipeNotes:
   [
-    'Barley: You can substitute the barley with another grain such as farro or quinoa if you prefer.',
-    "Risotto: Remember to stir the risotto often while adding the broth. This releases the rice's starches and gives the risotto its characteristic creaminess.",
-    'Parmesan Cheese: Use a high-quality Parmesan for the best flavor. You can also substitute with another similar cheese such as pecorino or Grana Padano.',
+    'You can substitute the barley with another grain such as farro or quinoa if you prefer.',
+    "Remember to stir the risotto often while adding the broth. This releases the rice's starches and gives the risotto its characteristic creaminess.",
+    'Use a high-quality Parmesan for the best flavor. You can also substitute with another similar cheese such as pecorino or Grana Padano.',
     'Store leftovers in an airtight container in the fridge for up to 3 days. Reheat before serving.',
   ]
 

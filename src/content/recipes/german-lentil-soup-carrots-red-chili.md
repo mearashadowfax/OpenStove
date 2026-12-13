@@ -1,13 +1,13 @@
 ---
 title: 'German lentil soup with carrots and red chili pepper'
-description: 'A hearty lentil soup featuring tender carrots and a hint of spice from red chili pepper, perfect for chilly days and comforting meals.'
+description: 'German-style lentil soup with carrot and fresh red chili.'
 
 pubDate: 2024-02-01
 
 image: 'german-lentil-soup.avif'
 imageAlt: 'A bowl of German lentil soup with carrots and red chili pepper garnished with fresh parsley'
 
-cookingTime: 45
+cookingTime: 75
 
 steps:
   - title: 'Prepare the Lentils'
@@ -24,13 +24,13 @@ steps:
       - 'Add the soaked lentils to the pot, along with the vegetable broth, bay leaves, thyme, and a pinch of salt and pepper.'
   - title: 'Simmer the Soup'
     actions:
-      - 'Bring the soup to a boil, then reduce the heat to low and let it simmer, partially covered, for 25-30 minutes or until the lentils are tender and the flavors have melded together.'
+      - 'Bring the soup to a boil, then reduce the heat to low and let it simmer, partially covered, for 25-30 minutes or until the lentils are tender.'
   - title: 'Adjust Seasonings and Serve'
     actions:
       - 'Taste the soup and adjust the seasoning with salt and pepper, if needed.'
       - 'Remove the bay leaves from the soup.'
       - 'Ladle the German lentil soup into bowls and garnish with freshly chopped parsley.'
-      - 'Serve hot with crusty bread or rolls on the side, and enjoy the comforting flavors of this hearty soup!'
+      - 'Serve hot with crusty bread or rolls on the side.'
 
 ingredients:
   - title: ''
@@ -67,12 +67,12 @@ ingredients:
 
 recipeNotes:
   [
-    'Lentil Varieties: Green or brown lentils work well in this soup, as they hold their shape when cooked and provide a hearty texture.',
-    'Soaking Lentils: Soaking the lentils helps to reduce cooking time and can make them easier to digest.',
-    'Adjust Spice Level: Adjust the amount of red chili pepper according to your preference for spiciness. You can also leave the seeds in for extra heat.',
-    'Vegetable Broth: Use homemade or store-bought vegetable broth for the base of the soup. You can also use chicken broth if preferred.',
+    'Green or brown lentils work well in this soup, as they hold their shape when cooked and provide a hearty texture.',
+    'Soaking the lentils helps to reduce cooking time and can make them easier to digest.',
+    'Adjust the amount of red chili pepper according to your preference for spiciness. You can also leave the seeds in for extra heat.',
+    'Use homemade or store-bought vegetable broth for the base of the soup. You can also use chicken broth if preferred.',
     'This soup stores well in the refrigerator for up to 3 days. Reheat gently on the stovetop, adding a splash of water or broth if needed to thin the soup.',
-    'Fresh parsley adds a pop of color and freshness to the soup. You can also garnish with a dollop of sour cream or a squeeze of lemon juice, if desired.',
+    'You can also garnish with a dollop of sour cream or a squeeze of lemon juice, if desired.',
   ]
 
 tags: ['german', 'soup', 'lentils']

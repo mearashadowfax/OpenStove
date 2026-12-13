@@ -2,6 +2,7 @@
 title: ''
 cardTitle: ''
 description: ''
+signOff: ''
 
 author: ''
 pubDate:

@@ -1,6 +1,7 @@
 ---
 import MainLayout from '@layouts/MainLayout.astro';
 import Stepper from '@components/Stepper.astro';
+import SignOff from '@components/SignOff.astro';
 import Tabs from '@components/Tabs.astro';
 import Tags from '@components/Tags.astro';
 import Ingredients from '@components/Ingredients.astro';
@@ -10,6 +11,7 @@ import RecipeImage from '@components/RecipeImage.astro';
 import PrintRecipe from '@components/PrintRecipe.astro';
 import { getCollection, getEntry } from 'astro:content';
 import { stepAnchorId } from '@/lib/recipeSteps';
+import { editRecipeUrl, reportMistakeUrl } from '@/lib/recipeFeedback';
 import type { GetStaticPaths } from 'astro';
 
 export const prerender = true;
@@ -173,6 +175,7 @@ const publishedOn = entry.data.pubDate.toLocaleDateString(undefined, {
                   </li>
                 ))}
               </ol>
+              <SignOff line={entry.data.signOff} />
             </div>
           </div>
         </section>
@@ -193,6 +196,28 @@ const publishedOn = entry.data.pubDate.toLocaleDateString(undefined, {
           ) : (
             ''
           )}
+
+          {/* Report a mistake */}
+          <p class="no-print text-muted mt-8 max-w-prose text-sm text-pretty 2xl:text-base dark:text-stone-400">
+            Found a mistake in this recipe?{' '}
+            <a
+              class="text-ink focus-visible:ring-secondary font-medium underline underline-offset-2 transition duration-300 hover:decoration-dashed focus:outline-hidden focus-visible:ring-2 dark:text-stone-100"
+              href={reportMistakeUrl({ id: entry.id, title: entry.data.title })}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Report it
+            </a>{' '}
+            or{' '}
+            <a
+              class="text-ink focus-visible:ring-secondary font-medium underline underline-offset-2 transition duration-300 hover:decoration-dashed focus:outline-hidden focus-visible:ring-2 dark:text-stone-100"
+              href={editRecipeUrl(entry.id)}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              edit it on GitHub
+            </a>
+          </p>
         </section>
       </div>
 

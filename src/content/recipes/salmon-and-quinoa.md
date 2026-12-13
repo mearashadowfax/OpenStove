@@ -1,6 +1,6 @@
 ---
 title: 'Salmon and quinoa with cherry tomatoes and green lentils'
-description: 'This protein-packed dish comprises seared salmon, fluffy quinoa, fresh cherry tomatoes, and hearty green lentils.'
+description: 'Pan-cooked salmon over quinoa and green lentils with blistered cherry tomatoes.'
 
 pubDate: 2024-01-11
 
@@ -8,6 +8,7 @@ image: 'salmon-and-quinoa.avif'
 imageAlt: 'Plate of salmon and quinoa with cherry tomatoes and green lentils'
 
 cookingTime: 50
+servings: 2
 
 steps:
   - title: 'Cook the Lentils and Quinoa'
@@ -29,10 +30,10 @@ steps:
 ingredients:
   - title: ''
     items:
-      - quantity: '1'
+      - quantity: '1/2'
         unit: 'cup'
         name: 'green lentils'
-      - quantity: '1'
+      - quantity: '1/2'
         unit: 'cup'
         name: 'quinoa'
       - quantity: '1'
@@ -52,7 +53,7 @@ ingredients:
 
 recipeNotes:
   [
-    "Lentils: Green lentils hold their shape well and have a slightly firmer texture than red or yellow lentils. If you can't find green, you can use brown lentils instead.",
+    "Green lentils hold their shape well and have a slightly firmer texture than red or yellow lentils. If you can't find green, you can use brown lentils instead.",
     'Be sure to rinse your quinoa under cold water before cooking to remove its natural coating, which can make it taste bitter.',
     'For added flavor, consider marinating the salmon in your favorite sauce or spices before cooking.',
     'Store leftovers in a sealed container in the fridge for up to 2 days. Reheat before serving.',

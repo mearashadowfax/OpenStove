@@ -1,6 +1,6 @@
 ---
 title: 'Chocolate banana sandwich with chia seeds'
-description: 'Satisfy your cravings with this delightful chocolate banana sandwich topped with nutritious chia seeds. Perfect for a quick and delicious snack or breakfast!'
+description: 'Two slices of bread with chocolate spread, sliced banana, and chia seeds. Ready in five minutes.'
 
 pubDate: 2024-02-06
 
@@ -24,7 +24,7 @@ steps:
   - title: 'Slice and Serve'
     actions:
       - 'Using a sharp knife, carefully slice the sandwich diagonally to create two triangular halves.'
-      - 'Serve immediately and enjoy this delicious and nutritious chocolate banana sandwich!'
+      - 'Serve immediately.'
 
 ingredients:
   - title: ''
@@ -45,9 +45,8 @@ recipeNotes:
   [
     'Choose whole grain or whole wheat bread for added fiber and nutrients.',
     'For extra sweetness, you can drizzle honey or sprinkle a bit of cinnamon over the banana slices before adding chia seeds.',
-    'Feel free to customize your sandwich by adding other toppings such as sliced strawberries, nut butter, or shredded coconut.',
+    'You can customize your sandwich by adding other toppings such as sliced strawberries, nut butter, or shredded coconut.',
     'To make it a more substantial meal, pair the sandwich with a glass of milk or a serving of Greek yogurt.',
-    'This sandwich is not only delicious but also packed with energy-boosting carbohydrates, healthy fats, and fiber.',
   ]
 
 tags: ['sandwich', 'chocolate', 'snack']

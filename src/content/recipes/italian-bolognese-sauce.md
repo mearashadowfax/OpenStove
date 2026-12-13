@@ -1,6 +1,6 @@
 ---
 title: 'Italian Bolognese sauce with thyme'
-description: 'A classic Italian Bolognese sauce enhanced with the subtle aroma of thyme, ideal for pairing with pasta or polenta.'
+description: 'Meat sauce with onion, carrot, celery, and tomatoes, finished with fresh thyme. Serve over pasta or polenta.'
 
 author: 'mearashadowfax'
 pubDate: 2024-02-11
@@ -9,6 +9,7 @@ image: 'bolognese-sauce.avif'
 imageAlt: 'Homemade Italian Bolognese sauce with fresh thyme'
 
 cookingTime: 60
+servings: 4
 
 steps:
   - title: 'Sauté Aromatics'
@@ -28,13 +29,13 @@ steps:
       - 'Pour in crushed tomatoes, tomato paste, and a splash of red wine (if using).'
       - 'Stir well to combine all the ingredients.'
       - 'Bring the sauce to a simmer, then reduce the heat to low.'
-      - 'Let the sauce simmer gently for about 30-40 minutes, stirring occasionally, until it thickens and the flavors meld together.'
+      - 'Let the sauce simmer gently for about 30-40 minutes, stirring occasionally, until it thickens.'
   - title: 'Finish with Fresh Thyme'
     actions:
       - 'Strip the leaves from several sprigs of fresh thyme.'
       - 'Stir the fresh thyme leaves into the sauce during the last few minutes of cooking.'
       - 'Taste and adjust seasoning if necessary, adding more salt and pepper as needed.'
-  - title: 'Voila!'
+  - title: 'Serve'
     actions:
       - 'Once the sauce is ready, remove it from the heat.'
       - 'Serve the Bolognese sauce over cooked pasta, such as spaghetti or fettuccine, or spoon it over creamy polenta.'
@@ -76,7 +77,7 @@ ingredients:
 
 recipeNotes:
   [
-    'Meat Variation: You can use all ground beef or a combination of ground beef and pork for added flavor.',
+    'You can use all ground beef or a combination of ground beef and pork for added flavor.',
     'If you prefer not to use wine, you can omit it or replace it with an equal amount of beef or chicken broth.',
     "Fresh thyme adds a wonderful aromatic flavor to the sauce, but you can also use dried thyme if that's what you have on hand.",
     'Bolognese sauce can be stored in an airtight container in the refrigerator for up to 3 days or frozen for up to 3 months. Reheat gently on the stove before serving.',

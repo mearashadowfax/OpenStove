@@ -1,6 +1,6 @@
 ---
 title: 'Fried chicken breast with veggies'
-description: 'A simple, fast and healthy one-pan meal perfect for a single serving. Enjoy your crispy chicken breast with a colorful mix of stir-fried veggies!'
+description: 'One-pan chicken breast with stir-fried bell pepper, onion, and broccoli. Written for a single serving.'
 
 author: 'mearashadowfax'
 pubDate: 2024-01-07
@@ -16,7 +16,7 @@ steps:
       - 'Marinate the chicken breast with soy sauce, garlic powder, salt, and pepper. Set aside for at least 15 minutes.'
   - title: 'Fry the Chicken'
     actions:
-      - 'Heat oil in a pan over medium heat. Add the chicken breast and cook until golden brown on both sides.'
+      - 'Heat oil in a pan over medium heat. Add the chicken breast and cook for 6-7 minutes per side, until golden brown and cooked through (165°F/74°C in the thickest part).'
       - 'Remove the chicken from the pan and set aside.'
   - title: 'Cook the Veggies'
     actions:
@@ -29,7 +29,7 @@ steps:
   - title: 'Serve Hot'
     actions:
       - 'Slice the chicken breast and serve on a plate with the stir-fried veggies.'
-      - 'Garnish with chopped green onions and enjoy!'
+      - 'Garnish with chopped green onions.'
 
 ingredients:
   - title: ''
@@ -61,8 +61,8 @@ recipeNotes:
   [
     'To get the chicken extra crispy, pat it dry before marinating.',
     'You can make this recipe with any vegetables of your choice.',
-    'You can also add ginger or sesame oil for an Asian twist.',
-    'Serve with a side of steamed rice or noodles for a complete meal.',
+    'You can also add ginger or sesame oil.',
+    'Serve with a side of steamed rice or noodles.',
   ]
 
 tags: ['chicken', 'vegetables', 'stir-fry']

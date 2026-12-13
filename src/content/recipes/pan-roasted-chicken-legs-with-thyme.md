@@ -1,6 +1,6 @@
 ---
 title: 'Pan-roasted chicken legs with thyme'
-description: 'Juicy chicken legs infused with the aromatic flavor of thyme, cooked to perfection in a pan.'
+description: 'Chicken legs seared skin-side down in a skillet with thyme, then finished in the oven.'
 
 author: 'mearashadowfax'
 pubDate: 2024-02-08
@@ -8,11 +8,12 @@ pubDate: 2024-02-08
 image: 'pan-roasted-chicken-legs.avif'
 imageAlt: 'Pan-roasted chicken legs with fresh thyme'
 
-cookingTime: 35
+cookingTime: 45
 
 steps:
   - title: 'Prepare the Chicken Legs'
     actions:
+      - 'Preheat the oven to 400°F (200°C).'
       - 'Pat dry the chicken legs with paper towels to remove excess moisture.'
       - 'Season the chicken legs generously with salt and pepper on both sides.'
       - 'Rub the chicken legs with a bit of olive oil for browning and flavor.'
@@ -56,9 +57,9 @@ ingredients:
 
 recipeNotes:
   [
-    'Pan Choice: Use an oven-safe skillet or frying pan for this recipe to ensure proper searing and finishing in the oven.',
+    'Use an oven-safe skillet or frying pan for this recipe to ensure proper searing and finishing in the oven.',
     'If you prefer, you can substitute thyme with other herbs like rosemary or sage.',
-    'Serving Suggestions: Pair the pan-roasted chicken legs with roasted vegetables, mashed potatoes, or a simple green salad for a complete meal.',
+    'Pair the pan-roasted chicken legs with roasted vegetables, mashed potatoes, or a simple green salad.',
     'Store any leftover chicken legs in an airtight container in the refrigerator for up to 3 days. Reheat gently in the oven or microwave before serving.',
   ]
 

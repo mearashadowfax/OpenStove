@@ -1,6 +1,6 @@
 ---
 title: 'Baked potatoes with garlic, herbs, and fried chanterelles'
-description: 'Savor the delightful combination of oven-baked potatoes infused with garlic and herbs, complemented by a crispy topping of fried chanterelle mushrooms.'
+description: 'Oven-baked potatoes filled with garlic herb butter and topped with fried chanterelle mushrooms.'
 
 pubDate: 2024-03-07
 
@@ -8,6 +8,7 @@ image: 'baked-potatoes-chanterelles.avif'
 imageAlt: 'Baked potatoes topped with fried chanterelle mushrooms, garlic, and herbs'
 
 cookingTime: 60
+servings: 2
 
 steps:
   - title: 'Prepare the Potatoes'
@@ -36,9 +37,9 @@ steps:
       - 'Spread a generous amount of garlic herb butter inside each potato.'
       - 'Top each potato with a generous portion of the sautéed chanterelle mushrooms.'
       - 'Garnish with additional chopped herbs if desired.'
-  - title: 'Serve and Enjoy!'
+  - title: 'Serve'
     actions:
-      - 'Serve the baked potatoes with garlic, herbs, and fried chanterelles immediately, while still hot and crispy.'
+      - 'Serve immediately, while the potatoes are hot and the mushrooms are still crisp.'
 
 ingredients:
   - title: 'For Baked Potatoes:'
@@ -83,10 +84,10 @@ ingredients:
 recipeNotes:
   [
     'Choose firm, unblemished potatoes for the best results.',
-    'Feel free to customize the herbs in the garlic herb butter according to your preference.',
+    'You can customize the herbs in the garlic herb butter according to your preference.',
     'If chanterelle mushrooms are not available, you can use other types of mushrooms such as cremini or shiitake.',
     'For added richness, sprinkle grated cheese over the assembled potatoes before serving.',
-    'These baked potatoes make a delicious side dish or a satisfying vegetarian main course.',
+    'Serve as a side dish or a vegetarian main course.',
   ]
 
 tags: ['potatoes', 'chanterelles', 'baked']

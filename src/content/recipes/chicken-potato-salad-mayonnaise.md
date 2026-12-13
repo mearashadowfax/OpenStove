@@ -1,6 +1,6 @@
 ---
 title: 'Chicken potato salad with mayonnaise dressing'
-description: 'Indulge in a delicious chicken and potato salad, generously coated in a creamy mayonnaise dressing.'
+description: 'Diced potato and pan-cooked chicken in a mayonnaise, mustard, and lemon dressing.'
 
 pubDate: 2024-03-02
 
@@ -35,9 +35,6 @@ steps:
       - 'Transfer the chicken potato salad to a serving dish or individual plates.'
       - 'Garnish with a sprinkle of chopped parsley or paprika, if desired.'
       - 'Serve immediately or refrigerate until ready to serve.'
-  - title: 'Enjoy!'
-    actions:
-      - 'Delight in the creamy texture and savory flavors of your chicken potato salad. Bon appétit!'
 
 ingredients:
   - title: ''
@@ -66,7 +63,7 @@ ingredients:
 
 recipeNotes:
   [
-    'Feel free to customize the salad with your favorite ingredients such as hard-boiled eggs, pickles, or crispy bacon.',
+    'You can customize the salad with your favorite ingredients such as hard-boiled eggs, pickles, or crispy bacon.',
     'For a lighter version, you can use Greek yogurt instead of mayonnaise for the dressing.',
     'Ensure the potatoes and chicken are fully cooled before assembling the salad to prevent the mayonnaise dressing from becoming too runny.',
     'This salad can be made ahead of time and stored in the refrigerator for up to 2 days.',

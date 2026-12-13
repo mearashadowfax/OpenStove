@@ -1,6 +1,6 @@
 ---
 title: 'Aioli and black bean tostada with bell pepper and cabbage'
-description: 'Crunchy tostadas loaded with creamy aioli, seasoned black beans, crisp bell pepper, and shredded cabbage – a colorful, satisfying dish filled with diverse textures and flavors.'
+description: 'Crunchy tostadas topped with garlic aioli, seasoned black beans, bell pepper, and shredded cabbage.'
 
 pubDate: 2024-01-11
 
@@ -8,6 +8,7 @@ image: 'aioli-and-black-bean-tostada.avif'
 imageAlt: 'Plate of aioli and black bean tostada with bell pepper and cabbage'
 
 cookingTime: 30
+servings: 4
 
 steps:
   - title: 'Prepare the Aioli'
@@ -20,7 +21,7 @@ steps:
     actions:
       - 'Spread a layer of aioli on each tostada.'
       - 'Top with a layer of black beans, then add sliced bell pepper and shredded cabbage.'
-  - title: 'Voilà!'
+  - title: 'Serve'
     actions:
       - 'Serve the tostada immediately, garnished with fresh herbs.'
 
@@ -57,9 +58,9 @@ ingredients:
 
 recipeNotes:
   [
-    'Aioli: For a lighter version, substitute the mayonnaise with Greek yogurt.',
-    'Tostadas: You can toast or fry your own tortillas to make tostadas, or use store-bought ones for convenience.',
-    'Feel free to add other vegetables to your tostadas. Grilled corn, avocado, and tomatoes all work great.',
+    'For a lighter version, substitute the mayonnaise with Greek yogurt.',
+    'You can toast or fry your own tortillas to make tostadas, or use store-bought ones for convenience.',
+    'You can add other vegetables to your tostadas. Grilled corn, avocado, and tomatoes all work great.',
     'Store any leftovers separately, and assemble the tostadas right before serving to keep them crunchy.',
   ]
 

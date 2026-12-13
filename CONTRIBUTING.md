@@ -27,6 +27,7 @@ When you create your recipe, please use the following markdown template, replica
 title: 'Name of Your Dish'
 cardTitle: 'Shorter name' # Optional, shown on recipe cards when the full title would wrap past two lines. Remove the line otherwise.
 description: 'A short description of the dish. Aim for one or two sentences that evoke taste and appeal.'
+signOff: 'Best eaten straight from the pan.' # Optional closing line, shown under the "Voilà!" that ends every recipe. Remove the line otherwise.
 
 author: 'Your Name, GitHub Username or Alias' # Optional, if not provided, remove the block, will be set to default "anonymous".
 pubDate: YYYY-MM-DD # Publication date when you are writing the recipe.

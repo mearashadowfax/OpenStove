@@ -1,6 +1,6 @@
 ---
 title: 'Quinoa and pinto bean bowl with fresh asparagus'
-description: 'A nourishing bowl of fluffy quinoa and hearty pinto beans served with fresh, crisp asparagus – a wholesome and balanced meal perfect for any time of the day.'
+description: 'Quinoa and pinto beans topped with sautéed asparagus.'
 
 pubDate: 2024-01-02
 
@@ -8,6 +8,7 @@ image: 'quinoa-salad-pinto-beans-asparagus.avif'
 imageAlt: 'Bowl of quinoa and pinto beans with fresh asparagus'
 
 cookingTime: 40
+servings: 4
 
 steps:
   - title: 'Cook the Quinoa'
@@ -22,9 +23,6 @@ steps:
   - title: 'Assemble the Bowl'
     actions:
       - 'In a bowl, layer the cooked quinoa, warmed pinto beans, and sautéed asparagus. Drizzle with additional olive oil, or your dressing of choice, and season with salt and pepper to taste.'
-  - title: 'Voilà!'
-    actions:
-      - 'Indulge in your creation and savor the moment. Bon appétit!'
 
 ingredients:
   - title: ''
@@ -51,10 +49,10 @@ ingredients:
 
 recipeNotes:
   [
-    'Preparation Tip: To add more flavor to the quinoa, you can cook it in vegetable or chicken broth instead of water.',
-    "Variation: If you'd like, you can grill the asparagus instead of sautéing it for a different flavor. You could also roast it in the oven at 400°F (200°C) for 12-15 minutes.",
-    "Add-In Ideas: You could add more vegetables or some protein to this dish if you want. Grilled chicken, tofu, or even some boiled eggs would work well. If you're adding more vegetables, consider bell peppers, corn, or broccoli.",
-    'Storage: This dish can be stored in the refrigerator and enjoyed within 3-4 days. To reheat, place in the microwave or warm in a pan over medium heat.',
+    'To add more flavor to the quinoa, you can cook it in vegetable or chicken broth instead of water.',
+    "If you'd like, you can grill the asparagus instead of sautéing it for a different flavor. You could also roast it in the oven at 400°F (200°C) for 12-15 minutes.",
+    "You could add more vegetables or some protein to this dish if you want. Grilled chicken, tofu, or even some boiled eggs would work well. If you're adding more vegetables, consider bell peppers, corn, or broccoli.",
+    'This dish keeps in the refrigerator for 3-4 days. To reheat, place in the microwave or warm in a pan over medium heat.',
   ]
 
 tags: ['beans', 'asparagus', 'quinoa']
