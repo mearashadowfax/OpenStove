@@ -9,226 +9,121 @@ const { page } = Astro.props;
 const { page: currentPage, totalPages, pathFor: pageHref } = page;
 
 const windowSize = 1;
-const disablePrevious = currentPage <= 1;
-const disableNext = totalPages <= 0 || currentPage >= totalPages;
+const hasPrevious = currentPage > 1;
+const hasNext = currentPage < totalPages;
 
-const leftEllipsisTarget = Math.max(1, currentPage - windowSize - 1);
-const leftEllipsisJump = currentPage - leftEllipsisTarget;
-const rightEllipsisTarget = currentPage + windowSize + 1;
-const rightEllipsisJump = rightEllipsisTarget - currentPage;
-
-function createWindow(
-  currentPage: number,
-  totalPages: number,
-  windowSize: number
-) {
-  const minPage = Math.max(2, currentPage - windowSize);
-  const maxPage = Math.min(totalPages - 1, currentPage + windowSize);
-  if (maxPage < minPage) return [];
-  return Array.from({ length: maxPage - minPage + 1 }, (_, i) => minPage + i);
+// First page, a window around the current page, last page; 'gap' marks skipped ranges
+function pageItems(): (number | 'gap')[] {
+  const start = Math.max(2, currentPage - windowSize);
+  const end = Math.min(totalPages - 1, currentPage + windowSize);
+  const items: (number | 'gap')[] = [1];
+  if (start > 2) items.push('gap');
+  for (let p = start; p <= end; p++) items.push(p);
+  if (end < totalPages - 1) items.push('gap');
+  if (totalPages > 1) items.push(totalPages);
+  return items;
 }
 
-function pageClass(page: number) {
-  const isActive = currentPage === page;
-  return `${baseStyle} ${
-    isActive
-      ? 'bg-sand-dark focus:bg-sand-dark dark:bg-stone-700 dark:text-stone-100 dark:focus:bg-stone-600'
-      : 'hover:bg-sand focus:bg-sand dark:text-white dark:hover:bg-stone-100/5 dark:focus:bg-stone-100/5'
-  }`;
-}
+const PreviousTag = hasPrevious ? 'a' : 'span';
+const NextTag = hasNext ? 'a' : 'span';
 
-const baseStyle =
-  'flex min-h-[38px] min-w-[38px] items-center justify-center rounded-lg px-3 py-2 text-sm text-ink focus:outline-hidden disabled:pointer-events-none disabled:opacity-50';
-const navLinkStyle =
-  'inline-flex group min-h-[38px] min-w-[38px] items-center justify-center gap-x-1.5 rounded-lg px-2.5 py-2 text-sm text-ink hover:bg-sand focus:bg-sand focus:outline-hidden dark:text-stone-100 dark:hover:bg-stone-100/5 dark:focus:bg-stone-100/5';
-const disabledNavStyle = `${navLinkStyle} pointer-events-none opacity-50`;
-const ellipsisStyle =
-  'hs-tooltip-toggle group hover:text-primary-accent-light dark:hover:text-primary-accent-dark flex min-h-[38px] min-w-[38px] items-center justify-center rounded-lg p-2 text-sm text-stone-500 hover:bg-sand focus:bg-sand focus:outline-hidden disabled:pointer-events-none disabled:opacity-50 dark:hover:bg-stone-100/5 dark:focus:bg-stone-100/5';
-const tooltipStyle =
-  'hs-tooltip-content hs-tooltip-shown:opacity-100 hs-tooltip-shown:visible invisible absolute z-10 inline-block rounded-sm bg-stone-900 px-2 py-1 text-xs font-medium text-stone-100 opacity-0 shadow-xs transition-opacity dark:bg-stone-700';
+const focusRing =
+  'outline-none focus-visible:ring-3 focus-visible:ring-secondary/50 dark:focus-visible:ring-primary/40';
+const itemStyle = `flex min-h-[38px] min-w-[38px] items-center justify-center corner-squircle rounded-4xl px-3 py-2 text-sm text-ink ${focusRing}`;
+const activeStyle = 'bg-sand-dark dark:bg-stone-700 dark:text-stone-100';
+const inactiveStyle = 'hover:bg-sand dark:text-white dark:hover:bg-stone-100/5';
+const navStyle = `group inline-flex min-h-11 min-w-11 items-center justify-center gap-x-1.5 corner-squircle rounded-4xl px-2.5 py-2 text-sm text-ink sm:min-h-[38px] sm:min-w-[38px] dark:text-stone-100 ${focusRing}`;
+const navEnabledStyle = 'hover:bg-sand dark:hover:bg-stone-100/5';
+const navDisabledStyle = 'pointer-events-none opacity-50';
+const chevronStyle = 'h-3.5 w-3.5 shrink-0 transition ease-in-out';
 ---
 
-{totalPages > 0 && (
+{totalPages > 1 && (
   <nav
-    role="navigation"
     aria-label="Pagination"
     class="mt-10 flex items-center justify-center gap-x-1 xl:justify-end"
   >
-    {disablePrevious ? (
-      <span class={disabledNavStyle} aria-disabled="true">
-        <svg
-          class="h-3.5 w-3.5 shrink-0"
-          xmlns="http://www.w3.org/2000/svg"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        >
-          <path d="m15 18-6-6 6-6" />
-        </svg>
-        <span class="hidden sm:inline-block">Previous</span>
-      </span>
-    ) : (
-      <a
-        href={pageHref(currentPage - 1)}
-        aria-label="Go to previous page"
-        class={navLinkStyle}
+    <PreviousTag
+      href={hasPrevious ? pageHref(currentPage - 1) : undefined}
+      aria-label={hasPrevious ? 'Go to previous page' : undefined}
+      aria-disabled={hasPrevious ? undefined : 'true'}
+      class:list={[navStyle, hasPrevious ? navEnabledStyle : navDisabledStyle]}
+    >
+      <svg
+        class:list={[chevronStyle, hasPrevious && 'group-hover:-translate-x-1']}
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
       >
-        <svg
-          class="h-3.5 w-3.5 shrink-0 transition ease-in-out group-hover:-translate-x-1"
-          xmlns="http://www.w3.org/2000/svg"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        >
-          <path d="m15 18-6-6 6-6" />
-        </svg>
-        <span class="hidden sm:inline-block">Previous</span>
-      </a>
-    )}
+        <path d="m15 18-6-6 6-6" />
+      </svg>
+      <span class="hidden sm:inline-block">Previous</span>
+    </PreviousTag>
 
-    <div class="flex items-center gap-x-1">
-      <a
-        href={pageHref(1)}
-        class={pageClass(1)}
-        aria-current={currentPage === 1 ? 'page' : undefined}
-        aria-label="Page 1"
-      >
-        1
-      </a>
+    {/* Small screens: compact status instead of the numbered row */}
+    <p class="text-ink px-3 text-sm sm:hidden dark:text-stone-100">
+      Page {currentPage} of {totalPages}
+    </p>
 
-      {currentPage - windowSize > 2 && (
-        <div class="hs-tooltip inline-block">
-          <a
-            href={pageHref(leftEllipsisTarget)}
-            class={ellipsisStyle}
-            aria-label={`Skip back ${leftEllipsisJump} pages`}
+    <div class="hidden items-center gap-x-1 sm:flex">
+      {pageItems().map(item =>
+        item === 'gap' ? (
+          <span
+            class="flex min-h-[38px] min-w-[38px] items-center justify-center text-sm text-stone-500"
+            aria-hidden="true"
           >
-            <span class="text-xs group-hover:hidden">•••</span>
             <svg
-              class="hidden h-5 w-5 shrink-0 group-hover:block"
+              class="h-4 w-4"
               xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
               viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
+              fill="currentColor"
             >
-              <path d="m18 7 -5 5 5 5" />
-              <path d="m11 7 -5 5 5 5" />
+              <circle cx="5" cy="12" r="1.5" />
+              <circle cx="12" cy="12" r="1.5" />
+              <circle cx="19" cy="12" r="1.5" />
             </svg>
-            <span class={tooltipStyle} role="tooltip">
-              {`Previous ${leftEllipsisJump} page${leftEllipsisJump === 1 ? '' : 's'}`}
-            </span>
-          </a>
-        </div>
-      )}
-
-      {createWindow(currentPage, totalPages, windowSize).map(page => (
-        <a
-          href={pageHref(page)}
-          class={pageClass(page)}
-          aria-current={currentPage === page ? 'page' : undefined}
-          aria-label={`Page ${page}`}
-        >
-          {page}
-        </a>
-      ))}
-
-      {currentPage + windowSize < totalPages - 1 && (
-        <div class="hs-tooltip inline-block">
+          </span>
+        ) : (
           <a
-            href={pageHref(rightEllipsisTarget)}
-            class={ellipsisStyle}
-            aria-label={`Skip forward ${rightEllipsisJump} pages`}
+            href={pageHref(item)}
+            class:list={[
+              itemStyle,
+              item === currentPage ? activeStyle : inactiveStyle,
+            ]}
+            aria-current={item === currentPage ? 'page' : undefined}
+            aria-label={`Page ${item}`}
           >
-            <span class="text-xs group-hover:hidden">•••</span>
-            <svg
-              class="hidden h-5 w-5 shrink-0 group-hover:block"
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="m6 17 5-5-5-5" />
-              <path d="m13 17 5-5-5-5" />
-            </svg>
-            <span class={tooltipStyle} role="tooltip">
-              {`Next ${rightEllipsisJump} page${rightEllipsisJump === 1 ? '' : 's'}`}
-            </span>
+            {item}
           </a>
-        </div>
-      )}
-
-      {totalPages > 1 && (
-        <a
-          href={pageHref(totalPages)}
-          class={pageClass(totalPages)}
-          aria-current={currentPage === totalPages ? 'page' : undefined}
-          aria-label={`Page ${totalPages}`}
-        >
-          {totalPages}
-        </a>
+        )
       )}
     </div>
 
-    {disableNext ? (
-      <span class={disabledNavStyle} aria-disabled="true">
-        <span class="hidden sm:inline-block">Next</span>
-        <svg
-          class="h-3.5 w-3.5 shrink-0"
-          xmlns="http://www.w3.org/2000/svg"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        >
-          <path d="m9 18 6-6-6-6" />
-        </svg>
-      </span>
-    ) : (
-      <a
-        href={pageHref(currentPage + 1)}
-        aria-label="Go to next page"
-        class={navLinkStyle}
+    <NextTag
+      href={hasNext ? pageHref(currentPage + 1) : undefined}
+      aria-label={hasNext ? 'Go to next page' : undefined}
+      aria-disabled={hasNext ? undefined : 'true'}
+      class:list={[navStyle, hasNext ? navEnabledStyle : navDisabledStyle]}
+    >
+      <span class="hidden sm:inline-block">Next</span>
+      <svg
+        class:list={[chevronStyle, hasNext && 'group-hover:translate-x-1']}
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
       >
-        <span class="hidden sm:inline-block">Next</span>
-        <svg
-          class="h-3.5 w-3.5 shrink-0 transition ease-in-out group-hover:translate-x-1"
-          xmlns="http://www.w3.org/2000/svg"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        >
-          <path d="m9 18 6-6-6-6" />
-        </svg>
-      </a>
-    )}
+        <path d="m9 18 6-6-6-6" />
+      </svg>
+    </NextTag>
   </nav>
 )}
