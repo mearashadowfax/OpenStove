@@ -2,6 +2,7 @@
   "name": "openstove",
   "type": "module",
   "version": "0.0.1",
+  "license": "MIT",
   "engines": {
     "node": "24.x"
   },

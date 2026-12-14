@@ -121,6 +121,6 @@ OpenStove is dedicated to providing a welcoming and inclusive community. Please 
 
 ## Licensing
 
-By contributing recipe text to OpenStove, you agree to license that content under the same terms as the OpenStove project itself (CC BY-NC-SA 4.0). Photo rights remain separate unless you explicitly grant them.
+By contributing recipe text to OpenStove, you agree to license that content under [CC BY-NC-SA 4.0](LICENSE-CONTENT), the same terms as the rest of the recipes. By contributing code, you agree to license it under the [MIT License](LICENSE). Photo rights remain separate unless you explicitly grant them.
 
 Thank you for contributing to OpenStove and helping to create a rich repository of diverse and delicious recipes!
