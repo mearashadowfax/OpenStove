@@ -79,7 +79,7 @@ pnpm format:fix     # Apply formatting
 
 **Prefer a pull request?** Add a file to `src/content/recipes/` and open a PR. The full guide, including the recipe template and naming rules, is in [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
-> Recipe text you contribute is licensed under CC BY-NC-SA 4.0, like the rest of the project. Photo rights stay with you unless you grant them explicitly.
+> Recipe text you contribute is licensed under CC BY-NC-SA 4.0, like the rest of the recipes; code contributions are licensed under MIT. Photo rights stay with you unless you grant them explicitly.
 
 ---
 
@@ -192,4 +192,4 @@ vercel.json              Production headers and CSP
 
 ## License
 
-Code and recipe text are licensed under [CC BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/) – see [`LICENSE`](LICENSE). Recipe photographs are not included in this repository and are licensed separately.
+Code is licensed under the [MIT License](LICENSE). Recipe text and other written content are licensed under [CC BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/) – see [`LICENSE-CONTENT`](LICENSE-CONTENT). Recipe photographs are not included in this repository and are licensed separately.
