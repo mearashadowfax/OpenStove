@@ -19,6 +19,7 @@ const CUP_OUTCOMES: Record<string, Outcome> = {
   'self-raising flour': 'g',
   'almond flour': 'g',
   'oat flour': 'g',
+  'gram flour (besan)': 'g',
   cornflour: 'g',
   'arborio rice': 'g',
   'basmati rice': 'g',
