@@ -84,6 +84,8 @@ const VOCABULARY: VocabularyEntry[] = [
   { keyword: 'oat flour', gramsPerCup: 92 },
   { keyword: 'rice flour', gramsPerCup: 142 },
   { keyword: 'coconut flour', gramsPerCup: 128 },
+  { keyword: 'chickpea flour', gramsPerCup: 85 },
+  { keyword: 'gram flour', gramsPerCup: 85 },
   { keyword: 'whole wheat flour', gramsPerCup: 113 },
   { keyword: 'cornflour', gramsPerCup: 112 },
   { keyword: 'cornstarch', gramsPerCup: 112 },
