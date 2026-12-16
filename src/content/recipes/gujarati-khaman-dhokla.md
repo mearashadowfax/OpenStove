@@ -5,8 +5,8 @@ description: 'Soft, spongy steamed gram flour cakes from Gujarat, finished with 
 author: 'Gujarati Zaika'
 pubDate: 2026-12-16
 
-image: ''
-imageAlt: ''
+image: 'gujarati-khaman-dhokla.avif'
+imageAlt: 'Khaman dhokla squares topped with fried curry leaves and mustard seeds on a white platter, with green and red chutneys'
 
 cookingTime: 45
 servings: 4
