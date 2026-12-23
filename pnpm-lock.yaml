@@ -26,10 +26,10 @@ importers:
         version: 3.7.8
       '@astrojs/vercel':
         specifier: 12.0.2
-        version: 12.0.2(astro@7.5.2(@types/node@26.6.12)(@vercel/blob@2.9.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1))(react@19.3.1)
+        version: 12.0.2(astro@7.5.2(@types/node@26.6.12)(@vercel/blob@3.0.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1))(react@19.3.1)
       '@keystatic/astro':
         specifier: ^6.0.0
-        version: 6.0.0(@keystatic/core@0.6.10(@keystar/ui@0.10.2(react-aria@3.50.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1))(react-aria@3.50.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1))(astro@7.5.2(@types/node@26.6.12)(@vercel/blob@2.9.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 6.0.0(@keystatic/core@0.6.10(@keystar/ui@0.10.2(react-aria@3.50.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1))(react-aria@3.50.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1))(astro@7.5.2(@types/node@26.6.12)(@vercel/blob@3.0.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@keystatic/core':
         specifier: ^0.6.10
         version: 0.6.10(@keystar/ui@0.10.2(react-aria@3.50.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1))(react-aria@3.50.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
@@ -40,14 +40,14 @@ importers:
         specifier: 0.0.8-3
         version: 0.0.8-3
       '@vercel/blob':
-        specifier: ^2.9.0
-        version: 2.9.0
+        specifier: ^3.0.0
+        version: 3.0.0
       astro:
         specifier: ^7.5.2
-        version: 7.5.2(@types/node@26.6.12)(@vercel/blob@2.9.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1)
+        version: 7.5.2(@types/node@26.6.12)(@vercel/blob@3.0.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1)
       astro-meta-tags:
         specifier: ^0.4.1
-        version: 0.4.1(astro@7.5.2(@types/node@26.6.12)(@vercel/blob@2.9.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1))
+        version: 0.4.1(astro@7.5.2(@types/node@26.6.12)(@vercel/blob@3.0.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1))
       clipboard:
         specifier: ^2.0.11
         version: 2.0.11
@@ -1301,22 +1301,15 @@ packages:
       vue-router:
         optional: true
 
-  '@vercel/blob@2.9.0':
-    resolution: {integrity: sha512-o+1CMRlT8/RvGo1aGkFv40F7v3MLdSOaVaIccepBXWrXgonKId3hHKSKGQ+iBDPoSe03crmHfhpHtTs0CCXiig==}
-    engines: {node: '>=20.0.0'}
-
-  '@vercel/cli-config@0.3.1':
-    resolution: {integrity: sha512-sISbygqlFXYb8qfPu/+2Cf/A8IjrlAuZePdag3EDQr2PRA455s7UZtl9Ro674CWsB/saBRmz3jEkw0YsQs8OoQ==}
+  '@vercel/blob@3.0.0':
+    resolution: {integrity: sha512-pOGnsjMjWsTs50Ke6HyKsiNgKalrtQy6676mY1MxnKnXhfWR+mDSgYsXy2sz6lJ1T3wxOWgu7NZVqUtUV0odbg==}
+    engines: {node: '>=22.0.0'}
 
   '@vercel/cli-config@0.5.0':
     resolution: {integrity: sha512-ERn+yBAmw/SpMRZnA1CAIUxG2RfA+KbQqLtN41AltXxZSyTDVHfXoZprmXrCVIEQmYdWOQ7grmfyESTAS+K7yA==}
 
   '@vercel/cli-config@0.6.1':
     resolution: {integrity: sha512-2hW9CjHi0Ry+94F6BKIqVJg3s5X9Pe80AOHns3lNHaM3R/GLh5xVsOi0sY2uo97Vd6F50OmKaYKYt12BdMF5Ww==}
-
-  '@vercel/cli-exec@1.0.1':
-    resolution: {integrity: sha512-g9XerViJ/paZujufXYcu5XYI2vU2rtB4sgdpjUHde5RnOkdmpu0ngH46LCFGHoPXO/C+qDPSczIHIRN+8Q2YKQ==}
-    engines: {node: '>= 18'}
 
   '@vercel/cli-exec@1.1.0':
     resolution: {integrity: sha512-g7i9LUiBddzrXTi26DzMMbqcFGsKT++2f4ju+JjCVdpMFzVQz/K2eoossmvq0Ca7KryE4hpHcSAE2vY8fWct5Q==}
@@ -1354,10 +1347,6 @@ packages:
     resolution: {integrity: sha512-dq1LzcwXr7W9r8JRRf+3lbsmo4MIH7BbHZd0iI89kqrYaDxiwLtPy/zeu14KPxOgCM6NY4BASle1vQ0IvSLlxg==}
     engines: {node: '>=20'}
     hasBin: true
-
-  '@vercel/oidc@3.8.10':
-    resolution: {integrity: sha512-sPw1kIfQEA6/2dB+zlAJHnhhNBRJ8t/t4HfFvKO+g0EPBA7NbCKyGovuhgAV6Mnl865ka7HqCEguIy596czdAw==}
-    engines: {node: '>= 20'}
 
   '@vercel/oidc@5.1.0':
     resolution: {integrity: sha512-u7jSyOM33gBbBtkEqJ5zt3Nwgzb9g1tupcHiWCYO4D9UugJKS/H6y2xnZoeWJAS5kWMXy6cwOJlfi0bvTgwLtA==}
@@ -2002,9 +1991,6 @@ packages:
   jiti@2.7.0:
     resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
     hasBin: true
-
-  jose@5.10.0:
-    resolution: {integrity: sha512-s+3Al/p9g32Iq+oqXxkW//7jk2Vig6FF1CFqzVXoTUXt2qz89YWbL+OwS17NFYEvxC35n0FKeGO2LGYSxeM2Gg==}
 
   jquery@4.1.0:
     resolution: {integrity: sha512-tnN2N83S+xD3yhmdBP4nnJ1XOO0Fl586rG23FA5h/JAe8XN3W9a1zGwDMltBptn+UpcqEKicnO61+jQ0EiF2fw==}
@@ -3196,10 +3182,6 @@ packages:
     resolution: {integrity: sha512-RAQ3WkPf4KTU1A8RtFx3gWywzVKe00tfOPFfl2NDGqbIFENQO4kqAJp7mhQjNj/33W5x5hiWWUdyfPq/5SU3QA==}
     engines: {node: '>=6'}
 
-  xdg-app-paths@5.5.1:
-    resolution: {integrity: sha512-hI3flOB4PLZIy5prbtTpirobtPE2ZtZ52szO+2mM9Efp6ErM398La+C1lIpNWDfNoQk+6Lsi6nMcCwVB7pxeMQ==}
-    engines: {node: '>= 6.0'}
-
   xdg-portable@7.3.0:
     resolution: {integrity: sha512-sqMMuL1rc0FmMBOzCpd0yuy9trqF2yTTVe+E9ogwCSWQCdDEtQUwrZPT6AxqtsFGRNxycgncbP/xmOOSPw5ZUw==}
     engines: {node: '>= 6.0'}
@@ -3495,14 +3477,14 @@ snapshots:
       is-docker: 4.0.0
       package-manager-detector: 1.10.0
 
-  '@astrojs/vercel@12.0.2(astro@7.5.2(@types/node@26.6.12)(@vercel/blob@2.9.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1))(react@19.3.1)':
+  '@astrojs/vercel@12.0.2(astro@7.5.2(@types/node@26.6.12)(@vercel/blob@3.0.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1))(react@19.3.1)':
     dependencies:
       '@astrojs/internal-helpers': 0.14.0
       '@vercel/analytics': 2.0.1(react@19.3.1)
       '@vercel/functions': 4.0.5
       '@vercel/nft': 1.11.22
       '@vercel/routing-utils': 6.6.4
-      astro: 7.5.2(@types/node@26.6.12)(@vercel/blob@2.9.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1)
+      astro: 7.5.2(@types/node@26.6.12)(@vercel/blob@3.0.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1)
       rolldown: 1.5.1
       tinyglobby: 0.2.17
     transitivePeerDependencies:
@@ -3901,12 +3883,12 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       react-stately: 3.48.0(@types/react@19.3.4)(react@19.3.1)
 
-  '@keystatic/astro@6.0.0(@keystatic/core@0.6.10(@keystar/ui@0.10.2(react-aria@3.50.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1))(react-aria@3.50.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1))(astro@7.5.2(@types/node@26.6.12)(@vercel/blob@2.9.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@keystatic/astro@6.0.0(@keystatic/core@0.6.10(@keystar/ui@0.10.2(react-aria@3.50.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1))(react-aria@3.50.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1))(astro@7.5.2(@types/node@26.6.12)(@vercel/blob@3.0.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.29.17
       '@keystatic/core': 0.6.10(@keystar/ui@0.10.2(react-aria@3.50.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1))(react-aria@3.50.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
       '@types/react': 19.3.4
-      astro: 7.5.2(@types/node@26.6.12)(@vercel/blob@2.9.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1)
+      astro: 7.5.2(@types/node@26.6.12)(@vercel/blob@3.0.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
@@ -4411,19 +4393,14 @@ snapshots:
     optionalDependencies:
       react: 19.3.1
 
-  '@vercel/blob@2.9.0':
+  '@vercel/blob@3.0.0':
     dependencies:
-      '@vercel/oidc': 3.8.10
+      '@vercel/oidc': 6.0.5
       async-retry: 1.3.3
       is-buffer: 2.0.5
       is-node-process: 1.2.0
       throttleit: 2.1.0
       undici: 6.29.2
-
-  '@vercel/cli-config@0.3.1':
-    dependencies:
-      xdg-app-paths: 5.5.1
-      zod: 4.6.7
 
   '@vercel/cli-config@0.5.0':
     dependencies:
@@ -4435,10 +4412,6 @@ snapshots:
     dependencies:
       xdg-app-paths: 5.1.0
       zod: 4.6.7
-
-  '@vercel/cli-exec@1.0.1':
-    dependencies:
-      execa: 5.1.1
 
   '@vercel/cli-exec@1.1.0':
     dependencies:
@@ -4476,12 +4449,6 @@ snapshots:
       - encoding
       - rollup
       - supports-color
-
-  '@vercel/oidc@3.8.10':
-    dependencies:
-      '@vercel/cli-config': 0.3.1
-      '@vercel/cli-exec': 1.0.1
-      jose: 5.10.0
 
   '@vercel/oidc@5.1.0':
     dependencies:
@@ -4645,11 +4612,11 @@ snapshots:
 
   assertion-error@2.0.1: {}
 
-  astro-meta-tags@0.4.1(astro@7.5.2(@types/node@26.6.12)(@vercel/blob@2.9.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1)):
+  astro-meta-tags@0.4.1(astro@7.5.2(@types/node@26.6.12)(@vercel/blob@3.0.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
-      astro: 7.5.2(@types/node@26.6.12)(@vercel/blob@2.9.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1)
+      astro: 7.5.2(@types/node@26.6.12)(@vercel/blob@3.0.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1)
 
-  astro@7.5.2(@types/node@26.6.12)(@vercel/blob@2.9.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1):
+  astro@7.5.2(@types/node@26.6.12)(@vercel/blob@3.0.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)(jiti@2.7.0)(yaml@2.9.1):
     dependencies:
       '@astrojs/compiler-rs': 0.6.0
       '@astrojs/internal-helpers': 0.14.0
@@ -4697,7 +4664,7 @@ snapshots:
       tinyps: 0.5.2
       ultrahtml: 1.7.0
       unifont: 1.1.0
-      unstorage: 1.17.6(@vercel/blob@2.9.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)
+      unstorage: 1.17.6(@vercel/blob@3.0.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0)
       verkit: 0.5.0
       vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
       vitefu: 1.1.4(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
@@ -5133,8 +5100,6 @@ snapshots:
   isomorphic.js@0.2.5: {}
 
   jiti@2.7.0: {}
-
-  jose@5.10.0: {}
 
   jquery@4.1.0: {}
 
@@ -6224,7 +6189,7 @@ snapshots:
       unist-util-is: 6.0.1
       unist-util-visit-parents: 6.1.0
 
-  unstorage@1.17.6(@vercel/blob@2.9.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0):
+  unstorage@1.17.6(@vercel/blob@3.0.0)(@vercel/functions@3.13.0)(idb-keyval@6.3.0):
     dependencies:
       anymatch: 3.1.3
       chokidar: 5.0.0
@@ -6235,7 +6200,7 @@ snapshots:
       ofetch: 1.5.1
       ufo: 1.6.4
     optionalDependencies:
-      '@vercel/blob': 2.9.0
+      '@vercel/blob': 3.0.0
       '@vercel/functions': 3.13.0
       idb-keyval: 6.3.0
 
@@ -6440,11 +6405,6 @@ snapshots:
 
   xdg-app-paths@5.1.0:
     dependencies:
-      xdg-portable: 7.3.0
-
-  xdg-app-paths@5.5.1:
-    dependencies:
-      os-paths: 4.4.0
       xdg-portable: 7.3.0
 
   xdg-portable@7.3.0:
